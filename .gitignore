@@ -41,3 +41,8 @@ reports/
 # Local editor/tooling
 .idea/
 .vscode/
+
+# PDF files
+*.pdf
+math_books/site/**/*
+*.jpg

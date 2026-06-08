@@ -1,0 +1,7055 @@
+[
+    [
+        {
+            "type": "equation",
+            "bbox": [
+                0.178,
+                0.099,
+                0.821,
+                0.205
+            ],
+            "angle": 0,
+            "content": "\\[\n\\varphi^ {\\prime} (r) = \\int_ {0} ^ {+ \\infty} - x \\mathrm{e} ^ {- x ^ {2}} \\sin r x \\mathrm{d} x = \\lim _ {A \\rightarrow + \\infty} \\int_ {0} ^ {A} - x \\mathrm{e} ^ {- x ^ {2}} \\sin r x \\mathrm{d} x\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.238,
+                0.213,
+                0.765,
+                0.335
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\lim _ {A \\rightarrow + \\infty} \\left(\\frac {1}{2} \\mathrm{e} ^ {- x ^ {2}} \\sin r x \\Big | _ {0} ^ {A} - \\frac {1}{2} \\int_ {0} ^ {A} r \\mathrm{e} ^ {- x ^ {2}} \\cos r x \\mathrm{d} x\\right)\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.238,
+                0.347,
+                0.63,
+                0.446
+            ],
+            "angle": 0,
+            "content": "\\[\n= - \\frac {r}{2} \\int_ {0} ^ {+ \\infty} \\mathrm{e} ^ {- x ^ {2}} \\cos r x \\mathrm{d} x = - \\frac {r}{2} \\varphi (r).\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.468,
+                0.097,
+                0.519
+            ],
+            "angle": 0,
+            "content": "于是有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.294,
+                0.514,
+                0.69,
+                0.616
+            ],
+            "angle": 0,
+            "content": "\\[\n\\ln \\varphi (r) = - \\frac {r ^ {2}}{4} + \\ln c, \\quad \\varphi (r) = c \\mathrm{e} ^ {- \\frac {r ^ {2}}{4}}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.637,
+                0.866,
+                0.707
+            ],
+            "angle": 0,
+            "content": "从而 \\(\\varphi(0) = c\\)，又由 (25) 式，\\(\\varphi(0) = \\int_{0}^{+\\infty} \\mathrm{e}^{-x^2} \\, \\mathrm{d}x = \\frac{\\sqrt{\\pi}}{2}\\)，所以 \\(c = \\frac{\\sqrt{\\pi}}{2}\\)，因此得到",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.404,
+                0.745,
+                0.582,
+                0.843
+            ],
+            "angle": 0,
+            "content": "\\[\n\\varphi (r) = \\frac {\\sqrt {\\pi}}{2} \\mathrm{e} ^ {- \\frac {r ^ {2}}{4}}.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "41 / 46"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.015,
+                0.035,
+                0.4,
+                0.097
+            ],
+            "angle": 0,
+            "content": "含参量无界函数的反常积分"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.268,
+                0.978,
+                0.37
+            ],
+            "angle": 0,
+            "content": "设 \\(f(x,y)\\) 在区域 \\(R = [a,b]\\times [c,d)\\) 上有定义．若对 \\(x\\) 的某些值， \\(y = d\\) 为函数 \\(f(x,y)\\) 的瑕点，则称",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.428,
+                0.368,
+                0.977,
+                0.476
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {c} ^ {d} f (x, y) \\mathrm{d} y \\tag {26}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.495,
+                0.654,
+                0.545
+            ],
+            "angle": 0,
+            "content": "为含参量 x 的无界函数反常积分, 或简称为含参量反常积分.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.601,
+                0.977,
+                0.707
+            ],
+            "angle": 0,
+            "content": "若对每一个 \\(x \\in [a, b]\\), 积分 (26) 都收敛, 则其积分值是 \\(x\\) 在 \\([a, b]\\) 上取值的函数. 含参量反常积分 (26) 在 \\([a, b]\\) 上一致收敛的定义是:",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "42 / 46"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.142,
+                0.118,
+                0.197
+            ],
+            "angle": 0,
+            "content": "定义 (2)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.215,
+                0.906,
+                0.266
+            ],
+            "angle": 0,
+            "content": "对任给正数 \\(\\varepsilon\\)，总存在某正数 \\(\\delta < d - c\\)，使得当 \\(0 < \\eta < \\delta\\) 时，对一切 \\(x \\in [a, b]\\)，都有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.394,
+                0.306,
+                0.604,
+                0.431
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left| \\int_ {d - \\eta} ^ {d} f (x, y) \\mathrm{d} y \\right| <   \\varepsilon\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.47,
+                0.513,
+                0.522
+            ],
+            "angle": 0,
+            "content": "则称含参量反常积分 (26) 在 \\([a, b]\\) 上一致收敛.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.617,
+                0.978,
+                0.72
+            ],
+            "angle": 0,
+            "content": "参照无穷限反常积分的办法，可建立相应的含参量无界函数反常积分的一致收敛性判别法，并讨论它们的性质.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "43 / 46"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.019,
+                0.105,
+                0.077
+            ],
+            "angle": 0,
+            "content": "例 (9*)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.092,
+                0.339,
+                0.143
+            ],
+            "angle": 0,
+            "content": "讨论含参量无界函数反常积分",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.42,
+                0.137,
+                0.578,
+                0.243
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {0} ^ {1} \\frac {1}{x ^ {\\alpha}} \\sin \\frac {1}{x} d x\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.263,
+                0.201,
+                0.314
+            ],
+            "angle": 0,
+            "content": "的一致收敛区间.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.404,
+                0.241,
+                0.462
+            ],
+            "angle": 0,
+            "content": "解 作变换 \\(t = \\frac{1}{x}\\), 得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.302,
+                0.458,
+                0.694,
+                0.567
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {0} ^ {1} \\frac {1}{x ^ {\\alpha}} \\sin \\frac {1}{x} \\mathrm{d} x = \\int_ {1} ^ {+ \\infty} \\frac {1}{t ^ {2 - \\alpha}} \\sin t \\mathrm{d} t.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.587,
+                0.658,
+                0.648
+            ],
+            "angle": 0,
+            "content": "(1) \\(\\forall \\delta > 0, \\int_{1}^{+\\infty} \\frac{1}{t^{2 - \\alpha}} \\sin t \\mathrm{d}t\\) 在 \\(\\alpha \\in (-\\infty, 2 - \\delta]\\) 上一致收敛.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.698,
+                0.559,
+                0.776
+            ],
+            "angle": 0,
+            "content": "(i) \\(\\forall \\alpha \\in (-\\infty, 2 - \\delta]\\) 及 \\(N > 1\\), 有 \\(\\left|\\int_{1}^{N} \\sin t \\mathrm{d}t\\right| \\leq 2\\);",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.824,
+                0.541,
+                0.903
+            ],
+            "angle": 0,
+            "content": "(ii) \\(\\forall \\alpha \\in (-\\infty, 2 - \\delta], \\left|\\frac{1}{t^{2 - \\alpha}}\\right| \\leq \\left|\\frac{1}{t^{\\delta}}\\right| \\to 0, t \\to +\\infty.\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.989,
+                0.992
+            ],
+            "angle": 0,
+            "content": "44 / 46"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.138,
+                0.403,
+                0.197
+            ],
+            "angle": 0,
+            "content": "因此 \\(\\frac{1}{t^{2 - \\alpha}}\\) 关于 \\(t\\) 单调、一致趋于0.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.247,
+                0.881,
+                0.315
+            ],
+            "angle": 0,
+            "content": "由狄利克雷判别法， \\(\\int_0^1\\frac{1}{x^\\alpha}\\sin \\frac{1}{x}\\mathrm{d}x = \\int_1^{+\\infty}\\frac{1}{t^{2 - \\alpha}}\\sin t\\mathrm{d}t\\) 在 \\((- \\infty ,2 - \\delta ]\\) 上一致收敛.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.361,
+                0.604,
+                0.422
+            ],
+            "angle": 0,
+            "content": "(2) 任取 \\(b < 2\\), \\(\\int_{1}^{+\\infty} \\frac{1}{t^{2 - \\alpha}} \\sin t dt\\) 在 \\([b, 2)\\) 上不一致收敛.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.472,
+                0.62,
+                0.533
+            ],
+            "angle": 0,
+            "content": "为此设  \\( F(\\alpha)=\\int_{1}^{+\\infty}\\frac{1}{t^{2-\\alpha}}\\sin t\\mathrm{d}t, \\)  因为  \\( F(2) \\)  不存在, 所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.405,
+                0.571,
+                0.595,
+                0.677
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {1} ^ {+ \\infty} \\frac {1}{t ^ {2 - \\alpha}} \\sin t \\mathrm{dt}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.715,
+                0.268,
+                0.768
+            ],
+            "angle": 0,
+            "content": "在 \\([b,2)\\) 上不一致收敛.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.989,
+                0.994
+            ],
+            "angle": 0,
+            "content": "45 / 46"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.017,
+                0.035,
+                0.085,
+                0.094
+            ],
+            "angle": 0,
+            "content": "作业"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.34,
+                0.09,
+                0.38
+            ],
+            "angle": 0,
+            "content": "P. 194",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.446,
+                0.062,
+                0.498
+            ],
+            "angle": 0,
+            "content": "1/3",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.552,
+                0.062,
+                0.602
+            ],
+            "angle": 0,
+            "content": "4/2",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.989,
+                0.992
+            ],
+            "angle": 0,
+            "content": "46 / 46"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.434,
+                0.342,
+                0.564,
+                0.406
+            ],
+            "angle": 0,
+            "content": "数学分析"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.406,
+                0.414,
+                0.59,
+                0.478
+            ],
+            "angle": 0,
+            "content": "2025-2026 (2)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.478,
+                0.488,
+                0.523,
+                0.536
+            ],
+            "angle": 0,
+            "content": "19c",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.461,
+                0.638,
+                0.537,
+                0.687
+            ],
+            "angle": 0,
+            "content": "沈超敏"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.378,
+                0.698,
+                0.62,
+                0.749
+            ],
+            "angle": 0,
+            "content": "计算机科学与技术学院"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.986,
+                0.992
+            ],
+            "angle": 0,
+            "content": "1 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.034,
+                0.313,
+                0.097
+            ],
+            "angle": 0,
+            "content": "第十九章 含参量积分"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.254,
+                0.93,
+                0.305
+            ],
+            "angle": 0,
+            "content": "本节中将讨论由含参量反常积分定义的两个很重要的非初等函数——Γ 函数和 B 函数。",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.361,
+                0.154,
+                0.41
+            ],
+            "angle": 0,
+            "content": "§3 欧拉积分"
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.02,
+                0.469,
+                0.145,
+                0.73
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.469,
+                0.144,
+                0.516
+            ],
+            "angle": 0,
+            "content": "一、\\(\\Gamma\\) 函数",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.574,
+                0.145,
+                0.622
+            ],
+            "angle": 0,
+            "content": "二、B 函数",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.679,
+                0.368,
+                0.729
+            ],
+            "angle": 0,
+            "content": "三、\\(\\Gamma\\) 函数与 B 函数之间的关系",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.966,
+                0.986,
+                0.992
+            ],
+            "angle": 0,
+            "content": "2/21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.036,
+                0.114,
+                0.094
+            ],
+            "angle": 0,
+            "content": "\\(\\Gamma\\) 函数"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.199,
+                0.152,
+                0.249
+            ],
+            "angle": 0,
+            "content": "含参量积分:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.328,
+                0.244,
+                0.977,
+                0.349
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} e ^ {- x} \\mathrm{d} x, s > 0, \\tag {1}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.368,
+                0.666,
+                0.422
+            ],
+            "angle": 0,
+            "content": "称为伽马 (Gamma) 函数. \\(\\Gamma\\) 函数可以写成如下两个积分之和:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.19,
+                0.458,
+                0.806,
+                0.567
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (s) = \\int_ {0} ^ {1} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x + \\int_ {1} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x = \\Phi (s) + \\Psi (s),\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.602,
+                0.384,
+                0.653
+            ],
+            "angle": 0,
+            "content": "其中  \\( \\Phi(s) \\)  当  \\( s \\geq 1 \\)  时是正常积分,",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.13,
+                0.656,
+                0.838,
+                0.707
+            ],
+            "angle": 0,
+            "content": "当 0 < s < 1 时是收敛的无界函数反常积分 (可用柯西判别法推得);",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.075,
+                0.711,
+                0.796,
+                0.761
+            ],
+            "angle": 0,
+            "content": "\\( \\Psi(s) \\)  当  \\( s \\geq 0 \\)  时是收敛的无穷限反常积分 (也可用柯西判别法推得).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.763,
+                0.717,
+                0.813
+            ],
+            "angle": 0,
+            "content": "所以含参量积分 (1) 在 \\(s > 0\\) 时收敛, 即 \\(\\Gamma\\) 函数的定义域为 \\(s > 0\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "3 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.198,
+                0.517,
+                0.252
+            ],
+            "angle": 0,
+            "content": "1. \\(\\Gamma(s)\\) 在定义域 \\(s > 0\\) 内连续且有任意阶导数"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.304,
+                0.341,
+                0.358
+            ],
+            "angle": 0,
+            "content": "在任何闭区间 \\([a, b](a > 0)\\) 上，",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.404,
+                0.978,
+                0.519
+            ],
+            "angle": 0,
+            "content": "对于函数 \\(\\Phi(s), s \\geq a\\), 当 \\(0 < x \\leq 1\\) 时有 \\(x^{s-1} \\mathrm{e}^{-x} \\leq x^{a-1} \\mathrm{e}^{-x}\\), 由于 \\(\\int_0^1 x^{a-1} \\mathrm{e}^{-x} \\, \\mathrm{d}x\\) 收敛, 从而 \\(\\Phi(s)\\) 在 \\([a, b]\\) 上也一致收敛;",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.567,
+                0.977,
+                0.677
+            ],
+            "angle": 0,
+            "content": "对于 \\(\\Psi(s)\\), \\(s \\leq b\\), 当 \\(1 \\leq x < +\\infty\\) 时, 有 \\(x^{s-1} \\mathrm{e}^{-x} \\leq x^{b-1} \\mathrm{e}^{-x}\\), 由于 \\(\\int_{1}^{+\\infty} x^{b-1} e^{-x} dx\\) 收敛, 从而 \\(\\Psi(s)\\) 在 \\([a, b]\\) 上也一致收敛, 于是 \\(\\Gamma(s)\\) 在 \\(s > 0\\) 上连续.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.986,
+                0.992
+            ],
+            "angle": 0,
+            "content": "4 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.116,
+                0.313,
+                0.165
+            ],
+            "angle": 0,
+            "content": "用上述相同的方法考察积分",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.249,
+                0.202,
+                0.749,
+                0.309
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {0} ^ {+ \\infty} \\frac {\\partial}{\\partial s} \\left(x ^ {s - 1} e ^ {- x}\\right) d x = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} e ^ {- x} \\ln x d x.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.346,
+                0.978,
+                0.45
+            ],
+            "angle": 0,
+            "content": "它在任何区间 \\([a, b](a > 0)\\) 上一致收敛. 于是由定理19.11得到 \\(\\Gamma(s)\\) 在 \\([a, b]\\) 上可导, 由 \\(a, b\\) 的任意性, \\(\\Gamma(s)\\) 在 \\(s > 0\\) 上可导, 且",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.294,
+                0.49,
+                0.702,
+                0.598
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma^ {\\prime} (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} \\ln x \\mathrm{d} x, \\quad s > 0.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.633,
+                0.122,
+                0.682
+            ],
+            "angle": 0,
+            "content": "同理可证",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.211,
+                0.677,
+                0.784,
+                0.783
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma^ {(n)} (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} (\\ln x) ^ {n} \\mathrm{d} x, s > 0, n = 2, 3, \\dots .\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "5 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.018,
+                0.029,
+                0.333,
+                0.08
+            ],
+            "angle": 0,
+            "content": "2. 递推公式 \\(\\Gamma(s + 1) = s\\Gamma(s)\\)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.136,
+                0.231,
+                0.184
+            ],
+            "angle": 0,
+            "content": "应用分部积分法，有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.255,
+                0.221,
+                0.744,
+                0.443
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {0} ^ {A} x ^ {s} \\mathrm{e} ^ {- x} \\mathrm{d} x = - \\left. x ^ {s} \\mathrm{e} ^ {- x} \\right| _ {0} ^ {A} + s \\int_ {0} ^ {A} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x \\\\ = - A ^ {s} \\mathrm{e} ^ {- A} + s \\int_ {0} ^ {A} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.481,
+                0.423,
+                0.531
+            ],
+            "angle": 0,
+            "content": "让  \\( A \\rightarrow +\\infty \\)  就得到  \\( \\Gamma(s) \\)  的递推公式:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.404,
+                0.578,
+                0.977,
+                0.632
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (s + 1) = s \\Gamma (s). \\tag {2}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.674,
+                0.741,
+                0.725
+            ],
+            "angle": 0,
+            "content": "设 \\(n < s \\leq n + 1\\), 即 \\(0 < s - n \\leq 1\\), 应用递推公式 (2) \\(n\\) 次可以得到",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.277,
+                0.768,
+                0.976,
+                0.888
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\Gamma (s + 1) = s \\Gamma (s) = s (s - 1) \\Gamma (s - 1) = \\dots \\\\ = s (s - 1) \\dots (s - n) \\Gamma (s - n). \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "6 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.232,
+                0.978,
+                0.334
+            ],
+            "angle": 0,
+            "content": "公式 (2) 还指出, 如果已知 \\(\\Gamma(s)\\) 在 \\(0 < s \\leq 1\\) 上的值, 那么在其他范围内的函数值可由它计算出来.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.392,
+                0.421,
+                0.443
+            ],
+            "angle": 0,
+            "content": "若 s 为正整数  \\( n+1 \\) ，则 (3) 式可写成",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.192,
+                0.482,
+                0.977,
+                0.585
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (n + 1) = n (n - 1) \\dots 2 \\cdot 1 \\cdot \\Gamma (1) = n! \\int_ {0} ^ {+ \\infty} \\mathrm{e} ^ {- x} \\mathrm{d} x = n!. \\tag {4}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.986,
+                0.992
+            ],
+            "angle": 0,
+            "content": "7/21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.019,
+                0.015,
+                0.248,
+                0.064
+            ],
+            "angle": 0,
+            "content": "3. \\(\\Gamma\\) 函数图象的讨论"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.12,
+                0.931,
+                0.172
+            ],
+            "angle": 0,
+            "content": "对一切  \\( s > 0, \\Gamma(s) \\)  和  \\( \\Gamma''(s) \\)  恒大于 0，因此  \\( \\Gamma(s) \\)  的图形位于 x 轴上方，且是向下凸的.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.226,
+                0.977,
+                0.333
+            ],
+            "angle": 0,
+            "content": "因为 \\(\\Gamma(1) = \\Gamma(2) = 1\\)，所以 \\(\\Gamma(s)\\) 在 \\(s > 0\\) 上存在唯一的极小点 \\(x_0\\) 且 \\(x_0 \\in (1,2)\\). 又 \\(\\Gamma(s)\\) 在 \\((0,x_0)\\) 内严格减；在 \\((x_0, +\\infty)\\) 内严格增.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.385,
+                0.525,
+                0.438
+            ],
+            "angle": 0,
+            "content": "由 (4) 式及  \\( \\Gamma(s) \\)  在  \\( (x_{0}, +\\infty) \\)  上严格增, 可推得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.394,
+                0.46,
+                0.591,
+                0.527
+            ],
+            "angle": 0,
+            "content": "\\[\n\\lim _ {s \\to + \\infty} \\Gamma (s) = + \\infty .\n\\]"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.402,
+                0.625,
+                0.59,
+                0.97
+            ],
+            "angle": 0,
+            "content": "| x    | Γ(x) |\n| ---- | ---- |\n| -4   | 4    |\n| -3   | 2    |\n| -2   | 1    |\n| -1   | 0    |\n| 0    | -1   |\n| 1    | -2   |\n| 2    | -3   |\n| 3    | -4   |\n| 4    | 4    |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.468,
+                0.978,
+                0.521,
+                0.999
+            ],
+            "angle": 0,
+            "content": "图19-2"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.986,
+                0.992
+            ],
+            "angle": 0,
+            "content": "8/21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.019,
+                0.24,
+                0.155,
+                0.29
+            ],
+            "angle": 0,
+            "content": "4. 延拓 \\(\\Gamma(s)\\)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.345,
+                0.241,
+                0.397
+            ],
+            "angle": 0,
+            "content": "改写递推公式 (2) 为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.406,
+                0.394,
+                0.977,
+                0.492
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (s) = \\frac {\\Gamma (s + 1)}{s}. \\tag {5}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.512,
+                0.977,
+                0.616
+            ],
+            "angle": 0,
+            "content": "当 \\(-1 < s < 0\\) 时, (5) 式右端有意义, 于是可应用 (5) 式来定义左端函数 \\(\\Gamma(s)\\) 在 \\((-1,0)\\) 内的值, 并且可推知这时 \\(\\Gamma(s) < 0\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.986,
+                0.992
+            ],
+            "angle": 0,
+            "content": "9/21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.042,
+                0.982,
+                0.201
+            ],
+            "angle": 0,
+            "content": "用同样的方法，利用  \\( \\Gamma(s) \\)  已在  \\( (-1,0) \\)  内有定义这一事实，由 (5) 式又可定义  \\( \\Gamma(s) \\)  在  \\( (-2,-1) \\)  内的值，而且这时  \\( \\Gamma(s)>0 \\)  。依此下去可把  \\( \\Gamma(s) \\)  延拓到整个数轴（除了 s=0,-1,-2, \\( \\cdots \\) 以外），其图象如图 19-2 所示。",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.351,
+                0.297,
+                0.636,
+                0.815
+            ],
+            "angle": 0,
+            "content": "| x    | Γ(x) |\n| ---- | ---- |\n| -4   | 0    |\n| -3   | 0    |\n| -2   | 0    |\n| -1   | 0    |\n| 0    | 0    |\n| 1    | 1    |\n| 2    | 1    |\n| 3    | 2    |\n| 4    | 4    |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.453,
+                0.826,
+                0.534,
+                0.869
+            ],
+            "angle": 0,
+            "content": "图19-2"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "10 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.019,
+                0.158,
+                0.228,
+                0.208
+            ],
+            "angle": 0,
+            "content": "5.  \\( \\Gamma(s) \\)  的其他形式"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.262,
+                0.608,
+                0.314
+            ],
+            "angle": 0,
+            "content": "在应用上,  \\( \\Gamma(s) \\)  也常以如下形式出现, 如令  \\( x = y^{2} \\) , 则有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.212,
+                0.354,
+                0.977,
+                0.46
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} e ^ {- x} d x = 2 \\int_ {0} ^ {+ \\infty} y ^ {2 s - 1} e ^ {- y ^ {2}} d y (s > 0). \\tag {6}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.498,
+                0.197,
+                0.548
+            ],
+            "angle": 0,
+            "content": "令 \\(x = py\\) ，就有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.243,
+                0.542,
+                0.977,
+                0.655
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Gamma (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x = p ^ {s} \\int_ {0} ^ {+ \\infty} y ^ {s - 1} \\mathrm{e} ^ {- p y} \\mathrm{d} y \\tag {7}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.425,
+                0.66,
+                0.574,
+                0.71
+            ],
+            "angle": 0,
+            "content": "\\[\n(s > 0, p > 0).\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "11 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.036,
+                0.114,
+                0.094
+            ],
+            "angle": 0,
+            "content": "B 函数"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.294,
+                0.152,
+                0.343
+            ],
+            "angle": 0,
+            "content": "含参量积分:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.251,
+                0.337,
+                0.977,
+                0.441
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} \\mathrm{d} x, \\quad p > 0, q > 0 \\tag {8}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.464,
+                0.436,
+                0.516
+            ],
+            "angle": 0,
+            "content": "称为贝塔 (Beta) 函数 (或写作 B 函数).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.569,
+                0.977,
+                0.672
+            ],
+            "angle": 0,
+            "content": "注 与前讨论的单参变量的含参数积分不同, B 函数是含两元的含参量积分, 但讨论的步骤与方法是完全类似的.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "12 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.121,
+                0.701,
+                0.172
+            ],
+            "angle": 0,
+            "content": "B 函数 (8) 当 p < 1 时, 是以 x = 0 为瑕点的无界函数反常积分;",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.141,
+                0.229,
+                0.7,
+                0.283
+            ],
+            "angle": 0,
+            "content": "当 q < 1 时, 是以 x = 1 为暇点的无界函数反常积分.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.335,
+                0.978,
+                0.44
+            ],
+            "angle": 0,
+            "content": "应用柯西判别法可证得: 当 \\(p > 0, q > 0\\) 时这两个无界函数反常积分都收敛. 所以函数 \\(\\mathrm{B}(p, q)\\) 的定义域为 \\(p > 0, q > 0\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.495,
+                0.441,
+                0.547
+            ],
+            "angle": 0,
+            "content": "1. B(p, q) 在定义域 p > 0, q > 0 内连续",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.6,
+                0.541,
+                0.652
+            ],
+            "angle": 0,
+            "content": "由于对任何  \\( p_{0} > 0, q_{0} > 0, x \\in (0,1) \\)  成立不等式",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.211,
+                0.691,
+                0.784,
+                0.749
+            ],
+            "angle": 0,
+            "content": "\\[\n\\boldsymbol {x} ^ {p - 1} (\\mathbf {1} - \\boldsymbol {x}) ^ {q - 1} \\leq \\boldsymbol {x} ^ {p _ {0} - 1} (\\mathbf {1} - \\boldsymbol {x}) ^ {q _ {0} - 1}, \\quad p \\geq p _ {0}, q \\geq q _ {0},\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "13 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.14,
+                0.978,
+                0.252
+            ],
+            "angle": 0,
+            "content": "而积分 \\(\\int_0^1 x^{p_0 - 1}(1 - x)^{q_0 - 1}\\mathrm{d}x\\) 收敛, 故由 \\(M\\) 判别法知 \\(\\mathrm{B}(p,q)\\) 在 \\(p_0\\leq p < +\\infty ,q_0\\leq q < +\\infty\\) 上一致收敛. 因而推得 \\(\\mathrm{B}(p,q)\\) 在 \\(p > 0,q > 0\\) 内连续",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.018,
+                0.304,
+                0.308,
+                0.356
+            ],
+            "angle": 0,
+            "content": "2. 对称性 \\(\\mathrm{B}(p, q) = \\mathrm{B}(q, p)\\)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.41,
+                0.252,
+                0.461
+            ],
+            "angle": 0,
+            "content": "作变换 \\(x = 1 - y\\) ，得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.281,
+                0.498,
+                0.714,
+                0.719
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\mathrm{B} (p, q) = \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} d x \\\\ = \\int_ {0} ^ {1} (1 - y) ^ {p - 1} y ^ {q - 1} d y = B (q, p). \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "14 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.181,
+                0.152,
+                0.23
+            ],
+            "angle": 0,
+            "content": "3. 递推公式",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.249,
+                0.221,
+                0.977,
+                0.328
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\frac {q - 1}{p + q - 1} \\mathrm{B} (p, q - 1) \\quad (p > 0, q > 1), \\tag {9}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.249,
+                0.344,
+                0.977,
+                0.45
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\frac {p - 1}{p + q - 1} \\mathrm{B} (p - 1, q) \\quad (p > 1, q > 0), \\tag {10}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.165,
+                0.468,
+                0.831,
+                0.58
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\frac {(p - 1) (q - 1)}{(p + q - 1) (p + q - 2)} \\mathrm{B} (p - 1, q - 1) \\quad (p > 1, q > 1).\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.599,
+                0.977,
+                0.708
+            ],
+            "angle": 0,
+            "content": "证 下面只证公式 (9), 公式 (10) 可由对称性及公式 (9) 推得, 而最后一个公式则可由公式 (9), (10) 推得.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "15 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.085,
+                0.252,
+                0.134
+            ],
+            "angle": 0,
+            "content": "当 p > 1, q > 1 时, 有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.18,
+                0.172,
+                0.816,
+                0.76
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\mathrm{B} (p, q) = \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} \\mathrm{d} x \\\\ = \\left. \\frac {x ^ {p} (1 - x) ^ {q - 1}}{p} \\right| _ {0} ^ {1} + \\frac {q - 1}{p} \\int_ {0} ^ {1} x ^ {p} (1 - x) ^ {q - 2} d x \\\\ = \\frac {q - 1}{p} \\int_ {0} ^ {1} \\left[ x ^ {p - 1} - x ^ {p - 1} (1 - x) \\right] (1 - x) ^ {q - 2} d x \\\\ = \\frac {q - 1}{p} \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 2} \\mathrm{d} x - \\frac {q - 1}{p} \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} \\mathrm{d} x \\\\ = \\frac {q - 1}{p} \\mathrm{B} (p, q - 1) - \\frac {q - 1}{p} \\mathrm{B} (p, q), \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.799,
+                0.238,
+                0.85
+            ],
+            "angle": 0,
+            "content": "移项并整理就得 (9).",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "16 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.018,
+                0.234,
+                0.253,
+                0.286
+            ],
+            "angle": 0,
+            "content": "4. B(p, q) 的其他形式"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.341,
+                0.451,
+                0.393
+            ],
+            "angle": 0,
+            "content": "在应用中 B 函数也常常以如下形式出现:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.444,
+                0.252,
+                0.498
+            ],
+            "angle": 0,
+            "content": "如令 \\(x = \\cos^2\\varphi\\) ，则有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.3,
+                0.492,
+                0.977,
+                0.6
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = 2 \\int_ {0} ^ {\\frac {\\pi}{2}} \\sin^ {2 q - 1} \\varphi \\cos^ {2 p - 1} \\varphi \\mathrm{d} \\varphi . \\tag {11}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "17 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.104,
+                0.498,
+                0.172
+            ],
+            "angle": 0,
+            "content": "如令 \\(x = \\frac{y}{1 + y}, 1 - x = \\frac{1}{1 + y}, dx = \\frac{dy}{(1 + y)^2}\\)，则有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.348,
+                0.214,
+                0.652,
+                0.324
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\int_ {0} ^ {+ \\infty} \\frac {y ^ {p - 1}}{(1 + y) ^ {p + q}} d y\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.367,
+                0.424,
+                0.439
+            ],
+            "angle": 0,
+            "content": "考察 \\(\\int_{1}^{+\\infty}\\frac{y^{p - 1}}{(1 + y)^{p + q}}\\mathrm{d}y.\\) 令 \\(y = \\frac{1}{t}\\) ，则有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.288,
+                0.48,
+                0.711,
+                0.591
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {1} ^ {+ \\infty} \\frac {y ^ {p - 1}}{(1 + y) ^ {p + q}} d y = - \\int_ {1} ^ {0} \\frac {t ^ {p - 1}}{(1 + t) ^ {p + q}} d y\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.632,
+                0.072,
+                0.678
+            ],
+            "angle": 0,
+            "content": "所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.353,
+                0.675,
+                0.648,
+                0.787
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\int_ {0} ^ {1} \\frac {y ^ {p - 1} + y ^ {q - 1}}{(1 + y) ^ {p + q}} d y\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.966,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "18 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.035,
+                0.406,
+                0.095
+            ],
+            "angle": 0,
+            "content": "Γ 函数与 B 函数之间的关系"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.138,
+                0.588,
+                0.188
+            ],
+            "angle": 0,
+            "content": "当 m, n 为正数时，反复应用 B 函数的递推公式，可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.268,
+                0.228,
+                0.72,
+                0.427
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\mathrm{B} (m, n) = \\frac {n - 1}{m + n - 1} \\mathrm{B} (m, n - 1) \\\\ = \\frac {n - 1}{m + n - 1} \\frac {n - 2}{m + n - 2} \\dots \\frac {1}{m + 1} B (m, 1). \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.535,
+                0.456,
+                0.598
+            ],
+            "angle": 0,
+            "content": "又由于 \\(B(m,1) = \\int_0^1 x^{m - 1}\\mathrm{d}x = \\frac{1}{m}\\) ，所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.193,
+                0.638,
+                0.804,
+                0.745
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (m, n) = \\frac {n - 1}{m +} + n - 1 \\frac {n - 2}{m + n - 2} \\dots \\frac {1}{m + 1} \\frac {1}{m} \\cdot \\frac {(m - 1) !}{(m - 1) !}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.2,
+                0.755,
+                0.405,
+                0.86
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\frac {(n - 1) ! (m - 1) !}{(m + n - 1) !},\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "19 / 21"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.208,
+                0.048,
+                0.254
+            ],
+            "angle": 0,
+            "content": "即",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.381,
+                0.25,
+                0.977,
+                0.36
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (m, n) = \\frac {\\Gamma (n) \\Gamma (m)}{\\Gamma (m + n)}. \\tag {12}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.382,
+                0.395,
+                0.433
+            ],
+            "angle": 0,
+            "content": "对任何正实数 p, q 也有相同的关系:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.309,
+                0.468,
+                0.977,
+                0.58
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{B} (p, q) = \\frac {\\Gamma (p) \\Gamma (q)}{\\Gamma (p + q)} \\quad (p > 0, q > 0). \\tag {13}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.617,
+                0.479,
+                0.667
+            ],
+            "angle": 0,
+            "content": "这个关系式将在第二十一章 §8 中加以证明.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "20 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.017,
+                0.035,
+                0.083,
+                0.094
+            ],
+            "angle": 0,
+            "content": "作业"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.387,
+                0.089,
+                0.429
+            ],
+            "angle": 0,
+            "content": "P. 199",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.496,
+                0.037,
+                0.534
+            ],
+            "angle": 0,
+            "content": "1",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "21 / 21"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.434,
+                0.178,
+                0.564,
+                0.24
+            ],
+            "angle": 0,
+            "content": "数学分析"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.406,
+                0.252,
+                0.59,
+                0.315
+            ],
+            "angle": 0,
+            "content": "2025-2026 (2)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.476,
+                0.326,
+                0.522,
+                0.372
+            ],
+            "angle": 0,
+            "content": "20a",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.463,
+                0.475,
+                0.537,
+                0.522
+            ],
+            "angle": 0,
+            "content": "沈超敏"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.378,
+                0.535,
+                0.62,
+                0.583
+            ],
+            "angle": 0,
+            "content": "计算机科学与技术学院"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.953,
+                0.966,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "1 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.034,
+                0.313,
+                0.097
+            ],
+            "angle": 0,
+            "content": "第二十章 曲线积分"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.104,
+                0.283,
+                0.166
+            ],
+            "angle": 0,
+            "content": "§1 第一型曲线积分"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.308,
+                0.633,
+                0.36
+            ],
+            "angle": 0,
+            "content": "本节将研究定义在平面或空间曲线段上的第一型曲线积分.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.414,
+                0.524,
+                0.467
+            ],
+            "angle": 0,
+            "content": "典型物理背景: 非均匀分布的曲线状物体的质量",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.044,
+                0.534,
+                0.313,
+                0.741
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.044,
+                0.534,
+                0.313,
+                0.585
+            ],
+            "angle": 0,
+            "content": "- 第一型曲线积分的定义",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.044,
+                0.69,
+                0.313,
+                0.741
+            ],
+            "angle": 0,
+            "content": "- 第一型曲线积分的计算",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "2 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.18,
+                0.29,
+                0.235
+            ],
+            "angle": 0,
+            "content": "定义 (第一型曲线积分)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.254,
+                0.565,
+                0.303
+            ],
+            "angle": 0,
+            "content": "设物体的密度函数  \\( f(P) \\)  是定义在  \\( \\Omega \\)  上的连续函数.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.308,
+                0.56,
+                0.357
+            ],
+            "angle": 0,
+            "content": "当  \\( \\Omega \\)  是直线段时，定积分就能计算得该物体的质量.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.362,
+                0.817,
+                0.412
+            ],
+            "angle": 0,
+            "content": "现在研究: 当 \\(\\Omega\\) 是平面或空间中某一可求长度的曲线段时, 物体质量的计算.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.504,
+                0.222,
+                0.554
+            ],
+            "angle": 0,
+            "content": "方法与定积分分类似.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.609,
+                0.711,
+                0.663
+            ],
+            "angle": 0,
+            "content": "(1) 分割: 把  \\( \\Omega \\)  分成 n 个可求长度的小曲线段  \\( \\Omega_{i} (i=1,2,\\cdots,n) \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "3 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.054,
+                0.166,
+                0.105
+            ],
+            "angle": 0,
+            "content": "(2) 近似求和:"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.159,
+                0.977,
+                0.314
+            ],
+            "angle": 0,
+            "content": "在每一个 \\(\\Omega_{i}\\) 上任取一点 \\(P_{i}\\). 由于 \\(f(P)\\) 为 \\(\\Omega\\) 上的连续函数, 故当 \\(\\Omega_{i}\\) 的弧长都很小时, 每一小段 \\(\\Omega_{i}\\) 的质量可近似地等于 \\(f(P_{i})\\Delta \\Omega_{i}\\), 其中 \\(\\Delta \\Omega_{i}\\) 为小曲线段 \\(\\Omega_{i}\\) 的长度. 于是在整个 \\(\\Omega\\) 上的质量就近似地等于",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.42,
+                0.314,
+                0.575,
+                0.436
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {i = 1} ^ {n} f (P _ {i}) \\triangle \\Omega_ {i}\n\\]"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.512,
+                0.135,
+                0.564
+            ],
+            "angle": 0,
+            "content": "(3) 求极限"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.617,
+                0.977,
+                0.738
+            ],
+            "angle": 0,
+            "content": "当对  \\( \\Omega \\)  的分割越来越细密 (即  \\( d = \\max_{1 \\leq i \\leq n} \\Delta \\Omega_i \\quad \\rightarrow 0 \\) ) 时, 上述和式的极限就是该物体的质量.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.795,
+                0.977,
+                0.897
+            ],
+            "angle": 0,
+            "content": "求物质曲线段的质量, 与求直线段的质量一样, 也是通过 “分割、近似求和、取极限” 来得到的.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "4 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.076,
+                0.259,
+                0.124
+            ],
+            "angle": 0,
+            "content": "定义（第一型曲线积分）"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.138,
+                0.839,
+                0.294
+            ],
+            "angle": 0,
+            "content": "设 L 为平面上可求长度的曲线段， \\( f(x,y) \\)  为定义在 L 上的函数。对曲线 L 做分割 T，它把 L 分成 n 个可求长度的小曲线段  \\( L_{i} (i=1,2,\\cdots,n) \\) ， \\( L_{i} \\)  的弧长记为  \\( \\Delta s_{i} \\) ，分割 T 的细度为  \\( \\|T\\|=\\max_{1\\leq i\\leq n}\\Delta s_{i} \\) ，在  \\( L_{i} \\)  上任取一点  \\( (\\xi_{i},\\eta_{i})(i=1,2,\\cdots,n) \\) 。若有极限",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.309,
+                0.331,
+                0.551,
+                0.436
+            ],
+            "angle": 0,
+            "content": "\\[\n\\lim _ {\\| T \\| \\to 0} \\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}) \\Delta s _ {i} = J\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.469,
+                0.838,
+                0.555
+            ],
+            "angle": 0,
+            "content": "且 \\(J\\) 的值与分割 \\(\\pmb{T}\\) 与点 \\((\\xi_i,\\eta_i)\\) 的取法无关，则称此极限为 \\(f(x,y)\\) 在 \\(\\pmb{L}\\) 上的第一型曲线积分，记作",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.37,
+                0.555,
+                0.487,
+                0.639
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.716,
+                0.838,
+                0.806
+            ],
+            "angle": 0,
+            "content": "若 \\(L\\) 为空间可求长曲线段, \\(f(x,y,z)\\) 为定义在 \\(L\\) 上的函数, 则可类似地定义 \\(f(x,y,z)\\) 在空间曲线 \\(L\\) 上的第一型曲线积分, 并且记作",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.363,
+                0.837,
+                0.495,
+                0.922
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y, z) \\mathrm{d} s\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "5 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.036,
+                0.085,
+                0.097
+            ],
+            "angle": 0,
+            "content": "性质"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.288,
+                0.978,
+                0.396
+            ],
+            "angle": 0,
+            "content": "1. 若  \\( \\int_{L}f_{i}(x,y)\\mathrm{d}s\\ (i=1,2,\\cdots,k) \\)  存在， \\( c_{i}\\ (i=1,2,\\cdots,k) \\)  为常数，则  \\( \\int_{L}\\sum_{i=1}^{k}c_{i}f_{i}(x,y)\\mathrm{d}s \\)  也存在，且",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.29,
+                0.398,
+                0.705,
+                0.525
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} \\sum_ {i = 1} ^ {k} c _ {i} f _ {i} (x, y) \\mathrm{d} s = \\sum_ {i = 1} ^ {k} c _ {i} \\int_ {L} f _ {i} (x, y) \\mathrm{d} s.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.547,
+                0.977,
+                0.67
+            ],
+            "angle": 0,
+            "content": "2. 若曲线段 L 由曲线  \\( L_{1}, L_{2}, \\cdots, L_{k} \\)  首尾相接而成， \\( \\int_{L_{i}} f(x, y) \\, \\mathrm{d}s (i = 1, 2, \\cdots, k) \\)  都存在，则  \\( \\int_{L} f(x, y) \\, \\mathrm{d}s \\)  也存在，且  \\( \\int_{L} f(x, y) \\, \\mathrm{d}s = \\sum_{i=1}^{k} \\int_{L_{i}} f(x, y) \\, \\mathrm{d}s. \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "6 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.036,
+                0.085,
+                0.097
+            ],
+            "angle": 0,
+            "content": "性质"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.256,
+                0.792,
+                0.315
+            ],
+            "angle": 0,
+            "content": "3. 若 \\(\\int_{L} f(x, y) \\mathrm{d}s\\) 与 \\(\\int_{L} g(x, y) \\mathrm{d}s\\) 都存在, 且在 \\(L\\) 上 \\(f(x, y) \\leq g(x, y)\\), 则",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.351,
+                0.348,
+                0.643,
+                0.45
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s \\leq \\int_ {L} g (x, y) \\mathrm{d} s.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.485,
+                0.572,
+                0.543
+            ],
+            "angle": 0,
+            "content": "4. 若 \\(\\int_{L} f(x, y) \\mathrm{d}s\\) 存在, 则 \\(\\int_{L} |f(x, y)| \\mathrm{d}s\\) 也存在, 且",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.338,
+                0.575,
+                0.661,
+                0.684
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left| \\int_ {L} f (x, y) \\mathrm{d} s \\right| \\leq \\int_ {L} | f (x, y) | \\mathrm{d} s.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.989,
+                0.994
+            ],
+            "angle": 0,
+            "content": "7 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.036,
+                0.083,
+                0.094
+            ],
+            "angle": 0,
+            "content": "性质"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.332,
+                0.636,
+                0.382
+            ],
+            "angle": 0,
+            "content": "5. 若 \\(\\int_{L} f(x, y) \\mathrm{d}s\\) 存在, \\(L\\) 的弧长为 \\(s\\), 则存在常数 \\(c\\), 使得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.402,
+                0.425,
+                0.594,
+                0.525
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = c s,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.561,
+                0.405,
+                0.612
+            ],
+            "angle": 0,
+            "content": "这里 \\(\\inf_L f(x,y) \\leq c \\leq \\sup_L f(x,y)\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.966,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "8 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.036,
+                0.085,
+                0.094
+            ],
+            "angle": 0,
+            "content": "性质"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.104,
+                0.98,
+                0.211
+            ],
+            "angle": 0,
+            "content": "6. 第一型曲线积分的几何意义: 若 \\(L\\) 为坐标平面 \\(Oxy\\) 上的分段光滑曲线, \\(f(x,y)\\) 为 \\(L\\) 上定义的连续非负函数.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.263,
+                0.98,
+                0.373
+            ],
+            "angle": 0,
+            "content": "由第一型曲线的定义，易见以 \\(L\\) 为准线，母线平行于 \\(z\\) 轴的柱面上截取 \\(0 \\leq z \\leq f(x, y)\\) 的部分的面积就是 \\(\\int_{L} f(x, y) ds\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.309,
+                0.432,
+                0.691,
+                0.968
+            ],
+            "angle": 0,
+            "content": "z\nz = f(x, y)\nO\nx\ny\nL",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.479,
+                0.982,
+                0.587,
+                0.999
+            ],
+            "angle": 0,
+            "content": "图20-1"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "9 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.015,
+                0.034,
+                0.335,
+                0.095
+            ],
+            "angle": 0,
+            "content": "第一型曲线积分的计算"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.154,
+                0.162,
+                0.21
+            ],
+            "angle": 0,
+            "content": "定理 (20.1)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.226,
+                0.851,
+                0.35
+            ],
+            "angle": 0,
+            "content": "设有光滑曲线 \\(L: \\left\\{ \\begin{array}{ll} x = \\varphi(t), & t \\in [\\alpha, \\beta], \\\\ y = \\psi(t), \\end{array} \\right.\\) 为定义在 \\(L\\) 上的连续函数，则",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.231,
+                0.388,
+                0.977,
+                0.498
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t. \\tag {3}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.59,
+                0.581,
+                0.641
+            ],
+            "angle": 0,
+            "content": "证 由弧长公式知道, L 上由  \\( t = t_{i-1} \\)  到  \\( t = t_{i} \\)  的弧长",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.334,
+                0.679,
+                0.662,
+                0.79
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Delta s _ {i} = \\int_ {t _ {i - 1}} ^ {t _ {i}} \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "10 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.208,
+                0.539,
+                0.263
+            ],
+            "angle": 0,
+            "content": "由  \\( \\sqrt{\\varphi^{\\prime2}(t)+\\psi^{\\prime2}(t)} \\)  的连续性与积分中值定理, 有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.243,
+                0.301,
+                0.754,
+                0.381
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Delta s _ {i} = \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} \\Delta t _ {i} \\quad (t _ {i - 1} <   \\tau_ {i} ^ {\\prime} <   t _ {i}).\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.418,
+                0.073,
+                0.464
+            ],
+            "angle": 0,
+            "content": "所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.154,
+                0.465,
+                0.845,
+                0.59
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}) \\Delta s _ {i} = \\sum_ {i = 1} ^ {n} f (\\varphi (\\tau_ {i} ^ {\\prime \\prime}), \\psi (\\tau_ {i} ^ {\\prime \\prime})) \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} \\Delta t _ {i},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.61,
+                0.264,
+                0.664
+            ],
+            "angle": 0,
+            "content": "这里 \\(t_{i - 1}\\leq \\tau_i^\\prime ,\\tau_i^{\\prime \\prime}\\leq t_i.\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "11 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.033,
+                0.05,
+                0.078
+            ],
+            "angle": 0,
+            "content": "设",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.095,
+                0.078,
+                0.903,
+                0.2
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sigma = \\sum_ {i = 1} ^ {n} f \\left(\\varphi (\\tau_ {i} ^ {\\prime \\prime}), \\psi (\\tau_ {i} ^ {\\prime \\prime})\\right) \\left[ \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} - \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime})} \\right] \\Delta t _ {i},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.223,
+                0.074,
+                0.272
+            ],
+            "angle": 0,
+            "content": "则有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.413,
+                0.269,
+                0.584,
+                0.393
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}) \\Delta s _ {i}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.228,
+                0.415,
+                0.977,
+                0.54
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\sum_ {i = 1} ^ {n} f \\left(\\varphi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right), \\psi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)\\right) \\sqrt {\\varphi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right) + \\psi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)} \\Delta t _ {i} + \\sigma . \\tag {4}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.563,
+                0.729,
+                0.616
+            ],
+            "angle": 0,
+            "content": "令  \\( \\Delta t = \\max\\left\\{\\Delta t_{1}, \\Delta t_{2}, \\cdots, \\Delta t_{n}\\right\\} \\) ，则当  \\( \\|T\\| \\to 0 \\)  时，必有  \\( \\Delta t \\to 0 \\) .",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.67,
+                0.248,
+                0.741
+            ],
+            "angle": 0,
+            "content": "下面证明  \\( \\lim_{\\Delta t\\to0}\\sigma=0. \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.234,
+                0.782,
+                0.763,
+                0.89
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {a} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "12 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.212,
+                0.978,
+                0.32
+            ],
+            "angle": 0,
+            "content": "因为复合函数 \\(f(\\varphi(t), \\psi(t))\\) 关于 \\(t\\) 连续, 所以在闭区间 \\([a, \\beta]\\) 上有界, 即存在常数 \\(M\\), 使对一切 \\(t \\in [\\alpha, \\beta]\\) 都有 \\(|f(\\varphi(t), \\psi(t))| \\leq M\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.371,
+                0.977,
+                0.476
+            ],
+            "angle": 0,
+            "content": "再由  \\( \\sqrt{\\varphi^{r2}(t)+\\psi^{r2}(t)} \\)  在  \\( [\\alpha,\\beta] \\)  上连续, 所以它在  \\( [\\alpha,\\beta] \\)  上一致连续, 即对任给的  \\( \\varepsilon>0 \\) , 必存在  \\( \\delta>0 \\) , 使当  \\( \\Delta t<\\delta \\)  时,",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.242,
+                0.51,
+                0.75,
+                0.616
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left| \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime})} - \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} \\right| <   \\varepsilon ,\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "13 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.072,
+                0.073,
+                0.12
+            ],
+            "angle": 0,
+            "content": "从而",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.34,
+                0.119,
+                0.659,
+                0.242
+            ],
+            "angle": 0,
+            "content": "\\[\n| \\sigma | \\leq \\varepsilon M \\sum_ {i = 1} ^ {n} \\Delta t _ {i} = \\varepsilon M (b - a)\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.264,
+                0.417,
+                0.314
+            ],
+            "angle": 0,
+            "content": "所以 \\(\\lim_{\\Delta t\\to 0}\\sigma = 0\\) ，再由定积分定义",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.234,
+                0.354,
+                0.761,
+                0.592
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\lim _ {\\Delta t \\to 0} \\sum_ {i = 1} ^ {n} f \\left(\\varphi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right), \\psi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)\\right) \\sqrt {\\varphi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right) + \\psi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)} \\Delta t _ {i} \\\\ = \\int_ {a} ^ {b} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.631,
+                0.575,
+                0.684
+            ],
+            "angle": 0,
+            "content": "因此当在 (4) 式两边取极限后, 即得所要证的 (3) 式.",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.236,
+                0.721,
+                0.977,
+                0.829
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t \\tag {3}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "14 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.015,
+                0.948,
+                0.069
+            ],
+            "angle": 0,
+            "content": "当曲线 L 由方程  \\( y = \\psi(x), x \\in [a, b] \\)  表示，且  \\( \\psi(x) \\)  在  \\( [a, b] \\)  上有连续的导函数时，(3) 为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.265,
+                0.092,
+                0.731,
+                0.2
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {a} ^ {b} f (x, \\psi (x)) \\sqrt {1 + \\psi^ {\\prime 2} (x)} \\mathrm{d} x;\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.223,
+                0.968,
+                0.276
+            ],
+            "angle": 0,
+            "content": "当曲线 L 由方程  \\( x = \\varphi(y), y \\in [c, d] \\)  表示，且  \\( \\varphi(y) \\)  在  \\( [c, d] \\)  上有连续导函数时，(3) 式成为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.27,
+                0.298,
+                0.728,
+                0.408
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {c} ^ {d} f (\\varphi (y), y) \\sqrt {1 + \\varphi^ {\\prime 2} (y)} \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.237,
+                0.831,
+                0.977,
+                0.939
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t \\tag {3}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "15 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.156,
+                0.093,
+                0.215
+            ],
+            "angle": 0,
+            "content": "例 (1)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.235,
+                0.906,
+                0.36
+            ],
+            "angle": 0,
+            "content": "设 \\(L = \\left\\{ \\begin{array}{ll}x = a\\cos \\theta \\\\ y = a\\sin \\theta \\end{array} \\right.\\) \\(0\\leq \\theta \\leq \\pi\\) 是半圆周.试计算第一型曲线积分 \\(\\int_L(x^2 +y^2)\\mathrm{d}s.\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.46,
+                0.05,
+                0.51
+            ],
+            "angle": 0,
+            "content": "解",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.255,
+                0.505,
+                0.744,
+                0.66
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} \\left(x ^ {2} + y ^ {2}\\right) \\mathrm{d} s = \\int_ {0} ^ {\\pi} a ^ {2} \\sqrt {a ^ {2} (\\cos^ {2} t + \\sin^ {2} t)} \\mathrm{d} t \\\\ = a ^ {3} \\pi . \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "16 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.017,
+                0.092,
+                0.077
+            ],
+            "angle": 0,
+            "content": "例 (2)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.088,
+                0.92,
+                0.15
+            ],
+            "angle": 0,
+            "content": "设 L 是  \\( y^{2}=4x \\)  从  \\( O(0,0) \\)  到  \\( A(1,2) \\)  一段 (图 20-2)，试计算第一型曲线积分  \\( \\int_{L}y\\,ds \\) .",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.243,
+                0.05,
+                0.292
+            ],
+            "angle": 0,
+            "content": "解",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.124,
+                0.352,
+                0.354,
+                0.822
+            ],
+            "angle": 0,
+            "content": "| x | y |\n|---|---|\n| 0 | 0 |\n| 1 | 4x |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.156,
+                0.84,
+                0.26,
+                0.894
+            ],
+            "angle": 0,
+            "content": "图20-2"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.553,
+                0.4,
+                0.874,
+                0.525
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} y \\mathrm{d} s = \\int_ {0} ^ {2} y \\sqrt {1 + (\\frac {d x}{d y}) ^ {2}} \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.638,
+                0.533,
+                0.856,
+                0.695
+            ],
+            "angle": 0,
+            "content": "\\[\n= 2 \\cdot \\frac {2}{3} \\left(1 + \\frac {y ^ {2}}{4}\\right) ^ {\\frac {3}{2}} \\bigg | _ {0} ^ {2}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.638,
+                0.703,
+                0.784,
+                0.795
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\frac {4}{3} (2 \\sqrt {2} - 1)\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "17 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.23,
+                0.978,
+                0.335
+            ],
+            "angle": 0,
+            "content": "仿照定理 20.1, 对于空间曲线积分 (2), 当曲线 L 由参量方程  \\( x = \\varphi(t) \\) ,  \\( y = \\psi(t) \\) ,  \\( z = \\chi(t) \\) ,  \\( t \\in [\\alpha, \\beta] \\)  表示时, 其计算公式为:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.23,
+                0.372,
+                0.977,
+                0.592
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} f (x, y, z) \\mathrm{d} s \\\\ = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t), \\chi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t) + \\chi^ {\\prime 2} (t)} d t. \\tag {7} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "18 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.104,
+                0.096,
+                0.165
+            ],
+            "angle": 0,
+            "content": "例 (3)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.176,
+                0.915,
+                0.238
+            ],
+            "angle": 0,
+            "content": "计算 \\(\\int_{L}x^{2}\\mathrm{d}s,\\) 其中 \\(L\\) 为球面 \\(x^{2} + y^{2} + z^{2} = a^{2}\\) 被平面 \\(x + y + z = 0\\) 所截得的圆周",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.328,
+                0.179,
+                0.378
+            ],
+            "angle": 0,
+            "content": "解 由对称性知",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.331,
+                0.374,
+                0.668,
+                0.474
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} x ^ {2} \\mathrm{d} s = \\int_ {L} y ^ {2} \\mathrm{d} s = \\int_ {L} z ^ {2} \\mathrm{d} s,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.491,
+                0.074,
+                0.54
+            ],
+            "angle": 0,
+            "content": "所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.319,
+                0.532,
+                0.68,
+                0.752
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} x ^ {2} \\mathrm{d} s = \\frac {1}{3} \\int_ {L} \\left(x ^ {2} + y ^ {2} + z ^ {2}\\right) \\mathrm{d} s \\\\ = \\frac {a ^ {2}}{3} \\int_ {L} \\mathrm{d} s = \\frac {2}{3} \\pi a ^ {3}. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "19 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.047,
+                0.105,
+                0.102
+            ],
+            "angle": 0,
+            "content": "例 \\( ^{*} \\) 4"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.12,
+                0.526,
+                0.197
+            ],
+            "angle": 0,
+            "content": "计算 \\(\\int_{L}\\left(x^{\\frac{4}{3}} + y^{\\frac{4}{3}} + x + y\\right)\\mathrm{d}s,\\) 其中 \\(L\\) 为内摆线",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.414,
+                0.235,
+                0.572,
+                0.3
+            ],
+            "angle": 0,
+            "content": "\\[\nx ^ {\\frac {4}{3}} + y ^ {\\frac {4}{3}} = a ^ {\\frac {4}{3}}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.393,
+                0.399,
+                0.448
+            ],
+            "angle": 0,
+            "content": "解 由对称性,  \\( \\int_{L} x \\, ds = \\int_{L} y \\, ds = 0, \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.311,
+                0.485,
+                0.686,
+                0.589
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} x ^ {\\frac {4}{3}} \\mathrm{d} s = \\int_ {L} y ^ {\\frac {4}{3}} \\mathrm{d} s = 4 \\int_ {L _ {1}} x ^ {\\frac {4}{3}} \\mathrm{d} s,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.625,
+                0.616,
+                0.678
+            ],
+            "angle": 0,
+            "content": "其中  \\( L_{1}=\\{(x,y)\\in L,x,y\\geq0\\} \\) . 而内摆线的参数方程为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.31,
+                0.716,
+                0.684,
+                0.82
+            ],
+            "angle": 0,
+            "content": "\\[\nx = a \\cos^ {3} t, y = a \\sin^ {3} t, t \\in \\left[ 0, \\frac {\\pi}{2} \\right].\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "20 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.022,
+                0.182,
+                0.073,
+                0.228
+            ],
+            "angle": 0,
+            "content": "因此",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.184,
+                0.264,
+                0.814,
+                0.543
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} \\left(x ^ {\\frac {4}{3}} + y ^ {\\frac {4}{3}} + x + y\\right) d s = 8 \\int_ {L} x ^ {\\frac {4}{3}} d s \\\\ = 8 \\int_ {0} ^ {\\frac {\\pi}{2}} a ^ {\\frac {4}{3}} \\cos^ {4} t \\cdot 3 a \\sin t \\cos t d t \\\\ = 4 a ^ {\\frac {7}{3}}. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.315,
+                0.58,
+                0.682,
+                0.68
+            ],
+            "angle": 0,
+            "content": "\\[\nx = a \\cos^ {3} t, y = a \\sin^ {3} t, t \\in \\left[ 0, \\frac {\\pi}{2} \\right].\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "21 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.0,
+                0.104,
+                0.044
+            ],
+            "angle": 0,
+            "content": "例 (*5)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.06,
+                0.739,
+                0.115
+            ],
+            "angle": 0,
+            "content": "求圆柱面 \\(x^{2} + y^{2} = a^{2}\\) 被圆柱面 \\(x^{2} + z^{2} = a^{2}\\) 所包围部分的面积 \\(A\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.206,
+                0.768,
+                0.266
+            ],
+            "angle": 0,
+            "content": "解 图中直影线部分为被围柱面在第一卦限的部分, 它的面积为  \\( A_{0} = \\frac{A}{8} \\) .",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.312,
+                0.978,
+                0.417
+            ],
+            "angle": 0,
+            "content": "把 \\(Oxy\\) 平面上的 \\(x^{2} + y^{2} = a^{2}\\) 位于第一象限的四分之一圆周记为 \\(\\pmb{L}\\), 则被围柱面在第一卦限部分正是以曲线 \\(\\pmb{L}\\) 为准线母线平行于 \\(z\\) 轴的 \\(0 \\leq z \\leq \\sqrt{a^2 - x^2}\\) 的那部分柱面.",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.37,
+                0.5,
+                0.627,
+                0.851
+            ],
+            "angle": 0,
+            "content": "z\nA₀\nx² + y² = a²\ny\nx",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.45,
+                0.858,
+                0.542,
+                0.904
+            ],
+            "angle": 0,
+            "content": "图20-3"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "22 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.015,
+                0.522,
+                0.064
+            ],
+            "angle": 0,
+            "content": "由第一型曲面积分的几何意义可知, 它的面积为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.381,
+                0.08,
+                0.604,
+                0.176
+            ],
+            "angle": 0,
+            "content": "\\[\nA _ {0} = \\int_ {L} \\sqrt {a ^ {2} - x ^ {2}} \\mathrm{ds}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.192,
+                0.554,
+                0.246
+            ],
+            "angle": 0,
+            "content": "\\(L\\) 的参数方程为: \\(x = a \\cos t, y = a \\sin t, 0 \\leq t \\leq \\frac{\\pi}{2}\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.261,
+                0.264,
+                0.735,
+                0.374
+            ],
+            "angle": 0,
+            "content": "\\[\nA _ {0} = \\int_ {L} \\sqrt {a ^ {2} - x ^ {2}} \\mathrm{ds} = \\int_ {0} ^ {\\pi / 2} a \\sqrt {1 - \\cos^ {2} t} a \\mathrm{dt}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.298,
+                0.378,
+                0.539,
+                0.487
+            ],
+            "angle": 0,
+            "content": "\\[\n= a ^ {2} \\int_ {0} ^ {\\pi / 2} \\sin t \\mathrm{d} t = a ^ {2}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.503,
+                0.252,
+                0.552
+            ],
+            "angle": 0,
+            "content": "因此， \\(A = 8A_{0} = 8a^{2}\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.39,
+                0.616,
+                0.609,
+                0.914
+            ],
+            "angle": 0,
+            "content": "z\nA₀\nx² + y² = a²\ny\nx",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.457,
+                0.921,
+                0.536,
+                0.96
+            ],
+            "angle": 0,
+            "content": "图20-3"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "23 / 26"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.015,
+                0.978,
+                0.069
+            ],
+            "angle": 0,
+            "content": "注 由第一型曲线积分的定义, 线密度为  \\( \\rho(x,y) \\)  的曲线状物体对于 x, y 轴的转动惯量分别为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.279,
+                0.092,
+                0.72,
+                0.192
+            ],
+            "angle": 0,
+            "content": "\\[\nI _ {x} = \\int_ {L} y ^ {2} \\rho (x, y) \\mathrm{d} s \\text {和} I _ {y} = \\int_ {L} x ^ {2} \\rho (x, y) \\mathrm{d} s\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.254,
+                0.092,
+                0.309
+            ],
+            "angle": 0,
+            "content": "例 (6)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.325,
+                0.424,
+                0.392
+            ],
+            "angle": 0,
+            "content": "求线密度为 \\(\\rho (x,y) = \\frac{y}{\\sqrt{1 + x^2}}\\) 的曲线段",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.38,
+                0.429,
+                0.617,
+                0.478
+            ],
+            "angle": 0,
+            "content": "\\[\nL: y = \\ln x, 1 \\leq x \\leq 2\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.523,
+                0.252,
+                0.573
+            ],
+            "angle": 0,
+            "content": "对于 y 轴的转动惯量.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.667,
+                0.049,
+                0.714
+            ],
+            "angle": 0,
+            "content": "解",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.249,
+                0.707,
+                0.75,
+                0.935
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} I _ {y} = \\int_ {L} \\frac {x ^ {2} y}{\\sqrt {1 + x ^ {2}}} \\mathrm{d} s = \\int_ {1} ^ {2} \\frac {x ^ {2} \\ln x}{\\sqrt {1 + x ^ {2}}} \\sqrt {1 + \\frac {1}{x ^ {2}}} \\mathrm{d} x \\\\ = \\int_ {1} ^ {2} x \\ln x \\mathrm{d} x = \\ln 4 - \\frac {3}{4}. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "24 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.035,
+                0.148,
+                0.095
+            ],
+            "angle": 0,
+            "content": "往年试题"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.018,
+                0.104,
+                0.359,
+                0.153
+            ],
+            "angle": 0,
+            "content": "3、（8 分）计算第一型曲线积分"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.42,
+                0.15,
+                0.578,
+                0.248
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} (x ^ {2} + y ^ {2}) d s,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.256,
+                0.179,
+                0.306
+            ],
+            "angle": 0,
+            "content": "其中 \\(L\\) 为曲线",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.211,
+                0.328,
+                0.784,
+                0.388
+            ],
+            "angle": 0,
+            "content": "\\[\nx = a (\\cos t + t \\sin t), y = a (\\sin t - t \\cos t), 0 \\leq t \\leq 2 \\pi .\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.284,
+                0.462,
+                0.707,
+                0.552
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {d x}{d t} = a t \\cos t ^ {\\prime} \\quad \\frac {d y}{d t} = a t \\sin t ^ {\\prime} 2 ^ {\\prime}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.24,
+                0.587,
+                0.632,
+                0.67
+            ],
+            "angle": 0,
+            "content": "\\[\nd s = \\sqrt {(\\frac {d x}{d t}) ^ {2} + (\\frac {d y}{d t}) ^ {2}} d t = a + d t 2 ^ {\\prime}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.22,
+                0.721,
+                0.788,
+                0.81
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} (x ^ {2} + y ^ {2}) d s = \\int_ {0} ^ {2 \\pi} [ a ^ {2} (\\cot t + t \\sin t) ^ {2} + a ^ {2} (\\sin t - t \\cot t) ^ {2} ] a t d t.\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.334,
+                0.843,
+                0.507,
+                0.929
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\int_ {0} ^ {2 \\pi} a ^ {3} (1 + t ^ {2}) t d t\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.334,
+                0.929,
+                0.567,
+                0.999
+            ],
+            "angle": 0,
+            "content": "\\[\n= 2 \\pi^ {2} a ^ {3} (1 + 2 \\pi^ {2}) 2 ^ {\\prime}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "25 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.017,
+                0.035,
+                0.085,
+                0.094
+            ],
+            "angle": 0,
+            "content": "作业"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.301,
+                0.09,
+                0.345
+            ],
+            "angle": 0,
+            "content": "P. 206",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.406,
+                0.07,
+                0.456
+            ],
+            "angle": 0,
+            "content": "1 单",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.516,
+                0.038,
+                0.554
+            ],
+            "angle": 0,
+            "content": "2",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.623,
+                0.037,
+                0.661
+            ],
+            "angle": 0,
+            "content": "3",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "26 / 26"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.434,
+                0.178,
+                0.564,
+                0.24
+            ],
+            "angle": 0,
+            "content": "数学分析"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.406,
+                0.252,
+                0.59,
+                0.315
+            ],
+            "angle": 0,
+            "content": "2025-2026 (2)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.475,
+                0.323,
+                0.523,
+                0.373
+            ],
+            "angle": 0,
+            "content": "20b",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.461,
+                0.475,
+                0.537,
+                0.523
+            ],
+            "angle": 0,
+            "content": "沈超敏"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.378,
+                0.535,
+                0.62,
+                0.583
+            ],
+            "angle": 0,
+            "content": "计算机科学与技术学院"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.953,
+                0.966,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "1 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.034,
+                0.611,
+                0.1
+            ],
+            "angle": 0,
+            "content": "第二十章 曲线积分 §2 第二型曲线积分"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.279,
+                0.767,
+                0.333
+            ],
+            "angle": 0,
+            "content": "第二型曲线积分与第一型曲线积分不同：在有方向的曲线上定义的积分",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.384,
+                0.747,
+                0.436
+            ],
+            "angle": 0,
+            "content": "物理背景：求变力沿曲线作的功，而这类问题显然与曲线的方向有关.",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.044,
+                0.501,
+                0.317,
+                0.682
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.044,
+                0.501,
+                0.314,
+                0.554
+            ],
+            "angle": 0,
+            "content": "- 第二型曲线积分的定义",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.044,
+                0.567,
+                0.314,
+                0.618
+            ],
+            "angle": 0,
+            "content": "- 第二型曲线积分的计算",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.044,
+                0.632,
+                0.289,
+                0.682
+            ],
+            "angle": 0,
+            "content": "- 两类曲线积分的联系",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.966,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "2 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.034,
+                0.339,
+                0.097
+            ],
+            "angle": 0,
+            "content": "第二型曲线积分的定义"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.152,
+                0.98,
+                0.256
+            ],
+            "angle": 0,
+            "content": "例如: 一质点受力 \\(F(x, y)\\) 的作用, 沿平面曲线 \\(L\\) 从点 \\(A\\) 移动到点 \\(B\\), 求力 \\(F(x, y)\\) 所作的功.",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.375,
+                0.372,
+                0.615,
+                0.79
+            ],
+            "angle": 0,
+            "content": "y\nB(Mₙ)\nMₙ₋₁\nL\n(x,y)\nM₁\nM₂\nA(M₀)\nQ\nP\nF\nO\nx",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.459,
+                0.804,
+                0.534,
+                0.843
+            ],
+            "angle": 0,
+            "content": "图20-2"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "3 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.158,
+                0.98,
+                0.328
+            ],
+            "angle": 0,
+            "content": "解 在曲线 AB 内插入 n-1 个分点  \\( M_{1}, M_{2}, \\cdots, M_{n-1} \\) ，它们与  \\( A = M_{0}, B = M_{n} \\)  一起把有向曲线 AB 分成 n 个有向小曲线段  \\( M_{i-1}M_{i} (i = 1, 2, \\cdots, n) \\) 。若记小曲线段  \\( M_{i-1}M_{i} \\)  的弧长为  \\( \\triangle s_{i} \\) ，则分割 T 的细度为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.406,
+                0.332,
+                0.592,
+                0.409
+            ],
+            "angle": 0,
+            "content": "\\[\n\\| T \\| = \\max _ {1 \\leq i \\leq n} \\Delta s _ {i}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.43,
+                0.772,
+                0.486
+            ],
+            "angle": 0,
+            "content": "设力  \\( F(x,y) \\)  在 x 轴和 y 轴方向的投影分别为  \\( P(x,y) \\)  与  \\( Q(x,y) \\) ，那么",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.344,
+                0.527,
+                0.641,
+                0.582
+            ],
+            "angle": 0,
+            "content": "\\[\nF (x, y) = (P (x, y), Q (x, y)).\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.62,
+                0.978,
+                0.739
+            ],
+            "angle": 0,
+            "content": "又设小曲线段  \\( \\widehat{M_{i-1}M_i} \\)  在 x 轴和 y 轴上的投影分别为  \\( \\Delta x_i = x_i - x_{i-1} \\)  与  \\( \\Delta y_i = y_i - y_{i-1} \\) ，其中  \\( (x_i, y_i) \\)  与  \\( (x_{i-1}, y_{i-1}) \\)  分别为点  \\( M_i \\)  与  \\( M_{i-1} \\)  的坐标.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "4 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.087,
+                0.806,
+                0.156
+            ],
+            "angle": 0,
+            "content": "记 \\(L_{M_{i - 1}M_i} = (\\Delta x_i,\\Delta y_i)\\) ，于是力 \\(F(x,y)\\) 在小曲线段 \\(\\widehat{M_{i - 1}M_i}\\) 上所作的功",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.195,
+                0.196,
+                0.802,
+                0.255
+            ],
+            "angle": 0,
+            "content": "\\[\nW _ {i} \\approx F (\\xi_ {i}, \\eta_ {i}) \\cdot L _ {M _ {i - 1} M _ {i}} = P (\\xi_ {i}, \\eta_ {i}) \\Delta \\pmb {x} _ {i} + Q (\\xi_ {i}, \\eta_ {i}) \\Delta y _ {i},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.294,
+                0.482,
+                0.36
+            ],
+            "angle": 0,
+            "content": "其中 \\( (\\xi_{i},\\eta_{i}) \\) 为小曲线段 \\( \\widehat{M_{i-1}M_{i}} \\) 上任一点.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.413,
+                0.531,
+                0.467
+            ],
+            "angle": 0,
+            "content": "因而力  \\( F(x,y) \\)  沿曲线 AB 所作的功近似地等于",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.224,
+                0.505,
+                0.763,
+                0.63
+            ],
+            "angle": 0,
+            "content": "\\[\nW = \\sum_ {i = 1} ^ {n} W _ {i} \\approx \\sum_ {i = 1} ^ {n} P (\\xi_ {i}, \\eta_ {i}) \\Delta x _ {i} + \\sum_ {i = 1} ^ {n} Q (\\xi_ {i}, \\eta_ {i}) \\Delta y _ {i}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.669,
+                0.661,
+                0.723
+            ],
+            "angle": 0,
+            "content": "当细度  \\( \\|T\\|\\to0 \\)  时，上式右边和式的极限就应该是所求的功.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.776,
+                0.464,
+                0.826
+            ],
+            "angle": 0,
+            "content": "这种类型的和式极限就是第二型曲线积分.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "5 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.078,
+                0.224,
+                0.121
+            ],
+            "angle": 0,
+            "content": "定义（第二型曲线积分）"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.13,
+                0.711,
+                0.206
+            ],
+            "angle": 0,
+            "content": "设函数 \\(P(x,y)\\) 与 \\(Q(x,y)\\) 定义在平面有向可求长度曲线 \\(L:AB\\) 上.对 \\(L\\) 的任一分割 \\(T\\) 它把 \\(L\\) 分成 \\(n\\) 个小曲线段",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.261,
+                0.202,
+                0.47,
+                0.252
+            ],
+            "angle": 0,
+            "content": "\\[\n\\widehat {M _ {i - 1} M _ {i}} \\quad (i = 1, 2, \\dots , n),\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.267,
+                0.712,
+                0.353
+            ],
+            "angle": 0,
+            "content": "其中 \\(M_0 = A, M_n = B\\). 记个小曲线段 \\(\\widehat{M_{i-1}M_i}\\) 的弧长为 \\(\\Delta s_i\\), 分割 \\(T\\) 的细度 \\(\\| T \\| = \\max_{1 \\leq i \\leq n} \\Delta s_i\\). 又设 \\(T\\) 的分点 \\(M_i\\) 的坐标为 \\((x_i, y_i)\\), 并记",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.155,
+                0.384,
+                0.577,
+                0.423
+            ],
+            "angle": 0,
+            "content": "\\[\n\\Delta x _ {i} = x _ {i} - x _ {i - 1}, \\quad \\Delta y _ {i} = y _ {i} - y _ {i - 1}, \\quad (i = 1, 2, \\dots , n).\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.449,
+                0.43,
+                0.498
+            ],
+            "angle": 0,
+            "content": "在每个小曲线段 \\(\\widehat{M_{i - 1}M_i}\\) 上任取一点 \\((\\xi_i,\\eta_i)\\) ，若极限",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.181,
+                0.527,
+                0.55,
+                0.616
+            ],
+            "angle": 0,
+            "content": "\\[\n\\lim _ {\\| | T \\| \\rightarrow 0} \\sum_ {i = 1} ^ {n} P (\\xi_ {i}, \\eta_ {i}) \\Delta x _ {i} + \\lim _ {\\| T \\| \\rightarrow 0} \\sum_ {i = 1} ^ {n} Q (\\xi_ {i}, \\eta_ {i}) \\Delta y _ {i}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.644,
+                0.712,
+                0.718
+            ],
+            "angle": 0,
+            "content": "存在且与分割 \\(T\\) 与点 \\((\\xi_i, \\eta_i)\\) 的取法无关，则称此极限为函数 \\(P(x, y), Q(x, y)\\) 沿有向曲线 \\(L\\) 上的第二型曲线积分，记为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.269,
+                0.716,
+                0.464,
+                0.786
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} P (x, y) \\mathrm{d} x + Q (x, y) \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.027,
+                0.8,
+                0.049,
+                0.836
+            ],
+            "angle": 0,
+            "content": "或",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.26,
+                0.832,
+                0.712,
+                0.903
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {A B} P (x, y) \\mathrm{d} x + Q (x, y) \\mathrm{d} y. \\tag {1}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "6 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.185,
+                0.289,
+                0.234
+            ],
+            "angle": 0,
+            "content": "上述积分（1）也可写作或",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.348,
+                0.231,
+                0.654,
+                0.335
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} P (x, y) \\mathrm{d} x + \\int_ {L} Q (x, y) \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.334,
+                0.348,
+                0.665,
+                0.453
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {A B} P (x, y) \\mathrm{d} x + \\int_ {A B} Q (x, y) \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.469,
+                0.369,
+                0.522
+            ],
+            "angle": 0,
+            "content": "为书写简洁起见, (1) 式常简写成",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.3,
+                0.558,
+                0.698,
+                0.66
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y \\text {或} \\int_ {A B} P \\mathrm{d} x + Q \\mathrm{d} y.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "7 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.142,
+                0.36,
+                0.193
+            ],
+            "angle": 0,
+            "content": "若 L 为封闭的有向曲线，则记为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.408,
+                0.188,
+                0.977,
+                0.285
+            ],
+            "angle": 0,
+            "content": "\\[\n\\oint_ {L} P \\mathrm{d} x + Q \\mathrm{d} y. \\tag {2}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.306,
+                0.806,
+                0.359
+            ],
+            "angle": 0,
+            "content": "若记  \\( F(x,y)=(P(x,y),Q(x,y)) \\) ,  \\( \\mathrm{d}s=(\\mathrm{d}x,\\mathrm{d}y) \\) ，则(1)式可写成向量形式",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.374,
+                0.396,
+                0.977,
+                0.495
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} F \\cdot \\mathrm{d} s \\text {或} \\int_ {A B} F \\cdot \\mathrm{d} s. \\tag {3}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.531,
+                0.816,
+                0.585
+            ],
+            "angle": 0,
+            "content": "于是, 力  \\( F(x,y)=(P(x,y),Q(x,y)) \\)  沿有向曲线 L:AB 对质点所作的功为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.331,
+                0.622,
+                0.665,
+                0.72
+            ],
+            "angle": 0,
+            "content": "\\[\nW = \\int_ {L} P (x, y) \\mathrm{d} x + Q (x, y) \\mathrm{d} y.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "8 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.208,
+                0.978,
+                0.318
+            ],
+            "angle": 0,
+            "content": "若 \\(L\\) 为空间有向可求长曲线, \\(P(x,y,z), Q(x,y,z), R(x,y,z)\\) 为定义在 \\(L\\) 上的函数, 则可按上述办法, 类似地定义沿空间有向曲线 \\(L\\) 上的第二型曲线积分, 并记为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.261,
+                0.354,
+                0.977,
+                0.452
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} P (x, y, z) \\mathrm{d} x + Q (x, y, z) \\mathrm{d} y + R (x, y, z) \\mathrm{d} z, \\tag {4}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.49,
+                0.122,
+                0.54
+            ],
+            "angle": 0,
+            "content": "或简写成",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.368,
+                0.535,
+                0.629,
+                0.635
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "9 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.16,
+                0.073,
+                0.207
+            ],
+            "angle": 0,
+            "content": "当把",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.294,
+                0.206,
+                0.703,
+                0.262
+            ],
+            "angle": 0,
+            "content": "\\[\nF (x, y) = (P (x, y), Q (x, y), R (x, y)) \\text {与}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.295,
+                0.274,
+                0.491,
+                0.324
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{d} s = (\\mathrm{d} x, \\mathrm{d} y, \\mathrm{d} z)\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.351,
+                0.591,
+                0.403
+            ],
+            "angle": 0,
+            "content": "看作三维向量时, (4) 式也可表示成 (3) 式的向量形式.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.457,
+                0.978,
+                0.56
+            ],
+            "angle": 0,
+            "content": "第二型曲线积分与曲线 \\(L\\) 的方向有关．对同一曲线，当方向由 \\(A\\) 到 \\(B\\) 改为由 \\(B\\) 到 \\(A\\) 时，每一小曲线段的方向改变，从而所得的 \\(\\Delta x_{i},\\Delta y_{i}\\) 也随之改变符号，故有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.281,
+                0.598,
+                0.977,
+                0.699
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {A B} P \\mathrm{d} x + Q \\mathrm{d} y = - \\int_ {B A} P \\mathrm{d} x + Q \\mathrm{d} y. \\tag {5}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "10 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.16,
+                0.073,
+                0.207
+            ],
+            "angle": 0,
+            "content": "当把",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.294,
+                0.206,
+                0.703,
+                0.262
+            ],
+            "angle": 0,
+            "content": "\\[\nF (x, y) = \\left(P (x, y), Q (x, y), R (x, y)\\right) \\text {与}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.295,
+                0.274,
+                0.491,
+                0.324
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{d} s = (\\mathrm{d} x, \\mathrm{d} y, \\mathrm{d} z)\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.351,
+                0.591,
+                0.403
+            ],
+            "angle": 0,
+            "content": "看作三维向量时, (4) 式也可表示成 (3) 式的向量形式.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.456,
+                0.978,
+                0.562
+            ],
+            "angle": 0,
+            "content": "第二型曲线积分与曲线 \\(L\\) 的方向有关．对同一曲线，当方向由 \\(A\\) 到 \\(B\\) 改为由 \\(B\\) 到 \\(A\\) 时，每一小曲线段的方向改变，从而所得的 \\(\\Delta x_{i},\\Delta y_{i}\\) 也随之改变符号，故有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.281,
+                0.598,
+                0.977,
+                0.699
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {A B} P \\mathrm{d} x + Q \\mathrm{d} y = - \\int_ {B A} P \\mathrm{d} x + Q \\mathrm{d} y. \\tag {5}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "10 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.132,
+                0.978,
+                0.238
+            ],
+            "angle": 0,
+            "content": "而第一型曲线积分的被积表达式只是函数 \\( f(x, y) \\) 与弧长的乘积，它与曲线 \\( L \\) 的方向无关。这是两种类型曲线积分的一个重要区别。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.291,
+                0.698,
+                0.345
+            ],
+            "angle": 0,
+            "content": "类似与第一型曲线积分, 第二型曲线积分也有如下一些主要性质:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.387,
+                0.979,
+                0.503
+            ],
+            "angle": 0,
+            "content": "1. 若  \\( \\int_{L} P_{i} \\, dx + Q_{i} \\, dy \\, (i = 1, 2, \\cdots, k) \\)  存在，则  \\( \\int_{L} \\left( \\sum_{i=1}^{k} c_{i} P_{i} \\right) \\, dx + \\left( \\sum_{i=1}^{k} c_{i} Q_{i} \\right) \\, dy \\)  也存在，且",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.164,
+                0.504,
+                0.83,
+                0.639
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} \\left(\\sum_ {i = 1} ^ {k} c _ {i} \\pmb {P} _ {i}\\right) \\mathrm{d} x + \\left(\\sum_ {i = 1} ^ {k} c _ {i} \\pmb {Q} _ {i}\\right) \\mathrm{d} y = \\sum_ {i = 1} ^ {k} c _ {i} \\left(\\int_ {L} \\pmb {P} _ {i} \\mathrm{d} x + \\pmb {Q} _ {i} \\mathrm{d} y\\right)\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.658,
+                0.977,
+                0.783
+            ],
+            "angle": 0,
+            "content": "2. 若有向曲线 L 由有向曲线  \\( L_{1}, L_{2}, \\cdots, L_{k} \\)  首尾衔接而成， \\( \\int_{L_{i}} P \\, dx + Q \\, dy, (i = 1, \\cdots, k) \\)  都存在，则  \\( \\int_{L} P \\, dx + Q \\, dy \\)  也存在，且  \\( \\int_{L} P \\, dx + Q \\, dy = \\sum_{i=1}^{k} \\int_{L_{i}} P \\, dx + Q \\, dy. \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "11 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.035,
+                0.335,
+                0.095
+            ],
+            "angle": 0,
+            "content": "第二型曲线积分的计算"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.095,
+                0.849,
+                0.231
+            ],
+            "angle": 0,
+            "content": "设平面曲线 \\(L: \\left\\{ \\begin{array}{l} x = \\varphi(t), \\\\ y = \\psi(t), \\end{array} \\right.\\) \\(t \\in [\\alpha, \\beta]\\)，其中 \\(\\varphi(t), \\psi(t)\\) 在 \\([\\alpha, \\beta]\\) 上具有一阶连续导函数，且点 \\(A\\) 与 \\(B\\) 的坐标分别为 \\((\\varphi(\\alpha), \\psi(\\alpha))\\) 与 \\((\\varphi(\\beta), \\psi(\\beta))\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.274,
+                0.771,
+                0.321
+            ],
+            "angle": 0,
+            "content": "又设 \\(P(x,y)\\) 与 \\(Q(x,y)\\) 为 \\(L\\) 上的连续函数，则沿 \\(L\\) 从 \\(A\\) 到 \\(B\\) 的第二型曲线积分",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.074,
+                0.354,
+                0.851,
+                0.45
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} \\boldsymbol {P} (x, y) \\mathrm{d} x + \\boldsymbol {Q} (x, y) \\mathrm{d} y = \\int_ {a} ^ {\\beta} [ P (\\varphi (t), \\psi (t)) \\cdot \\varphi^ {\\prime} (t) + Q (\\varphi (t), \\psi (t)) \\cdot \\psi^ {\\prime} (t) ] \\mathrm{d} t. \\tag {6}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.48,
+                0.472,
+                0.525
+            ],
+            "angle": 0,
+            "content": "证：读者可仿照 § 1 中定理 20.1 的方法分别证明",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.251,
+                0.557,
+                0.622,
+                0.651
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} \\boldsymbol {P} (x, y) \\mathrm{d} x = \\int_ {\\alpha} ^ {\\beta} \\boldsymbol {P} (\\varphi (t), \\psi (t)) \\varphi^ {\\prime} (t) \\mathrm{d} t,\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.254,
+                0.655,
+                0.62,
+                0.749
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} \\boldsymbol {Q} (x, y) \\mathrm{d} x = \\int_ {\\alpha} ^ {\\beta} Q (\\varphi (t), \\psi (t)) \\psi^ {\\prime} (t) \\mathrm{d} t,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.782,
+                0.209,
+                0.827
+            ],
+            "angle": 0,
+            "content": "由此便可得公式 (6).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.873,
+                0.849,
+                0.963
+            ],
+            "angle": 0,
+            "content": "沿封闭曲线 \\(L\\) 的第二型曲线积分：可在 \\(L\\) 上任意选取一点，沿 \\(L\\) 所指定的方向前进，最后回到这一点.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "12 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.066,
+                0.092,
+                0.123
+            ],
+            "angle": 0,
+            "content": "例 (1)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.138,
+                0.074,
+                0.188
+            ],
+            "angle": 0,
+            "content": "计算",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.384,
+                0.184,
+                0.613,
+                0.282
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} x y \\mathrm{d} x + (y - x) \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.301,
+                0.363,
+                0.351
+            ],
+            "angle": 0,
+            "content": "其中 L 分别沿图 20-5 中的路线:",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.02,
+                0.354,
+                0.43,
+                0.534
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.354,
+                0.182,
+                0.406
+            ],
+            "angle": 0,
+            "content": "(i) 直线段  \\( \\overline{AB} \\) ;",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.406,
+                0.43,
+                0.472
+            ],
+            "angle": 0,
+            "content": "(ii)  \\( \\widehat{ACB} \\)  (抛物线:  \\( y = 2(x - 1)^{2} + 1 \\) );",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.472,
+                0.297,
+                0.534
+            ],
+            "angle": 0,
+            "content": "(iii)  \\( \\widehat{ADBA} \\)  (三角形周界).",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.396,
+                0.625,
+                0.612,
+                0.994
+            ],
+            "angle": 0,
+            "content": "| Point | x | y |\n|---|---|---|\n| A(1,1) | 1 | 1 |\n| B(2,3) | 2 | 3 |\n| C | 1.5 | 1 |\n| D(2,1) | 2 | 1 |",
+            "sub_type": "line"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.964,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "13 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.015,
+                0.317,
+                0.069
+            ],
+            "angle": 0,
+            "content": "解 (i) 直线 \\(L\\) 的参数方程为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.368,
+                0.069,
+                0.631,
+                0.171
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left\\{ \\begin{array}{l l} x = 1 + t, \\\\ y = 1 + 2 t, \\end{array} \\right. t \\in [ 0, 1 ]\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.186,
+                0.217,
+                0.239
+            ],
+            "angle": 0,
+            "content": "故由公式 (6) 可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.348,
+                0.235,
+                0.65,
+                0.56
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {\\overline {{A B}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y \\\\ = \\int_ {0} ^ {1} [ (1 + t) (1 + 2 t) + 2 t ] \\mathrm{d} t \\\\ = \\int_ {0} ^ {1} (1 + 5 t + 2 t ^ {2}) \\mathrm{d} t = \\frac {2 5}{6}. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.41,
+                0.645,
+                0.595,
+                0.954
+            ],
+            "angle": 0,
+            "content": "| Point | x | y |\n|---|---|---|\n| A(1) | 1 | 1 |\n| B(2) | 2 | 3 |\n| C | 1 | 1 |\n| D(2) | 2 | 1 |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.456,
+                0.968,
+                0.519,
+                0.997
+            ],
+            "angle": 0,
+            "content": "图20-3"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "14 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.196,
+                0.647,
+                0.262
+            ],
+            "angle": 0,
+            "content": "(ii) 曲线 \\(\\widehat{ACB}\\) 为抛物线 \\(y = 2(x - 1)^2 + 1, 1 \\leq x \\leq 2\\), 所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.215,
+                0.303,
+                0.468,
+                0.396
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {A C B} x y \\mathrm{d} x + (y - x) \\mathrm{d} y\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.193,
+                0.407,
+                0.807,
+                0.507
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\int_ {1} ^ {2} \\left\\{x [ 2 (x - 1) ^ {2} + 1 ] + [ 2 (x - 1) ^ {2} + 1 - x ] 4 (x - 1) \\right\\} d x\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.193,
+                0.519,
+                0.619,
+                0.619
+            ],
+            "angle": 0,
+            "content": "\\[\n= \\int_ {1} ^ {2} (1 0 x ^ {3} - 3 2 x ^ {2} + 3 5 x - 1 2) \\mathrm{d} x = \\frac {1 0}{3}.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.946,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "15 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.018,
+                0.978,
+                0.128
+            ],
+            "angle": 0,
+            "content": "(iii) 这里 \\(L\\) 是一条封闭曲线, 故可从 \\(A\\) 开始, 应用上段的性质 2, 分别求沿 \\(\\overline{AD}, \\overline{DB}, \\overline{BA}\\) 上的线积分然后相加, 即可得到所求之曲线积分.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.176,
+                0.598,
+                0.233
+            ],
+            "angle": 0,
+            "content": "由于沿直线  \\( \\overline{AD}: x = x, y = 1 (1 \\leq x \\leq 2) \\)  的线积分为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.221,
+                0.268,
+                0.778,
+                0.384
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {\\overline {{A D}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = \\int_ {\\overline {{A D}}} x y \\mathrm{d} x = \\int_ {1} ^ {2} x \\mathrm{d} x = \\frac {3}{2}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.416,
+                0.55,
+                0.473
+            ],
+            "angle": 0,
+            "content": "沿直线  \\( \\overline{DB}: x = 2, y = y (1 \\leq y \\leq 3) \\)  的线积分为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.179,
+                0.507,
+                0.817,
+                0.616
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {\\overline {{D B}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = \\int_ {\\overline {{D B}}} (y - x) \\mathrm{d} y = \\int_ {1} ^ {3} (y - 2) \\mathrm{d} y = 0.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.653,
+                0.51,
+                0.71
+            ],
+            "angle": 0,
+            "content": "沿直线  \\( \\overline{BA} \\)  的线积分可由 (i) 及公式 (5) 得到:",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.185,
+                0.744,
+                0.812,
+                0.85
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {\\overline {{B A}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = - \\int_ {\\overline {{A B}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = - \\frac {2 5}{6}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.882,
+                0.556,
+                0.948
+            ],
+            "angle": 0,
+            "content": "所以 \\(\\oint_{L} xy \\, \\mathrm{d}x + (y - x) \\, \\mathrm{d}y = \\frac{3}{2} + 0 + \\left(-\\frac{25}{6}\\right) = -\\frac{8}{3}\\).",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "16 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.018,
+                0.092,
+                0.074
+            ],
+            "angle": 0,
+            "content": "例 (2)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.089,
+                0.36,
+                0.142
+            ],
+            "angle": 0,
+            "content": "计算 \\(\\int_{L} x \\, \\mathrm{d}y + y \\, \\mathrm{d}x\\), 这里 \\(L\\) 为:",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.02,
+                0.143,
+                0.455,
+                0.3
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.143,
+                0.455,
+                0.194
+            ],
+            "angle": 0,
+            "content": "(i) 沿抛物线  \\( y = 2x^{2} \\) ，从 O 到 B 的一段；",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.197,
+                0.28,
+                0.247
+            ],
+            "angle": 0,
+            "content": "(ii) 沿直线  \\( \\overline{OB}: y = 2x; \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.25,
+                0.28,
+                0.3
+            ],
+            "angle": 0,
+            "content": "(iii) 沿封闭曲线  \\( \\overline{OABO} \\) .",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.011,
+                0.388,
+                0.074,
+                0.443
+            ],
+            "angle": 0,
+            "content": "解 (i)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.168,
+                0.437,
+                0.44,
+                0.76
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} x \\mathrm{d} y + y \\mathrm{d} x \\\\ \\mathrm{(i)} = \\int_ {0} ^ {1} [ x (4 x) + 2 x ^ {2} ] \\mathrm{d} x \\\\ = \\int_ {0} ^ {1} 6 x ^ {2} \\mathrm{d} x = \\frac {6}{3} = 2. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.011,
+                0.781,
+                0.519,
+                0.843
+            ],
+            "angle": 0,
+            "content": "(ii)  \\( \\int_{L} x \\, dy + y \\, dx = \\int_{0}^{1}(2x + 2x)dx = 4 \\cdot \\frac{1}{2} = 2. \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.666,
+                0.369,
+                0.917,
+                0.808
+            ],
+            "angle": 0,
+            "content": "| Point | x     | y |\n|-------|-------|---|\n| A     | 1     | 0 |\n| B     | 1     | 2 |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.743,
+                0.84,
+                0.866,
+                0.898
+            ],
+            "angle": 0,
+            "content": "图20-4"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.988,
+                0.992
+            ],
+            "angle": 0,
+            "content": "17 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.054,
+                0.41,
+                0.104
+            ],
+            "angle": 0,
+            "content": "(iii) 在 \\(OA\\) 一段上, \\(y = 0, 0 \\leq x \\leq 1\\);",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.063,
+                0.109,
+                0.41,
+                0.157
+            ],
+            "angle": 0,
+            "content": "在 AB 一段上,  \\( x = 1, 0 \\leq y \\leq 2; \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.062,
+                0.16,
+                0.737,
+                0.212
+            ],
+            "angle": 0,
+            "content": "在 BO 一段上, 与 (ii) 一样是 y = 2x 从 x = 1 到 x = 0 的一段.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.267,
+                0.073,
+                0.314
+            ],
+            "angle": 0,
+            "content": "所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.327,
+                0.309,
+                0.671,
+                0.416
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {\\overline {{{O A}}}} x \\mathrm{d} y + y \\mathrm{d} x = \\int_ {0} ^ {1} 0 \\mathrm{d} x = 0,\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.329,
+                0.421,
+                0.67,
+                0.528
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {\\overline {{{A B}}}} x \\mathrm{d} y + y \\mathrm{d} x = \\int_ {0} ^ {2} 1 \\mathrm{d} y = 2,\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.212,
+                0.535,
+                0.777,
+                0.635
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {\\overline {{{B O}}}} x \\mathrm{d} y + y \\mathrm{d} x = - \\int_ {\\overline {{{O B}}}} x \\mathrm{d} y + y \\mathrm{d} x = - 2. (\\text {见 (ii)})\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.652,
+                0.073,
+                0.7
+            ],
+            "angle": 0,
+            "content": "因此",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.23,
+                0.694,
+                0.766,
+                0.86
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\oint_ {L} x \\mathrm{d} y + y \\mathrm{d} x = \\left(\\int_ {\\overline {{O A}}} + \\int_ {\\overline {{A B}}} + \\int_ {\\overline {{B O}}}\\right) x \\mathrm{d} y + y \\mathrm{d} x \\\\ = 0 + 2 - 2 = 0 \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "18 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.073,
+                0.691,
+                0.128
+            ],
+            "angle": 0,
+            "content": "沿空间有向曲线的第二型曲线积分的计算公式也与(6)式相仿.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.18,
+                0.42,
+                0.23
+            ],
+            "angle": 0,
+            "content": "设空间有向光滑曲线 L 的参量方程为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.351,
+                0.272,
+                0.632,
+                0.436
+            ],
+            "angle": 0,
+            "content": "\\[\nL: \\left\\{ \\begin{array}{l l} x = x (t), \\\\ y = y (t), \\alpha \\leq t \\leq \\beta , \\\\ z = z (t), \\end{array} \\right.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.474,
+                0.6,
+                0.527
+            ],
+            "angle": 0,
+            "content": "起点为  \\( (x(\\alpha), y(\\alpha), z(\\alpha)) \\) ，终点为  \\( (x(\\beta), y(\\beta), z(\\beta)) \\) ，则",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.045,
+                0.568,
+                0.991,
+                0.776
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z \\\\ = \\int_ {\\alpha} ^ {\\beta} [ P (x (t), y (t), z (t)) x ^ {\\prime} (t) + Q (x (t), y (t), z (t)) y ^ {\\prime} (t) + R (x (t), y (t), z (t)) z ^ {\\prime} (t) ] d t. \\tag {7} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.815,
+                0.56,
+                0.864
+            ],
+            "angle": 0,
+            "content": "这里要注意曲线方向与积分上下限的确定应该一致.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "19 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.084,
+                0.092,
+                0.141
+            ],
+            "angle": 0,
+            "content": "例 (3)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.158,
+                0.609,
+                0.212
+            ],
+            "angle": 0,
+            "content": "计算第二型曲线积分  \\( I=\\int_{L}xy\\,\\mathrm{d}x+(x-y)\\mathrm{d}y+x^{2}\\,\\mathrm{d}z, \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.214,
+                0.759,
+                0.263
+            ],
+            "angle": 0,
+            "content": "L 是螺旋线:  \\( x = a \\cos t, y = a \\sin t, z = bt \\)  从 t = 0 到  \\( t = \\pi \\)  上的一段.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.356,
+                0.175,
+                0.409
+            ],
+            "angle": 0,
+            "content": "解 由公式 (7),",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.164,
+                0.443,
+                0.836,
+                0.763
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} I = \\int_ {0} ^ {\\pi} \\left(- a ^ {3} \\cos t \\sin^ {2} t + a ^ {2} \\cos^ {2} t - a ^ {2} \\sin t \\cos t + a ^ {2} b \\cos^ {2} t\\right) d t \\\\ = \\left[ - \\frac {1}{3} a ^ {3} \\sin^ {3} t - \\frac {1}{2} a ^ {3} \\sin^ {2} t + \\frac {1}{2} a ^ {2} (1 + b) \\left(t + \\frac {1}{2} \\sin 2 t\\right) \\right] _ {0} ^ {\\pi} \\\\ = \\frac {1}{2} a ^ {2} (1 + b) \\pi . \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "20 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.072,
+                0.092,
+                0.129
+            ],
+            "angle": 0,
+            "content": "例 (4)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.145,
+                0.394,
+                0.194
+            ],
+            "angle": 0,
+            "content": "求在力  \\( F(y,-x,x+y+z) \\)  作用下,",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.198,
+                0.572,
+                0.249
+            ],
+            "angle": 0,
+            "content": "(i) 质点由 \\(A\\) 沿螺旋线 \\(L_{1}\\) 到 \\(B\\) 所作的功 (图), 其中",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.222,
+                0.296,
+                0.775,
+                0.345
+            ],
+            "angle": 0,
+            "content": "\\[\nL _ {1}: x = a \\cos t, \\quad y = a \\sin t, \\quad z = b t, \\quad 0 \\leq t \\leq 2 \\pi ;\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.39,
+                0.447,
+                0.443
+            ],
+            "angle": 0,
+            "content": "(ii) 质点由 A 沿直线  \\( L_{2} \\)  到 B 所作的功.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.012,
+                0.554,
+                0.042,
+                0.602
+            ],
+            "angle": 0,
+            "content": "解",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.048,
+                0.64,
+                0.554,
+                0.741
+            ],
+            "angle": 0,
+            "content": "\\[\nW = \\int_ {L} F \\cdot d s = \\int_ {L} y \\mathrm{d} x - x d y + (x + y + z) \\mathrm{d} z\n\\]"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.666,
+                0.508,
+                0.921,
+                0.818
+            ],
+            "angle": 0,
+            "content": "B(a,0,2πb)\nL₂\nO\nx\ny\nz\nD(-a,0,πb)\nL₁\n图 20-5",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "21 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.011,
+                0.028,
+                0.568,
+                0.08
+            ],
+            "angle": 0,
+            "content": "(i) 由于 \\(\\mathrm{dx} = -a\\sin tdt,\\) \\(\\mathrm{dy} = a\\cos t\\mathrm{dt},\\) \\(\\mathrm{dz} = b\\mathrm{dt},\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.011,
+                0.119,
+                0.672,
+                0.294
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} W = \\int_ {0} ^ {2 \\pi} \\left(- a ^ {2} \\sin^ {2} t - a ^ {2} \\cos^ {2} t + a b \\cos t + a b \\sin t + b ^ {2} t\\right) d t \\\\ = 2 \\pi (\\pi b ^ {2} - a ^ {2}). \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.012,
+                0.442,
+                0.212,
+                0.495
+            ],
+            "angle": 0,
+            "content": "(ii) \\(L_{2}\\) 的参数方程",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.12,
+                0.543,
+                0.478,
+                0.59
+            ],
+            "angle": 0,
+            "content": "\\[\nx = a, y = 0, z = t, \\quad 0 \\leq t \\leq 2 \\pi b.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.012,
+                0.637,
+                0.395,
+                0.686
+            ],
+            "angle": 0,
+            "content": "由于 dx = 0, dy = 0, dz = dt, 所以",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.119,
+                0.723,
+                0.48,
+                0.832
+            ],
+            "angle": 0,
+            "content": "\\[\nW = \\int_ {0} ^ {2 \\pi b} (a + t) d t = 2 \\pi b (a + \\pi b)\n\\]"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.666,
+                0.292,
+                0.921,
+                0.6
+            ],
+            "angle": 0,
+            "content": "B(a,0,2πb)\nL₂\nO\nx\ny\nz\nD(-a,0,πb)\nL₁\n图 20-5",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "22 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.109,
+                0.092,
+                0.165
+            ],
+            "angle": 0,
+            "content": "例 (5)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.181,
+                0.978,
+                0.286
+            ],
+            "angle": 0,
+            "content": "设 L 为球面  \\( x^{2} + y^{2} + z^{2} = a^{2} \\)  和平面  \\( x + y + z = 0 \\)  的交线, 若面对 x 轴正向看去, L 是沿逆时针方向的, 求",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.02,
+                0.292,
+                0.297,
+                0.399
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.292,
+                0.286,
+                0.343
+            ],
+            "angle": 0,
+            "content": "(i)  \\( \\int_{L} x \\, dx + y \\, dy + z \\, dz \\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.023,
+                0.346,
+                0.297,
+                0.397
+            ],
+            "angle": 0,
+            "content": "(ii) \\(\\int_{L}z\\mathrm{d}x + x\\mathrm{d}y + y\\mathrm{d}z.\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.492,
+                0.228,
+                0.542
+            ],
+            "angle": 0,
+            "content": "解 L 的参数方程为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.277,
+                0.536,
+                0.72,
+                0.742
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} x = \\frac {a}{\\sqrt {6}} \\cos t + \\frac {a}{\\sqrt {2}} \\sin t, y = - \\frac {2 a}{\\sqrt {6}} \\cos t, \\\\ z = \\frac {a}{\\sqrt {6}} \\cos t - \\frac {a}{\\sqrt {2}} \\sin t, t \\in [ 0, 2 \\pi ]. \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "23 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.04,
+                0.554,
+                0.103
+            ],
+            "angle": 0,
+            "content": "(i) \\(\\int_{L} y \\, \\mathrm{d}y = -\\frac{2}{3} a^{2} \\int_{0}^{2\\pi} \\cos t \\sin t \\, \\mathrm{d}t = 0\\). 由对称性,",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.38,
+                0.141,
+                0.618,
+                0.239
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} x \\mathrm{d} x = \\int_ {L} z \\mathrm{d} z = 0\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.276,
+                0.369,
+                0.33
+            ],
+            "angle": 0,
+            "content": "因此， \\(\\int_{L}x\\mathrm{d}x + y\\mathrm{d}y + z\\mathrm{d}z = 0.\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.382,
+                0.055,
+                0.436
+            ],
+            "angle": 0,
+            "content": "(ii)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.211,
+                0.428,
+                0.792,
+                0.655
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} y \\mathrm{d} z = \\int_ {0} ^ {2 \\pi} \\left(- \\frac {2 a}{\\sqrt {6}} \\cos t\\right) \\left(- \\frac {a}{\\sqrt {6}} \\sin t - \\frac {a}{\\sqrt {2}} \\cos t\\right) d t \\\\ = \\frac {\\sqrt {3}}{3} a ^ {2} \\pi . \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.742,
+                0.129,
+                0.793
+            ],
+            "angle": 0,
+            "content": "由对称性，",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.33,
+                0.785,
+                0.668,
+                0.885
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} z \\mathrm{d} x + x \\mathrm{d} y + y \\mathrm{d} z = \\sqrt {3} a ^ {2} \\pi\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.989,
+                0.992
+            ],
+            "angle": 0,
+            "content": "24 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.02,
+                0.064,
+                0.105,
+                0.122
+            ],
+            "angle": 0,
+            "content": "例 (*6)"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.138,
+                0.978,
+                0.24
+            ],
+            "angle": 0,
+            "content": "设 G 是  \\( R^{2} \\)  中的有界闭域,  \\( \\varphi(x) \\)  是  \\( [a,b] \\)  上的连续可微函数,  \\( P(x,y) \\) ,  \\( Q(x,y) \\)  是在 G 上的连续函数.",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.312,
+                0.246,
+                0.682,
+                0.301
+            ],
+            "angle": 0,
+            "content": "\\[\nL = \\{(x, \\varphi (x)) \\mid x \\in [ a, b ] \\} \\subset \\operatorname{int} G,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.324,
+                0.472,
+                0.373
+            ],
+            "angle": 0,
+            "content": "则对任意  \\( \\varepsilon > 0 \\) ，存在  \\( \\delta > 0 \\) ，对于任意分割",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.329,
+                0.423,
+                0.666,
+                0.471
+            ],
+            "angle": 0,
+            "content": "\\[\nT: a = x _ {0} <   x _ {1} <   \\dots <   x _ {n} = b,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.516,
+                0.588,
+                0.568
+            ],
+            "angle": 0,
+            "content": "只要  \\( \\|T\\|=\\max\\left\\{|x_{i}-x_{i-1}|\\:i=1,\\cdots,n\\right\\}<\\delta, \\)  必有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.285,
+                0.606,
+                0.711,
+                0.719
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left| \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y - \\int_ {l} P \\mathrm{d} x + Q \\mathrm{d} y \\right| <   \\varepsilon ,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.754,
+                0.695,
+                0.808
+            ],
+            "angle": 0,
+            "content": "其中 l 是以  \\( \\left\\{A_{i}=A_{i}\\left(x_{i},\\varphi\\left(x_{i}\\right)\\right),i=1,2,\\cdots,n\\right\\} \\)  为端点的折线.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "25 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.173,
+                0.478,
+                0.223
+            ],
+            "angle": 0,
+            "content": "证 由 \\(P, Q, \\varphi'\\) 的有界性, 存在 \\(M > 0\\), 使得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.33,
+                0.265,
+                0.668,
+                0.32
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sup \\{| P (x, y) | | (x, y) \\in G \\} <   M,\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.332,
+                0.323,
+                0.664,
+                0.372
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sup \\left\\{\\mid Q (x, y) \\| (x, y) \\in G \\right\\} <   M,\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.363,
+                0.374,
+                0.664,
+                0.425
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sup \\left\\{\\mid \\varphi^ {\\prime} (x) \\| x \\in [ a, b ] \\right\\} <   M.\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.373,
+                0.427,
+                0.664,
+                0.492
+            ],
+            "angle": 0,
+            "content": "\\[\n\\forall \\varepsilon > 0, \\mathrm{令} \\varepsilon^ {\\prime} = \\frac {\\varepsilon}{(1 + 2 M) (b - a)}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.527,
+                0.977,
+                0.628
+            ],
+            "angle": 0,
+            "content": "由 P, Q 在 G 的一致连续性, 存在  \\( \\delta' > 0 \\) . 使得  \\( \\forall A(x, y') \\) ,  \\( B(x, y'') \\in G \\) ,  \\( |y' - y''| < \\delta' \\) , 就有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.211,
+                0.631,
+                0.787,
+                0.694
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left| P \\left(x, y ^ {\\prime}\\right) - P \\left(x, y ^ {\\prime \\prime}\\right) \\right| <   \\varepsilon^ {\\prime}, \\left| Q \\left(x, y ^ {\\prime}\\right) - Q \\left(x, y ^ {\\prime \\prime}\\right) \\right| <   \\varepsilon^ {\\prime}.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "26 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.138,
+                0.92,
+                0.194
+            ],
+            "angle": 0,
+            "content": "由 \\(\\varphi, \\varphi'\\) 在 \\([a, b]\\) 上的一致连续性, 存在 \\(\\delta > 0\\), 使得 \\(\\forall x', x'' \\in [a, b], |x' - x''| < \\delta\\), 就有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.259,
+                0.231,
+                0.74,
+                0.297
+            ],
+            "angle": 0,
+            "content": "\\[\n\\left| \\varphi \\left(x ^ {\\prime}\\right) - \\varphi \\left(x ^ {\\prime \\prime}\\right) \\right| <   \\delta^ {\\prime}, \\left| \\varphi^ {\\prime} \\left(x ^ {\\prime}\\right) - \\varphi^ {\\prime} \\left(x ^ {\\prime \\prime}\\right) \\right| <   \\varepsilon^ {\\prime}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.333,
+                0.517,
+                0.382
+            ],
+            "angle": 0,
+            "content": "任意分割  \\( T: a = x_{0} < x_{1} < \\cdots < x_{n} = b, \\)  满足",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.271,
+                0.428,
+                0.728,
+                0.482
+            ],
+            "angle": 0,
+            "content": "\\[\n\\| T \\| = \\max \\left\\{\\left| x _ {i} - x _ {i - 1} \\right|: i = 1, \\dots , n \\right\\} <   \\delta .\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.523,
+                0.711,
+                0.577
+            ],
+            "angle": 0,
+            "content": "令  \\( A_{i}=A_{i}(x_{i},\\varphi(x_{i})) \\) ，设  \\( l_{i} \\)  为连接  \\( A_{i-1} \\)  与  \\( A_{i} \\)  的线段，其斜率为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.2,
+                0.614,
+                0.799,
+                0.723
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {\\varphi (x _ {i}) - \\varphi (x _ {i - 1})}{x _ {i} - x _ {i - 1}} = \\varphi^ {\\prime} (\\xi_ {i}), \\xi_ {i} \\in [ x _ {i - 1}, x _ {i} ], i = 1, 2, \\dots , n.\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "27 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.014,
+                0.488,
+                0.069
+            ],
+            "angle": 0,
+            "content": "\\(l = \\bigcup_{i=1}^{n} l_i\\)，设 \\(l\\) 的方程为 \\(l(x), x \\in [a, b]\\). 则",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.342,
+                0.106,
+                0.652,
+                0.163
+            ],
+            "angle": 0,
+            "content": "\\[\n\\forall x \\in [ a, b ], | l (x) - \\varphi (x) | <   \\delta^ {\\prime}.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.202,
+                0.074,
+                0.252
+            ],
+            "angle": 0,
+            "content": "于是",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.338,
+                0.252,
+                0.662,
+                0.309
+            ],
+            "angle": 0,
+            "content": "\\[\n| \\boldsymbol {P} (x, \\varphi (x)) - \\boldsymbol {P} (x, l (x)) | <   \\varepsilon^ {\\prime},\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.333,
+                0.052,
+                0.38
+            ],
+            "angle": 0,
+            "content": "且",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.081,
+                0.419,
+                0.933,
+                0.606
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\left| \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (x) - \\boldsymbol {Q} (x, l (x)) \\varphi^ {\\prime} (\\xi_ {i}) \\right| \\\\ \\leq \\left| \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (x) - \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (\\xi_ {i}) \\right| + \\left| \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (\\xi_ {i}) - \\boldsymbol {Q} (x, l (x)) \\varphi^ {\\prime} (\\xi_ {i}) \\right| \\\\ \\leq 2 M \\varepsilon , \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.7,
+                0.616,
+                0.753
+            ],
+            "angle": 0,
+            "content": "设 L 在  \\( A_{i-1} \\)  到  \\( A_{i} \\)  的那段曲线为  \\( L_{i}, i = 1, 2, \\cdots, n \\) . 则",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.442,
+                0.788,
+                0.556,
+                0.912
+            ],
+            "angle": 0,
+            "content": "\\[\nL = \\bigcup_ {i = 1} ^ {n} L _ {i}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.989,
+                0.992
+            ],
+            "angle": 0,
+            "content": "28 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.06,
+                0.073,
+                0.107
+            ],
+            "angle": 0,
+            "content": "因此",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.224,
+                0.104,
+                0.775,
+                0.814
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\left| \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y - \\int_ {I} P \\mathrm{d} x + Q \\mathrm{d} y \\right| \\\\ \\leq \\sum_ {i = 1} ^ {n} \\left| \\int_ {L _ {i}} P \\mathrm{d} x + Q \\mathrm{d} y - \\int_ {l _ {i}} P \\mathrm{d} x + Q \\mathrm{d} y \\right| \\\\ + \\sum_ {i = 1} ^ {n} \\int_ {x _ {i - 1}} ^ {x _ {i}} | Q (x, \\varphi (x)) \\varphi^ {\\prime} (x) - Q (x, l (x)) \\varphi^ {\\prime} (\\xi_ {i}) | d x \\\\ = \\sum_ {i = 1} ^ {n} \\int_ {x _ {i - 1}} ^ {x _ {i - 1}} | P (x, \\varphi (x)) - P (x, l (x)) | \\mathrm{d} x \\\\ \\leq \\sum_ {i = 1} ^ {n} \\varepsilon^ {\\prime} \\left| x _ {i} - x _ {i - 1} \\right| + \\sum_ {i = 1} ^ {n} 2 \\varepsilon^ {\\prime} M \\left| x _ {i} - x _ {i - 1} \\right| \\\\ = (1 + 2 M) (b - a) \\varepsilon^ {\\prime} <   \\varepsilon . \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.839,
+                0.572,
+                0.888
+            ],
+            "angle": 0,
+            "content": "注 例 6 说明曲线上的积分可用折线上的积分来逼近.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "29 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.034,
+                0.331,
+                0.097
+            ],
+            "angle": 0,
+            "content": "* 两类曲线积分的联系"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.263,
+                0.978,
+                0.367
+            ],
+            "angle": 0,
+            "content": "虽然第一型曲线积分与第二型曲线积分来自不同的物理原型，且有着不同的特性，但在一定条件下，如在规定了曲线方向之后，可以建立它们之间的联系.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.423,
+                0.666,
+                0.473
+            ],
+            "angle": 0,
+            "content": "设 L 为从 A 到 B 的有向光滑曲线, 它以弧长 s 为参数, 于是",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.354,
+                0.514,
+                0.636,
+                0.622
+            ],
+            "angle": 0,
+            "content": "\\[\nL: \\left\\{ \\begin{array}{l} x = x (s), \\\\ y = y (s), \\end{array} \\right. 0 \\leq s \\leq l,\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.664,
+                0.856,
+                0.717
+            ],
+            "angle": 0,
+            "content": "其中 l 为曲线 L 的全长, 且点 A 与 B 的坐标分别为  \\( (x(0), y(0)) \\)  与  \\( (x(l), y(l)) \\) .",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "30 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.123,
+                0.978,
+                0.228
+            ],
+            "angle": 0,
+            "content": "曲线 \\(L\\) 上每一点的切线方向指向弧长增加的一方。现以 \\((t, x)\\)，\\((t, y)\\) 分别表示切线方向 \\(t\\) 与 \\(x\\) 轴与 \\(y\\) 轴正向的夹角，则在曲线上的每一点的切线方向余弦是",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.331,
+                0.264,
+                0.977,
+                0.364
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {\\mathrm{d} x}{\\mathrm{d} s} = \\cos (\\boldsymbol {t}, \\boldsymbol {x}), \\frac {\\mathrm{d} y}{\\mathrm{d} s} = \\cos (\\boldsymbol {t}, \\boldsymbol {y}). \\tag {8}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.4,
+                0.636,
+                0.453
+            ],
+            "angle": 0,
+            "content": "若  \\( P(x,y) \\) ,  \\( Q(x,y) \\)  为曲线 L 上的连续函数, 则由 (6) 式得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.124,
+                0.493,
+                0.976,
+                0.702
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y = \\int_ {0} ^ {l} [ P (x (s), y (s)) \\cos (\\boldsymbol {t}, \\boldsymbol {x}) + Q (x (s), y (s)) \\cos (\\boldsymbol {t}, \\boldsymbol {y}) ] \\mathrm{d} s \\\\ = \\int_ {L} [ P (x, y) \\cos (\\boldsymbol {t}, \\boldsymbol {x}) + Q (x, y) \\cos (\\boldsymbol {t}, \\boldsymbol {y}) ] \\mathrm{d} s, \\tag {9} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.742,
+                0.609,
+                0.791
+            ],
+            "angle": 0,
+            "content": "最后一个等式是根据第一型曲线积分化为定积分的公式.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "31 / 34"
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.304,
+                0.98,
+                0.521
+            ],
+            "angle": 0,
+            "content": "注 当 (9) 式左边第二型曲线积分中 \\(L\\) 改变方向时, 积分值改变符号, 相应在 (9) 式右边第一型曲线积分中, 曲线上各点的切线方向指向相反的方向 (即指向弧长减少的方向). 这时夹角 \\((t, x)\\) 和 \\((t, y)\\) 分别与原来的夹角相差一个弧度 \\(\\pi\\), 从而 \\(\\cos(t, x)\\) 和 \\(\\cos(t, y)\\) 都要变号. 因此, 一旦方向确定了, 公式 (9) 总是成立的.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "32 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.014,
+                0.036,
+                0.145,
+                0.094
+            ],
+            "angle": 0,
+            "content": "往年试题"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.018,
+                0.31,
+                0.359,
+                0.36
+            ],
+            "angle": 0,
+            "content": "5、（7 分）计算第二型曲线积分"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.348,
+                0.398,
+                0.651,
+                0.5
+            ],
+            "angle": 0,
+            "content": "\\[\n\\int_ {L} (x + e ^ {\\sin y}) d y + (\\frac {1}{2} - y) d x\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.016,
+                0.538,
+                0.978,
+                0.645
+            ],
+            "angle": 0,
+            "content": "其中曲线 L 是由第一象限中的直线段  \\( x + y = 1 \\)  与第二象限中的圆弧  \\( x^{2} + y^{2} = 1 \\)  构成，其方向由  \\( A(1,0) \\)  到  \\( B(0,1) \\)  再到  \\( C(-1,0) \\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.992
+            ],
+            "angle": 0,
+            "content": "33 / 34"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.016,
+                0.035,
+                0.085,
+                0.094
+            ],
+            "angle": 0,
+            "content": "作业"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.301,
+                0.09,
+                0.343
+            ],
+            "angle": 0,
+            "content": "P. 214",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.406,
+                0.07,
+                0.456
+            ],
+            "angle": 0,
+            "content": "1 单",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.516,
+                0.038,
+                0.554
+            ],
+            "angle": 0,
+            "content": "2",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.624,
+                0.037,
+                0.661
+            ],
+            "angle": 0,
+            "content": "3",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.945,
+                0.965,
+                0.987,
+                0.991
+            ],
+            "angle": 0,
+            "content": "34 / 34"
+        }
+    ]
+]

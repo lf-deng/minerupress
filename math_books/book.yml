@@ -1,0 +1,55 @@
+source: uploaded_result
+mineru_root: resources/mineru
+docs_out: docs
+volume_uid: shufen2
+toc_max_page: 20
+allow_missing_boundaries: false
+
+plugins:
+  - qr_filter
+  - cjk_spacing
+
+chapters:
+  - slug: ch12
+    title: 数项级数
+    start_patterns:
+      - '^正式开始：Ch\.\s*12\.\s*数项级数$'
+      - '^Ch\.\s*12\s*数项级数(?:/\s*§?\s*1\s*级数的收敛性)?$'
+      - '^第十二章\s*数项级数(?:\s*§?\s*1\s*级数的收敛性)?$'
+
+  - slug: ch13
+    title: 函数列与函数项级数
+    start_patterns:
+      - '^第十三章\s*函数列与函数项级数$'
+      - '^Ch\.\s*13\s*函数列与函数项级数$'
+
+  - slug: ch14
+    title: 幂级数
+    start_patterns:
+      - '^第十四章\s*幂级数$'
+      - '^Ch\.\s*14\s*幂级数$'
+
+  - slug: ch15
+    title: 傅里叶级数
+    start_patterns:
+      - '^第十五章\s*傅里叶级数\s*§1\s*傅里叶级数$'
+      - '^第十五章\s*傅里叶级数$'
+      - '^Ch\.\s*15\s*傅里叶级数$'
+
+  - slug: ch16
+    title: 多元函数的极限与连续
+    start_patterns:
+      - '^第十六章\s*多元函数的极限与连续$'
+      - '^Ch\.\s*16\s*多元函数的极限与连续$'
+
+  - slug: ch17
+    title: 多元函数微分学
+    start_patterns:
+      - '^第十七章\s*多元函数微分学$'
+      - '^Ch\.\s*17\s*多元函数微分学$'
+
+  - slug: ch18
+    title: 隐函数定理及其应用
+    start_patterns:
+      - '^第十八章\s*隐函数定理及其应用\s*§1\s*隐函数$'
+      - '^第十八章\s*隐函数定理及其应用$'

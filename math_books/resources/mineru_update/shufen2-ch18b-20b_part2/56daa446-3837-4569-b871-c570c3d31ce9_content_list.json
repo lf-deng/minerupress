@@ -1,0 +1,6651 @@
+[
+    {
+        "type": "equation",
+        "text": "$$\n\\varphi^ {\\prime} (r) = \\int_ {0} ^ {+ \\infty} - x \\mathrm{e} ^ {- x ^ {2}} \\sin r x \\mathrm{d} x = \\lim _ {A \\rightarrow + \\infty} \\int_ {0} ^ {A} - x \\mathrm{e} ^ {- x ^ {2}} \\sin r x \\mathrm{d} x\n$$",
+        "text_format": "latex",
+        "bbox": [
+            176,
+            98,
+            818,
+            203
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\lim _ {A \\rightarrow + \\infty} \\left(\\frac {1}{2} \\mathrm{e} ^ {- x ^ {2}} \\sin r x \\Big | _ {0} ^ {A} - \\frac {1}{2} \\int_ {0} ^ {A} r \\mathrm{e} ^ {- x ^ {2}} \\cos r x \\mathrm{d} x\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            211,
+            763,
+            333
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= - \\frac {r}{2} \\int_ {0} ^ {+ \\infty} \\mathrm{e} ^ {- x ^ {2}} \\cos r x \\mathrm{d} x = - \\frac {r}{2} \\varphi (r).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            345,
+            629,
+            443
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "于是有",
+        "bbox": [
+            19,
+            466,
+            94,
+            517
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\ln \\varphi (r) = - \\frac {r ^ {2}}{4} + \\ln c, \\quad \\varphi (r) = c \\mathrm{e} ^ {- \\frac {r ^ {2}}{4}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            513,
+            688,
+            615
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "从而 $\\varphi(0) = c$ ，又由 (25) 式， $\\varphi(0) = \\int_{0}^{+\\infty} \\mathrm{e}^{-x^2} \\, \\mathrm{d}x = \\frac{\\sqrt{\\pi}}{2}$ ，所以 $c = \\frac{\\sqrt{\\pi}}{2}$ ，因此得到",
+        "bbox": [
+            17,
+            635,
+            865,
+            705
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\varphi (r) = \\frac {\\sqrt {\\pi}}{2} \\mathrm{e} ^ {- \\frac {r ^ {2}}{4}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            741,
+            580,
+            839
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "41 / 46 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "含参量无界函数的反常积分",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            399,
+            94
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "设 $f(x,y)$ 在区域 $R = [a,b]\\times [c,d)$ 上有定义．若对 $x$ 的某些值， $y = d$ 为函数 $f(x,y)$ 的瑕点，则称",
+        "bbox": [
+            17,
+            266,
+            977,
+            368
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {c} ^ {d} f (x, y) \\mathrm{d} y \\tag {26}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            364,
+            975,
+            474
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "为含参量 x 的无界函数反常积分, 或简称为含参量反常积分.",
+        "bbox": [
+            19,
+            494,
+            653,
+            541
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "若对每一个 $x \\in [a, b]$ , 积分 (26) 都收敛, 则其积分值是 $x$ 在 $[a, b]$ 上取值的函数. 含参量反常积分 (26) 在 $[a, b]$ 上一致收敛的定义是:",
+        "bbox": [
+            17,
+            600,
+            975,
+            705
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "42 / 46 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "定义 (2)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            141,
+            116,
+            196
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "对任给正数 $\\varepsilon$ ，总存在某正数 $\\delta < d - c$ ，使得当 $0 < \\eta < \\delta$ 时，对一切 $x \\in [a, b]$ ，都有",
+        "bbox": [
+            17,
+            211,
+            905,
+            262
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {d - \\eta} ^ {d} f (x, y) \\mathrm{d} y \\right| <   \\varepsilon\n$$",
+        "text_format": "latex",
+        "bbox": [
+            392,
+            305,
+            602,
+            427
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "则称含参量反常积分 (26) 在 $[a, b]$ 上一致收敛.",
+        "bbox": [
+            19,
+            466,
+            512,
+            521
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "参照无穷限反常积分的办法，可建立相应的含参量无界函数反常积分的一致收敛性判别法，并讨论它们的性质.",
+        "bbox": [
+            17,
+            615,
+            977,
+            717
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "43 / 46 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "例 (9\\*)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            15,
+            103,
+            74
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "讨论含参量无界函数反常积分",
+        "bbox": [
+            17,
+            90,
+            337,
+            141
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {1} \\frac {1}{x ^ {\\alpha}} \\sin \\frac {1}{x} d x\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            133,
+            576,
+            239
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "的一致收敛区间.",
+        "bbox": [
+            19,
+            262,
+            200,
+            313
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "解 作变换 $t = \\frac{1}{x}$ , 得",
+        "bbox": [
+            17,
+            403,
+            240,
+            458
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {1} \\frac {1}{x ^ {\\alpha}} \\sin \\frac {1}{x} \\mathrm{d} x = \\int_ {1} ^ {+ \\infty} \\frac {1}{t ^ {2 - \\alpha}} \\sin t \\mathrm{d} t.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            454,
+            693,
+            564
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(1) $\\forall \\delta > 0, \\int_{1}^{+\\infty} \\frac{1}{t^{2 - \\alpha}} \\sin t \\mathrm{d}t$ 在 $\\alpha \\in (-\\infty, 2 - \\delta]$ 上一致收敛.",
+        "bbox": [
+            17,
+            584,
+            657,
+            647
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(i) $\\forall \\alpha \\in (-\\infty, 2 - \\delta]$ 及 $N > 1$ , 有 $\\left|\\int_{1}^{N} \\sin t \\mathrm{d}t\\right| \\leq 2$ ;",
+        "bbox": [
+            17,
+            694,
+            558,
+            772
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(ii) $\\forall \\alpha \\in (-\\infty, 2 - \\delta], \\left|\\frac{1}{t^{2 - \\alpha}}\\right| \\leq \\left|\\frac{1}{t^{\\delta}}\\right| \\to 0, t \\to +\\infty.$ ",
+        "bbox": [
+            19,
+            823,
+            540,
+            901
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "44 / 46 ",
+        "bbox": [
+            944,
+            964,
+            988,
+            988
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "因此 $\\frac{1}{t^{2 - \\alpha}}$ 关于 $t$ 单调、一致趋于0.",
+        "bbox": [
+            19,
+            137,
+            401,
+            196
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "由狄利克雷判别法， $\\int_0^1\\frac{1}{x^\\alpha}\\sin \\frac{1}{x}\\mathrm{d}x = \\int_1^{+\\infty}\\frac{1}{t^{2 - \\alpha}}\\sin t\\mathrm{d}t$ 在 $(- \\infty ,2 - \\delta ]$ 上一致收敛.",
+        "bbox": [
+            17,
+            243,
+            880,
+            313
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(2) 任取 $b < 2$ , $\\int_{1}^{+\\infty} \\frac{1}{t^{2 - \\alpha}} \\sin t dt$ 在 $[b, 2)$ 上不一致收敛.",
+        "bbox": [
+            17,
+            360,
+            602,
+            419
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "为此设 $F(\\alpha)=\\int_{1}^{+\\infty}\\frac{1}{t^{2-\\alpha}}\\sin t\\mathrm{d}t,$ 因为 $F(2)$ 不存在, 所以",
+        "bbox": [
+            19,
+            470,
+            618,
+            529
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {1} ^ {+ \\infty} \\frac {1}{t ^ {2 - \\alpha}} \\sin t \\mathrm{dt}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            568,
+            593,
+            674
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "在 $[b,2)$ 上不一致收敛.",
+        "bbox": [
+            17,
+            713,
+            267,
+            764
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "45 / 46 ",
+        "bbox": [
+            944,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "作业",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            83,
+            90
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "P. 194 ",
+        "bbox": [
+            19,
+            337,
+            88,
+            376
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "1/3 ",
+        "bbox": [
+            19,
+            443,
+            61,
+            494
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4/2 ",
+        "bbox": [
+            19,
+            549,
+            61,
+            600
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "46 / 46 ",
+        "bbox": [
+            944,
+            964,
+            988,
+            988
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "数学分析",
+        "text_level": 1,
+        "bbox": [
+            432,
+            341,
+            562,
+            403
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "2025-2026 (2) ",
+        "bbox": [
+            403,
+            411,
+            589,
+            474
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "19c ",
+        "bbox": [
+            476,
+            486,
+            520,
+            533
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "沈超敏",
+        "text_level": 1,
+        "bbox": [
+            459,
+            635,
+            536,
+            686
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "计算机科学与技术学院",
+        "text_level": 1,
+        "bbox": [
+            377,
+            694,
+            618,
+            745
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "1 / 21 ",
+        "bbox": [
+            951,
+            964,
+            984,
+            988
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "第十九章 含参量积分",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            311,
+            94
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "本节中将讨论由含参量反常积分定义的两个很重要的非初等函数——Γ 函数和 B 函数。",
+        "bbox": [
+            17,
+            250,
+            929,
+            301
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "§3 欧拉积分",
+        "text_level": 1,
+        "bbox": [
+            19,
+            360,
+            152,
+            407
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "一、 $\\Gamma$ 函数",
+            "二、B 函数"
+        ],
+        "bbox": [
+            19,
+            466,
+            143,
+            729
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "三、 $\\Gamma$ 函数与 B 函数之间的关系",
+        "bbox": [
+            19,
+            678,
+            366,
+            725
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "2/21 ",
+        "bbox": [
+            951,
+            964,
+            984,
+            988
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\Gamma$ 函数",
+        "text_level": 1,
+        "bbox": [
+            13,
+            35,
+            112,
+            90
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "含参量积分: ",
+        "bbox": [
+            17,
+            196,
+            150,
+            247
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} e ^ {- x} \\mathrm{d} x, s > 0, \\tag {1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            326,
+            243,
+            975,
+            345
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "称为伽马 (Gamma) 函数. $\\Gamma$ 函数可以写成如下两个积分之和:",
+        "bbox": [
+            15,
+            364,
+            664,
+            419
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (s) = \\int_ {0} ^ {1} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x + \\int_ {1} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x = \\Phi (s) + \\Psi (s),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            189,
+            454,
+            805,
+            564
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "其中 $\\Phi(s)$ 当 $s \\geq 1$ 时是正常积分,",
+        "bbox": [
+            17,
+            600,
+            381,
+            650
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "当 0 < s < 1 时是收敛的无界函数反常积分 (可用柯西判别法推得);",
+        "bbox": [
+            128,
+            654,
+            836,
+            705
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$\\Psi(s)$ 当 $s \\geq 0$ 时是收敛的无穷限反常积分 (也可用柯西判别法推得).",
+        "bbox": [
+            72,
+            709,
+            794,
+            760
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "所以含参量积分 (1) 在 $s > 0$ 时收敛, 即 $\\Gamma$ 函数的定义域为 $s > 0$ .",
+        "bbox": [
+            17,
+            760,
+            715,
+            811
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "3 / 21 ",
+        "bbox": [
+            949,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1. $\\Gamma(s)$ 在定义域 $s > 0$ 内连续且有任意阶导数",
+        "text_level": 1,
+        "bbox": [
+            19,
+            196,
+            516,
+            250
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "在任何闭区间 $[a, b](a > 0)$ 上，",
+        "bbox": [
+            17,
+            301,
+            339,
+            356
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "对于函数 $\\Phi(s), s \\geq a$ , 当 $0 < x \\leq 1$ 时有 $x^{s-1} \\mathrm{e}^{-x} \\leq x^{a-1} \\mathrm{e}^{-x}$ , 由于 $\\int_0^1 x^{a-1} \\mathrm{e}^{-x} \\, \\mathrm{d}x$ 收敛, 从而 $\\Phi(s)$ 在 $[a, b]$ 上也一致收敛;",
+        "bbox": [
+            15,
+            403,
+            977,
+            517
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "对于 $\\Psi(s)$ , $s \\leq b$ , 当 $1 \\leq x < +\\infty$ 时, 有 $x^{s-1} \\mathrm{e}^{-x} \\leq x^{b-1} \\mathrm{e}^{-x}$ , 由于 $\\int_{1}^{+\\infty} x^{b-1} e^{-x} dx$ 收敛, 从而 $\\Psi(s)$ 在 $[a, b]$ 上也一致收敛, 于是 $\\Gamma(s)$ 在 $s > 0$ 上连续.",
+        "bbox": [
+            15,
+            564,
+            975,
+            674
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "4 / 21 ",
+        "bbox": [
+            949,
+            964,
+            984,
+            988
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "用上述相同的方法考察积分",
+        "bbox": [
+            19,
+            113,
+            311,
+            164
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {0} ^ {+ \\infty} \\frac {\\partial}{\\partial s} \\left(x ^ {s - 1} e ^ {- x}\\right) d x = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} e ^ {- x} \\ln x d x.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            247,
+            200,
+            748,
+            305
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "它在任何区间 $[a, b](a > 0)$ 上一致收敛. 于是由定理19.11得到 $\\Gamma(s)$ 在 $[a, b]$ 上可导, 由 $a, b$ 的任意性, $\\Gamma(s)$ 在 $s > 0$ 上可导, 且",
+        "bbox": [
+            17,
+            345,
+            977,
+            447
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma^ {\\prime} (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} \\ln x \\mathrm{d} x, \\quad s > 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            486,
+            701,
+            596
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "同理可证",
+        "bbox": [
+            19,
+            631,
+            121,
+            678
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma^ {(n)} (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} (\\ln x) ^ {n} \\mathrm{d} x, s > 0, n = 2, 3, \\dots .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            674,
+            783,
+            780
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "5 / 21 ",
+        "bbox": [
+            949,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "2. 递推公式 $\\Gamma(s + 1) = s\\Gamma(s)$ ",
+        "text_level": 1,
+        "bbox": [
+            17,
+            27,
+            331,
+            78
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "应用分部积分法，有",
+        "bbox": [
+            19,
+            133,
+            229,
+            180
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {0} ^ {A} x ^ {s} \\mathrm{e} ^ {- x} \\mathrm{d} x = - \\left. x ^ {s} \\mathrm{e} ^ {- x} \\right| _ {0} ^ {A} + s \\int_ {0} ^ {A} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x \\\\ = - A ^ {s} \\mathrm{e} ^ {- A} + s \\int_ {0} ^ {A} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            253,
+            219,
+            743,
+            439
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "让 $A \\rightarrow +\\infty$ 就得到 $\\Gamma(s)$ 的递推公式:",
+        "bbox": [
+            17,
+            478,
+            421,
+            529
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (s + 1) = s \\Gamma (s). \\tag {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            576,
+            975,
+            631
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "设 $n < s \\leq n + 1$ , 即 $0 < s - n \\leq 1$ , 应用递推公式 (2) $n$ 次可以得到",
+        "bbox": [
+            17,
+            670,
+            739,
+            721
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\Gamma (s + 1) = s \\Gamma (s) = s (s - 1) \\Gamma (s - 1) = \\dots \\\\ = s (s - 1) \\dots (s - n) \\Gamma (s - n). \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            275,
+            764,
+            975,
+            886
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "6 / 21 ",
+        "bbox": [
+            949,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "公式 (2) 还指出, 如果已知 $\\Gamma(s)$ 在 $0 < s \\leq 1$ 上的值, 那么在其他范围内的函数值可由它计算出来.",
+        "bbox": [
+            17,
+            231,
+            977,
+            333
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "若 s 为正整数 $n+1$ ，则 (3) 式可写成",
+        "bbox": [
+            17,
+            388,
+            419,
+            439
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (n + 1) = n (n - 1) \\dots 2 \\cdot 1 \\cdot \\Gamma (1) = n! \\int_ {0} ^ {+ \\infty} \\mathrm{e} ^ {- x} \\mathrm{d} x = n!. \\tag {4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            189,
+            478,
+            975,
+            584
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "7/21 ",
+        "bbox": [
+            951,
+            964,
+            984,
+            988
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "3. $\\Gamma$ 函数图象的讨论",
+        "text_level": 1,
+        "bbox": [
+            17,
+            11,
+            247,
+            62
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "对一切 $s > 0, \\Gamma(s)$ 和 $\\Gamma''(s)$ 恒大于 0，因此 $\\Gamma(s)$ 的图形位于 x 轴上方，且是向下凸的.",
+        "bbox": [
+            15,
+            117,
+            929,
+            168
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "因为 $\\Gamma(1) = \\Gamma(2) = 1$ ，所以 $\\Gamma(s)$ 在 $s > 0$ 上存在唯一的极小点 $x_0$ 且 $x_0 \\in (1,2)$ . 又 $\\Gamma(s)$ 在 $(0,x_0)$ 内严格减；在 $(x_0, +\\infty)$ 内严格增.",
+        "bbox": [
+            15,
+            223,
+            975,
+            329
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "由 (4) 式及 $\\Gamma(s)$ 在 $(x_{0}, +\\infty)$ 上严格增, 可推得",
+        "bbox": [
+            17,
+            384,
+            523,
+            435
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {s \\to + \\infty} \\Gamma (s) = + \\infty .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            392,
+            458,
+            589,
+            525
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "chart",
+        "img_path": "images/c721e2eb9413d573fa39ce54720776961dcf1f3bb1d38d2b6ba0cd17c6585819.jpg",
+        "content": "| x    | Γ(x) |\n| ---- | ---- |\n| -4   | 4    |\n| -3   | 2    |\n| -2   | 1    |\n| -1   | 0    |\n| 0    | -1   |\n| 1    | -2   |\n| 2    | -3   |\n| 3    | -4   |\n| 4    | 4    |",
+        "chart_caption": [
+            "图19-2"
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            401,
+            623,
+            589,
+            968
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "8/21 ",
+        "bbox": [
+            949,
+            964,
+            984,
+            988
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "4. 延拓 $\\Gamma(s)$ ",
+        "text_level": 1,
+        "bbox": [
+            17,
+            239,
+            154,
+            286
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "改写递推公式 (2) 为",
+        "bbox": [
+            17,
+            341,
+            240,
+            396
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (s) = \\frac {\\Gamma (s + 1)}{s}. \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            392,
+            975,
+            490
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "当 $-1 < s < 0$ 时, (5) 式右端有意义, 于是可应用 (5) 式来定义左端函数 $\\Gamma(s)$ 在 $(-1,0)$ 内的值, 并且可推知这时 $\\Gamma(s) < 0$ .",
+        "bbox": [
+            17,
+            509,
+            975,
+            615
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "9/21 ",
+        "bbox": [
+            949,
+            964,
+            984,
+            988
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "用同样的方法，利用 $\\Gamma(s)$ 已在 $(-1,0)$ 内有定义这一事实，由 (5) 式又可定义 $\\Gamma(s)$ 在 $(-2,-1)$ 内的值，而且这时 $\\Gamma(s)>0$ 。依此下去可把 $\\Gamma(s)$ 延拓到整个数轴（除了 s=0,-1,-2, $\\cdots$ 以外），其图象如图 19-2 所示。",
+        "bbox": [
+            15,
+            39,
+            980,
+            200
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "chart",
+        "img_path": "images/4b0758eb769736108a8c06bc10b7520f2f4204a9f68f2427a54f0f894580269f.jpg",
+        "content": "| x    | Γ(x) |\n| ---- | ---- |\n| -4   | 0    |\n| -3   | 0    |\n| -2   | 0    |\n| -1   | 0    |\n| 0    | 0    |\n| 1    | 1    |\n| 2    | 1    |\n| 3    | 2    |\n| 4    | 4    |",
+        "chart_caption": [
+            "图19-2"
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            350,
+            294,
+            635,
+            811
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "10 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "5. $\\Gamma(s)$ 的其他形式",
+        "text_level": 1,
+        "bbox": [
+            17,
+            156,
+            227,
+            207
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "在应用上, $\\Gamma(s)$ 也常以如下形式出现, 如令 $x = y^{2}$ , 则有",
+        "bbox": [
+            17,
+            258,
+            607,
+            313
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} e ^ {- x} d x = 2 \\int_ {0} ^ {+ \\infty} y ^ {2 s - 1} e ^ {- y ^ {2}} d y (s > 0). \\tag {6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            211,
+            352,
+            975,
+            458
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "令 $x = py$ ，就有",
+        "bbox": [
+            17,
+            494,
+            196,
+            545
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Gamma (s) = \\int_ {0} ^ {+ \\infty} x ^ {s - 1} \\mathrm{e} ^ {- x} \\mathrm{d} x = p ^ {s} \\int_ {0} ^ {+ \\infty} y ^ {s - 1} \\mathrm{e} ^ {- p y} \\mathrm{d} y \\tag {7}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            242,
+            541,
+            975,
+            654
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n(s > 0, p > 0).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            658,
+            573,
+            709
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "11 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "B 函数",
+        "text_level": 1,
+        "bbox": [
+            15,
+            35,
+            112,
+            90
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "含参量积分: ",
+        "bbox": [
+            19,
+            290,
+            150,
+            341
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} \\mathrm{d} x, \\quad p > 0, q > 0 \\tag {8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            249,
+            333,
+            975,
+            439
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "称为贝塔 (Beta) 函数 (或写作 B 函数).",
+        "bbox": [
+            17,
+            462,
+            434,
+            513
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "注 与前讨论的单参变量的含参数积分不同, B 函数是含两元的含参量积分, 但讨论的步骤与方法是完全类似的.",
+        "bbox": [
+            17,
+            568,
+            975,
+            670
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "12 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "B 函数 (8) 当 p < 1 时, 是以 x = 0 为瑕点的无界函数反常积分;",
+        "bbox": [
+            19,
+            117,
+            699,
+            168
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "当 q < 1 时, 是以 x = 1 为暇点的无界函数反常积分.",
+        "bbox": [
+            139,
+            227,
+            699,
+            282
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "应用柯西判别法可证得: 当 $p > 0, q > 0$ 时这两个无界函数反常积分都收敛. 所以函数 $\\mathrm{B}(p, q)$ 的定义域为 $p > 0, q > 0$ .",
+        "bbox": [
+            17,
+            333,
+            977,
+            439
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "1. B(p, q) 在定义域 p > 0, q > 0 内连续",
+        "bbox": [
+            17,
+            494,
+            439,
+            545
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "由于对任何 $p_{0} > 0, q_{0} > 0, x \\in (0,1)$ 成立不等式",
+        "bbox": [
+            19,
+            600,
+            540,
+            650
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\boldsymbol {x} ^ {p - 1} (\\mathbf {1} - \\boldsymbol {x}) ^ {q - 1} \\leq \\boldsymbol {x} ^ {p _ {0} - 1} (\\mathbf {1} - \\boldsymbol {x}) ^ {q _ {0} - 1}, \\quad p \\geq p _ {0}, q \\geq q _ {0},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            690,
+            783,
+            745
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "13 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "而积分 $\\int_0^1 x^{p_0 - 1}(1 - x)^{q_0 - 1}\\mathrm{d}x$ 收敛, 故由 $M$ 判别法知 $\\mathrm{B}(p,q)$ 在 $p_0\\leq p < +\\infty ,q_0\\leq q < +\\infty$ 上一致收敛. 因而推得 $\\mathrm{B}(p,q)$ 在 $p > 0,q > 0$ 内连续",
+        "bbox": [
+            17,
+            137,
+            977,
+            250
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2. 对称性 $\\mathrm{B}(p, q) = \\mathrm{B}(q, p)$ ",
+        "text_level": 1,
+        "bbox": [
+            17,
+            301,
+            306,
+            352
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "作变换 $x = 1 - y$ ，得",
+        "bbox": [
+            17,
+            407,
+            251,
+            458
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm{B} (p, q) = \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} d x \\\\ = \\int_ {0} ^ {1} (1 - y) ^ {p - 1} y ^ {q - 1} d y = B (q, p). \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            280,
+            494,
+            713,
+            717
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "14 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "3. 递推公式",
+        "bbox": [
+            17,
+            180,
+            150,
+            227
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\frac {q - 1}{p + q - 1} \\mathrm{B} (p, q - 1) \\quad (p > 0, q > 1), \\tag {9}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            247,
+            219,
+            975,
+            325
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\frac {p - 1}{p + q - 1} \\mathrm{B} (p - 1, q) \\quad (p > 1, q > 0), \\tag {10}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            247,
+            341,
+            975,
+            447
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\frac {(p - 1) (q - 1)}{(p + q - 1) (p + q - 2)} \\mathrm{B} (p - 1, q - 1) \\quad (p > 1, q > 1).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            466,
+            830,
+            576
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "证 下面只证公式 (9), 公式 (10) 可由对称性及公式 (9) 推得, 而最后一个公式则可由公式 (9), (10) 推得.",
+        "bbox": [
+            17,
+            596,
+            975,
+            705
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "15 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "当 p > 1, q > 1 时, 有",
+        "bbox": [
+            19,
+            82,
+            251,
+            133
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm{B} (p, q) = \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} \\mathrm{d} x \\\\ = \\left. \\frac {x ^ {p} (1 - x) ^ {q - 1}}{p} \\right| _ {0} ^ {1} + \\frac {q - 1}{p} \\int_ {0} ^ {1} x ^ {p} (1 - x) ^ {q - 2} d x \\\\ = \\frac {q - 1}{p} \\int_ {0} ^ {1} \\left[ x ^ {p - 1} - x ^ {p - 1} (1 - x) \\right] (1 - x) ^ {q - 2} d x \\\\ = \\frac {q - 1}{p} \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 2} \\mathrm{d} x - \\frac {q - 1}{p} \\int_ {0} ^ {1} x ^ {p - 1} (1 - x) ^ {q - 1} \\mathrm{d} x \\\\ = \\frac {q - 1}{p} \\mathrm{B} (p, q - 1) - \\frac {q - 1}{p} \\mathrm{B} (p, q), \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            178,
+            168,
+            814,
+            756
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "移项并整理就得 (9). ",
+        "bbox": [
+            17,
+            796,
+            236,
+            847
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "16 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "4. B(p, q) 的其他形式",
+        "text_level": 1,
+        "bbox": [
+            17,
+            231,
+            251,
+            282
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "在应用中 B 函数也常常以如下形式出现:",
+        "bbox": [
+            17,
+            337,
+            450,
+            392
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "如令 $x = \\cos^2\\varphi$ ，则有",
+        "bbox": [
+            17,
+            443,
+            251,
+            494
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = 2 \\int_ {0} ^ {\\frac {\\pi}{2}} \\sin^ {2 q - 1} \\varphi \\cos^ {2 p - 1} \\varphi \\mathrm{d} \\varphi . \\tag {11}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            298,
+            490,
+            975,
+            600
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "17 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "如令 $x = \\frac{y}{1 + y}, 1 - x = \\frac{1}{1 + y}, dx = \\frac{dy}{(1 + y)^2}$ ，则有",
+        "bbox": [
+            19,
+            101,
+            496,
+            168
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\int_ {0} ^ {+ \\infty} \\frac {y ^ {p - 1}}{(1 + y) ^ {p + q}} d y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            211,
+            651,
+            321
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "考察 $\\int_{1}^{+\\infty}\\frac{y^{p - 1}}{(1 + y)^{p + q}}\\mathrm{d}y.$ 令 $y = \\frac{1}{t}$ ，则有",
+        "bbox": [
+            19,
+            364,
+            423,
+            435
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {1} ^ {+ \\infty} \\frac {y ^ {p - 1}}{(1 + y) ^ {p + q}} d y = - \\int_ {1} ^ {0} \\frac {t ^ {p - 1}}{(1 + t) ^ {p + q}} d y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            286,
+            478,
+            710,
+            588
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            19,
+            631,
+            70,
+            674
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\int_ {0} ^ {1} \\frac {y ^ {p - 1} + y ^ {q - 1}}{(1 + y) ^ {p + q}} d y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            350,
+            674,
+            646,
+            784
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "18 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Γ 函数与 B 函数之间的关系",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            403,
+            94
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "当 m, n 为正数时，反复应用 B 函数的递推公式，可得",
+        "bbox": [
+            19,
+            137,
+            587,
+            184
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\mathrm{B} (m, n) = \\frac {n - 1}{m + n - 1} \\mathrm{B} (m, n - 1) \\\\ = \\frac {n - 1}{m + n - 1} \\frac {n - 2}{m + n - 2} \\dots \\frac {1}{m + 1} B (m, 1). \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            267,
+            227,
+            719,
+            423
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "又由于 $B(m,1) = \\int_0^1 x^{m - 1}\\mathrm{d}x = \\frac{1}{m}$ ，所以",
+        "bbox": [
+            17,
+            533,
+            454,
+            596
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (m, n) = \\frac {n - 1}{m +} + n - 1 \\frac {n - 2}{m + n - 2} \\dots \\frac {1}{m + 1} \\frac {1}{m} \\cdot \\frac {(m - 1) !}{(m - 1) !}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            192,
+            635,
+            803,
+            741
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\frac {(n - 1) ! (m - 1) !}{(m + n - 1) !},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            198,
+            752,
+            403,
+            858
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "page_number",
+        "text": "19 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "即 ",
+        "bbox": [
+            19,
+            207,
+            46,
+            250
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (m, n) = \\frac {\\Gamma (n) \\Gamma (m)}{\\Gamma (m + n)}. \\tag {12}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            247,
+            975,
+            356
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "对任何正实数 p, q 也有相同的关系:",
+        "bbox": [
+            17,
+            380,
+            392,
+            431
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{B} (p, q) = \\frac {\\Gamma (p) \\Gamma (q)}{\\Gamma (p + q)} \\quad (p > 0, q > 0). \\tag {13}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            306,
+            466,
+            975,
+            576
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "这个关系式将在第二十一章 §8 中加以证明.",
+        "bbox": [
+            17,
+            615,
+            476,
+            666
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "20 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "作业",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            81,
+            90
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "P. 199 ",
+        "bbox": [
+            19,
+            384,
+            88,
+            427
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "1 ",
+        "bbox": [
+            19,
+            494,
+            35,
+            533
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "21 / 21 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "数学分析",
+        "text_level": 1,
+        "bbox": [
+            432,
+            176,
+            562,
+            239
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "2025-2026 (2) ",
+        "bbox": [
+            403,
+            250,
+            589,
+            313
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "20a ",
+        "bbox": [
+            474,
+            325,
+            520,
+            368
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "沈超敏",
+        "text_level": 1,
+        "bbox": [
+            461,
+            474,
+            536,
+            521
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "计算机科学与技术学院",
+        "text_level": 1,
+        "bbox": [
+            377,
+            533,
+            618,
+            580
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "page_number",
+        "text": "1 / 26 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "第二十章 曲线积分",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            311,
+            94
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "§1 第一型曲线积分",
+        "text_level": 1,
+        "bbox": [
+            13,
+            101,
+            282,
+            164
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "本节将研究定义在平面或空间曲线段上的第一型曲线积分.",
+        "bbox": [
+            17,
+            305,
+            631,
+            356
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "典型物理背景: 非均匀分布的曲线状物体的质量",
+        "bbox": [
+            17,
+            411,
+            523,
+            466
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "- 第一型曲线积分的定义",
+            "- 第一型曲线积分的计算"
+        ],
+        "bbox": [
+            41,
+            533,
+            311,
+            737
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "page_number",
+        "text": "2 / 26 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "定义 (第一型曲线积分)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            176,
+            289,
+            231
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "设物体的密度函数 $f(P)$ 是定义在 $\\Omega$ 上的连续函数.",
+        "bbox": [
+            17,
+            250,
+            562,
+            301
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "当 $\\Omega$ 是直线段时，定积分就能计算得该物体的质量.",
+        "bbox": [
+            19,
+            305,
+            558,
+            356
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "现在研究: 当 $\\Omega$ 是平面或空间中某一可求长度的曲线段时, 物体质量的计算.",
+        "bbox": [
+            17,
+            360,
+            816,
+            411
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "方法与定积分分类似.",
+        "bbox": [
+            17,
+            501,
+            220,
+            552
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(1) 分割: 把 $\\Omega$ 分成 n 个可求长度的小曲线段 $\\Omega_{i} (i=1,2,\\cdots,n)$ ",
+        "bbox": [
+            17,
+            607,
+            710,
+            662
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "3 / 26 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(2) 近似求和:",
+        "text_level": 1,
+        "bbox": [
+            19,
+            50,
+            165,
+            101
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "在每一个 $\\Omega_{i}$ 上任取一点 $P_{i}$ . 由于 $f(P)$ 为 $\\Omega$ 上的连续函数, 故当 $\\Omega_{i}$ 的弧长都很小时, 每一小段 $\\Omega_{i}$ 的质量可近似地等于 $f(P_{i})\\Delta \\Omega_{i}$ , 其中 $\\Delta \\Omega_{i}$ 为小曲线段 $\\Omega_{i}$ 的长度. 于是在整个 $\\Omega$ 上的质量就近似地等于",
+        "bbox": [
+            15,
+            156,
+            975,
+            313
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sum_ {i = 1} ^ {n} f (P _ {i}) \\triangle \\Omega_ {i}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            313,
+            573,
+            435
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "(3) 求极限 ",
+        "text_level": 1,
+        "bbox": [
+            19,
+            509,
+            134,
+            560
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "当对 $\\Omega$ 的分割越来越细密 (即 $d = \\max_{1 \\leq i \\leq n} \\Delta \\Omega_i \\quad \\rightarrow 0$ ) 时, 上述和式的极限就是该物体的质量.",
+        "bbox": [
+            17,
+            615,
+            975,
+            737
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "求物质曲线段的质量, 与求直线段的质量一样, 也是通过 “分割、近似求和、取极限” 来得到的.",
+        "bbox": [
+            15,
+            792,
+            975,
+            894
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "page_number",
+        "text": "4 / 26 ",
+        "bbox": [
+            949,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "定义（第一型曲线积分）",
+        "text_level": 1,
+        "bbox": [
+            19,
+            74,
+            258,
+            121
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "设 L 为平面上可求长度的曲线段， $f(x,y)$ 为定义在 L 上的函数。对曲线 L 做分割 T，它把 L 分成 n 个可求长度的小曲线段 $L_{i} (i=1,2,\\cdots,n)$ ， $L_{i}$ 的弧长记为 $\\Delta s_{i}$ ，分割 T 的细度为 $\\|T\\|=\\max_{1\\leq i\\leq n}\\Delta s_{i}$ ，在 $L_{i}$ 上任取一点 $(\\xi_{i},\\eta_{i})(i=1,2,\\cdots,n)$ 。若有极限",
+        "bbox": [
+            17,
+            137,
+            838,
+            290
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {\\| T \\| \\to 0} \\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}) \\Delta s _ {i} = J\n$$",
+        "text_format": "latex",
+        "bbox": [
+            306,
+            329,
+            549,
+            435
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "且 $J$ 的值与分割 $\\pmb{T}$ 与点 $(\\xi_i,\\eta_i)$ 的取法无关，则称此极限为 $f(x,y)$ 在 $\\pmb{L}$ 上的第一型曲线积分，记作",
+        "bbox": [
+            17,
+            466,
+            836,
+            552
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            368,
+            552,
+            485,
+            635
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "若 $L$ 为空间可求长曲线段, $f(x,y,z)$ 为定义在 $L$ 上的函数, 则可类似地定义 $f(x,y,z)$ 在空间曲线 $L$ 上的第一型曲线积分, 并且记作",
+        "bbox": [
+            17,
+            713,
+            836,
+            803
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y, z) \\mathrm{d} s\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            835,
+            494,
+            921
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "5 / 26 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "性质 ",
+        "text_level": 1,
+        "bbox": [
+            15,
+            35,
+            83,
+            94
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "1. 若 $\\int_{L}f_{i}(x,y)\\mathrm{d}s\\ (i=1,2,\\cdots,k)$ 存在， $c_{i}\\ (i=1,2,\\cdots,k)$ 为常数，则 $\\int_{L}\\sum_{i=1}^{k}c_{i}f_{i}(x,y)\\mathrm{d}s$ 也存在，且",
+        "bbox": [
+            17,
+            286,
+            977,
+            392
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} \\sum_ {i = 1} ^ {k} c _ {i} f _ {i} (x, y) \\mathrm{d} s = \\sum_ {i = 1} ^ {k} c _ {i} \\int_ {L} f _ {i} (x, y) \\mathrm{d} s.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            289,
+            396,
+            704,
+            521
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "2. 若曲线段 L 由曲线 $L_{1}, L_{2}, \\cdots, L_{k}$ 首尾相接而成， $\\int_{L_{i}} f(x, y) \\, \\mathrm{d}s (i = 1, 2, \\cdots, k)$ 都存在，则 $\\int_{L} f(x, y) \\, \\mathrm{d}s$ 也存在，且 $\\int_{L} f(x, y) \\, \\mathrm{d}s = \\sum_{i=1}^{k} \\int_{L_{i}} f(x, y) \\, \\mathrm{d}s.$ ",
+        "bbox": [
+            15,
+            545,
+            975,
+            666
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "page_number",
+        "text": "6 / 26 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "性质 ",
+        "text_level": 1,
+        "bbox": [
+            15,
+            35,
+            83,
+            94
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "3. 若 $\\int_{L} f(x, y) \\mathrm{d}s$ 与 $\\int_{L} g(x, y) \\mathrm{d}s$ 都存在, 且在 $L$ 上 $f(x, y) \\leq g(x, y)$ , 则",
+        "bbox": [
+            17,
+            254,
+            790,
+            313
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s \\leq \\int_ {L} g (x, y) \\mathrm{d} s.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            350,
+            345,
+            642,
+            447
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "4. 若 $\\int_{L} f(x, y) \\mathrm{d}s$ 存在, 则 $\\int_{L} |f(x, y)| \\mathrm{d}s$ 也存在, 且",
+        "bbox": [
+            17,
+            482,
+            571,
+            541
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {L} f (x, y) \\mathrm{d} s \\right| \\leq \\int_ {L} | f (x, y) | \\mathrm{d} s.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            572,
+            660,
+            682
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "page_number",
+        "text": "7 / 26 ",
+        "bbox": [
+            951,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "性质 ",
+        "text_level": 1,
+        "bbox": [
+            15,
+            35,
+            81,
+            90
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "5. 若 $\\int_{L} f(x, y) \\mathrm{d}s$ 存在, $L$ 的弧长为 $s$ , 则存在常数 $c$ , 使得",
+        "bbox": [
+            17,
+            329,
+            635,
+            380
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = c s,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            423,
+            593,
+            521
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "这里 $\\inf_L f(x,y) \\leq c \\leq \\sup_L f(x,y)$ .",
+        "bbox": [
+            17,
+            560,
+            403,
+            611
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "page_number",
+        "text": "8 / 26 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "性质 ",
+        "text_level": 1,
+        "bbox": [
+            15,
+            35,
+            83,
+            90
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "6. 第一型曲线积分的几何意义: 若 $L$ 为坐标平面 $Oxy$ 上的分段光滑曲线, $f(x,y)$ 为 $L$ 上定义的连续非负函数.",
+        "bbox": [
+            15,
+            101,
+            977,
+            207
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "由第一型曲线的定义，易见以 $L$ 为准线，母线平行于 $z$ 轴的柱面上截取 $0 \\leq z \\leq f(x, y)$ 的部分的面积就是 $\\int_{L} f(x, y) ds$ .",
+        "bbox": [
+            15,
+            262,
+            977,
+            372
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "image",
+        "img_path": "images/8819e5bf3112026cd8086829f8a91f270ff00e158d240f2c48b39812247917fd.jpg",
+        "image_caption": [
+            "图20-1"
+        ],
+        "image_footnote": [],
+        "content": "z\nz = f(x, y)\nO\nx\ny\nL",
+        "sub_type": "text_image",
+        "bbox": [
+            306,
+            431,
+            690,
+            964
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "page_number",
+        "text": "9 / 26 ",
+        "bbox": [
+            949,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "第一型曲线积分的计算",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            333,
+            94
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "定理 (20.1)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            152,
+            161,
+            207
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "设有光滑曲线 $L: \\left\\{ \\begin{array}{ll} x = \\varphi(t), & t \\in [\\alpha, \\beta], \\\\ y = \\psi(t), \\end{array} \\right.$ 为定义在 $L$ 上的连续函数，则",
+        "bbox": [
+            17,
+            223,
+            849,
+            349
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t. \\tag {3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            229,
+            384,
+            975,
+            494
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "证 由弧长公式知道, L 上由 $t = t_{i-1}$ 到 $t = t_{i}$ 的弧长",
+        "bbox": [
+            17,
+            588,
+            580,
+            639
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Delta s _ {i} = \\int_ {t _ {i - 1}} ^ {t _ {i}} \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            678,
+            660,
+            788
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "page_number",
+        "text": "10 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "由 $\\sqrt{\\varphi^{\\prime2}(t)+\\psi^{\\prime2}(t)}$ 的连续性与积分中值定理, 有",
+        "bbox": [
+            19,
+            207,
+            538,
+            262
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Delta s _ {i} = \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} \\Delta t _ {i} \\quad (t _ {i - 1} <   \\tau_ {i} ^ {\\prime} <   t _ {i}).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            242,
+            298,
+            752,
+            380
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            19,
+            415,
+            72,
+            462
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}) \\Delta s _ {i} = \\sum_ {i = 1} ^ {n} f (\\varphi (\\tau_ {i} ^ {\\prime \\prime}), \\psi (\\tau_ {i} ^ {\\prime \\prime})) \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} \\Delta t _ {i},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            152,
+            462,
+            843,
+            588
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "这里 $t_{i - 1}\\leq \\tau_i^\\prime ,\\tau_i^{\\prime \\prime}\\leq t_i.$ ",
+        "bbox": [
+            17,
+            607,
+            262,
+            662
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "page_number",
+        "text": "11 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "设 ",
+        "bbox": [
+            19,
+            31,
+            48,
+            74
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sigma = \\sum_ {i = 1} ^ {n} f \\left(\\varphi (\\tau_ {i} ^ {\\prime \\prime}), \\psi (\\tau_ {i} ^ {\\prime \\prime})\\right) \\left[ \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} - \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime})} \\right] \\Delta t _ {i},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            94,
+            74,
+            902,
+            200
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "则有",
+        "bbox": [
+            19,
+            219,
+            72,
+            270
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}) \\Delta s _ {i}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            412,
+            266,
+            582,
+            392
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\sum_ {i = 1} ^ {n} f \\left(\\varphi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right), \\psi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)\\right) \\sqrt {\\varphi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right) + \\psi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)} \\Delta t _ {i} + \\sigma . \\tag {4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            227,
+            411,
+            975,
+            537
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "令 $\\Delta t = \\max\\left\\{\\Delta t_{1}, \\Delta t_{2}, \\cdots, \\Delta t_{n}\\right\\}$ ，则当 $\\|T\\| \\to 0$ 时，必有 $\\Delta t \\to 0$ .",
+        "bbox": [
+            17,
+            560,
+            728,
+            615
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "下面证明 $\\lim_{\\Delta t\\to0}\\sigma=0.$ ",
+        "bbox": [
+            19,
+            666,
+            247,
+            737
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {a} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            780,
+            761,
+            886
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "page_number",
+        "text": "12 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "因为复合函数 $f(\\varphi(t), \\psi(t))$ 关于 $t$ 连续, 所以在闭区间 $[a, \\beta]$ 上有界, 即存在常数 $M$ , 使对一切 $t \\in [\\alpha, \\beta]$ 都有 $|f(\\varphi(t), \\psi(t))| \\leq M$ .",
+        "bbox": [
+            17,
+            211,
+            977,
+            317
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "再由 $\\sqrt{\\varphi^{r2}(t)+\\psi^{r2}(t)}$ 在 $[\\alpha,\\beta]$ 上连续, 所以它在 $[\\alpha,\\beta]$ 上一致连续, 即对任给的 $\\varepsilon>0$ , 必存在 $\\delta>0$ , 使当 $\\Delta t<\\delta$ 时,",
+        "bbox": [
+            15,
+            368,
+            975,
+            474
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime \\prime})} - \\sqrt {\\varphi^ {\\prime 2} (\\tau_ {i} ^ {\\prime}) + \\psi^ {\\prime 2} (\\tau_ {i} ^ {\\prime})} \\right| <   \\varepsilon ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            509,
+            748,
+            615
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "page_number",
+        "text": "13 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "从而",
+        "bbox": [
+            19,
+            70,
+            72,
+            117
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| \\sigma | \\leq \\varepsilon M \\sum_ {i = 1} ^ {n} \\Delta t _ {i} = \\varepsilon M (b - a)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            339,
+            117,
+            657,
+            239
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\lim_{\\Delta t\\to 0}\\sigma = 0$ ，再由定积分定义",
+        "bbox": [
+            17,
+            262,
+            415,
+            313
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\lim _ {\\Delta t \\to 0} \\sum_ {i = 1} ^ {n} f \\left(\\varphi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right), \\psi \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)\\right) \\sqrt {\\varphi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right) + \\psi^ {\\prime 2} \\left(\\tau_ {i} ^ {\\prime \\prime}\\right)} \\Delta t _ {i} \\\\ = \\int_ {a} ^ {b} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            352,
+            759,
+            588
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "因此当在 (4) 式两边取极限后, 即得所要证的 (3) 式.",
+        "bbox": [
+            19,
+            627,
+            573,
+            682
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t \\tag {3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            717,
+            975,
+            827
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "page_number",
+        "text": "14 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "当曲线 L 由方程 $y = \\psi(x), x \\in [a, b]$ 表示，且 $\\psi(x)$ 在 $[a, b]$ 上有连续的导函数时，(3) 为",
+        "bbox": [
+            19,
+            11,
+            947,
+            66
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {a} ^ {b} f (x, \\psi (x)) \\sqrt {1 + \\psi^ {\\prime 2} (x)} \\mathrm{d} x;\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            90,
+            730,
+            200
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "text",
+        "text": "当曲线 L 由方程 $x = \\varphi(y), y \\in [c, d]$ 表示，且 $\\varphi(y)$ 在 $[c, d]$ 上有连续导函数时，(3) 式成为",
+        "bbox": [
+            17,
+            219,
+            966,
+            274
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {c} ^ {d} f (\\varphi (y), y) \\sqrt {1 + \\varphi^ {\\prime 2} (y)} \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            269,
+            294,
+            726,
+            407
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} f (x, y) \\mathrm{d} s = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t)} \\mathrm{d} t \\tag {3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            236,
+            827,
+            975,
+            937
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "page_number",
+        "text": "15 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "text",
+        "text": "例 (1)",
+        "bbox": [
+            19,
+            152,
+            92,
+            211
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "设 $L = \\left\\{ \\begin{array}{ll}x = a\\cos \\theta \\\\ y = a\\sin \\theta \\end{array} \\right.$ $0\\leq \\theta \\leq \\pi$ 是半圆周.试计算第一型曲线积分 $\\int_L(x^2 +y^2)\\mathrm{d}s.$ ",
+        "bbox": [
+            19,
+            231,
+            905,
+            356
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "解",
+        "bbox": [
+            19,
+            458,
+            48,
+            509
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} \\left(x ^ {2} + y ^ {2}\\right) \\mathrm{d} s = \\int_ {0} ^ {\\pi} a ^ {2} \\sqrt {a ^ {2} (\\cos^ {2} t + \\sin^ {2} t)} \\mathrm{d} t \\\\ = a ^ {3} \\pi . \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            253,
+            501,
+            743,
+            658
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "page_number",
+        "text": "16 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "例 (2)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            15,
+            90,
+            74
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "设 L 是 $y^{2}=4x$ 从 $O(0,0)$ 到 $A(1,2)$ 一段 (图 20-2)，试计算第一型曲线积分 $\\int_{L}y\\,ds$ .",
+        "bbox": [
+            17,
+            86,
+            918,
+            149
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "解",
+        "bbox": [
+            19,
+            239,
+            48,
+            290
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "chart",
+        "img_path": "images/a9e72205d28da95ed86fd3fe23f2c9f060ee22d88474f004466886a42ccae816.jpg",
+        "content": "| x | y |\n|---|---|\n| 0 | 0 |\n| 1 | 4x |",
+        "chart_caption": [
+            "图20-2"
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            123,
+            349,
+            353,
+            819
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} y \\mathrm{d} s = \\int_ {0} ^ {2} y \\sqrt {1 + (\\frac {d x}{d y}) ^ {2}} \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            551,
+            400,
+            871,
+            521
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= 2 \\cdot \\frac {2}{3} \\left(1 + \\frac {y ^ {2}}{4}\\right) ^ {\\frac {3}{2}} \\bigg | _ {0} ^ {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            637,
+            529,
+            854,
+            694
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\frac {4}{3} (2 \\sqrt {2} - 1)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            637,
+            701,
+            783,
+            792
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "page_number",
+        "text": "17 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "仿照定理 20.1, 对于空间曲线积分 (2), 当曲线 L 由参量方程 $x = \\varphi(t)$ , $y = \\psi(t)$ , $z = \\chi(t)$ , $t \\in [\\alpha, \\beta]$ 表示时, 其计算公式为:",
+        "bbox": [
+            17,
+            227,
+            977,
+            333
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} f (x, y, z) \\mathrm{d} s \\\\ = \\int_ {\\alpha} ^ {\\beta} f (\\varphi (t), \\psi (t), \\chi (t)) \\sqrt {\\varphi^ {\\prime 2} (t) + \\psi^ {\\prime 2} (t) + \\chi^ {\\prime 2} (t)} d t. \\tag {7} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            229,
+            368,
+            975,
+            588
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "page_number",
+        "text": "18 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "例 (3)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            101,
+            94,
+            164
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "计算 $\\int_{L}x^{2}\\mathrm{d}s,$ 其中 $L$ 为球面 $x^{2} + y^{2} + z^{2} = a^{2}$ 被平面 $x + y + z = 0$ 所截得的圆周",
+        "bbox": [
+            17,
+            172,
+            913,
+            235
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "解 由对称性知",
+        "bbox": [
+            17,
+            325,
+            178,
+            376
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} x ^ {2} \\mathrm{d} s = \\int_ {L} y ^ {2} \\mathrm{d} s = \\int_ {L} z ^ {2} \\mathrm{d} s,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            372,
+            666,
+            470
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            19,
+            490,
+            72,
+            537
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} x ^ {2} \\mathrm{d} s = \\frac {1}{3} \\int_ {L} \\left(x ^ {2} + y ^ {2} + z ^ {2}\\right) \\mathrm{d} s \\\\ = \\frac {a ^ {2}}{3} \\int_ {L} \\mathrm{d} s = \\frac {2}{3} \\pi a ^ {3}. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            317,
+            529,
+            679,
+            749
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "page_number",
+        "text": "19 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "例 $^{*}$ 4",
+        "text_level": 1,
+        "bbox": [
+            19,
+            43,
+            103,
+            101
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "计算 $\\int_{L}\\left(x^{\\frac{4}{3}} + y^{\\frac{4}{3}} + x + y\\right)\\mathrm{d}s,$ 其中 $L$ 为内摆线",
+        "bbox": [
+            17,
+            117,
+            525,
+            196
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx ^ {\\frac {4}{3}} + y ^ {\\frac {4}{3}} = a ^ {\\frac {4}{3}}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            412,
+            231,
+            571,
+            298
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "解 由对称性, $\\int_{L} x \\, ds = \\int_{L} y \\, ds = 0,$ ",
+        "bbox": [
+            17,
+            392,
+            397,
+            447
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} x ^ {\\frac {4}{3}} \\mathrm{d} s = \\int_ {L} y ^ {\\frac {4}{3}} \\mathrm{d} s = 4 \\int_ {L _ {1}} x ^ {\\frac {4}{3}} \\mathrm{d} s,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            309,
+            482,
+            684,
+            588
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "其中 $L_{1}=\\{(x,y)\\in L,x,y\\geq0\\}$ . 而内摆线的参数方程为",
+        "bbox": [
+            17,
+            623,
+            615,
+            674
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx = a \\cos^ {3} t, y = a \\sin^ {3} t, t \\in \\left[ 0, \\frac {\\pi}{2} \\right].\n$$",
+        "text_format": "latex",
+        "bbox": [
+            309,
+            713,
+            682,
+            819
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "page_number",
+        "text": "20 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            19,
+            180,
+            72,
+            227
+        ],
+        "page_idx": 47
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} \\left(x ^ {\\frac {4}{3}} + y ^ {\\frac {4}{3}} + x + y\\right) d s = 8 \\int_ {L} x ^ {\\frac {4}{3}} d s \\\\ = 8 \\int_ {0} ^ {\\frac {\\pi}{2}} a ^ {\\frac {4}{3}} \\cos^ {4} t \\cdot 3 a \\sin t \\cos t d t \\\\ = 4 a ^ {\\frac {7}{3}}. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            183,
+            262,
+            812,
+            541
+        ],
+        "page_idx": 47
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx = a \\cos^ {3} t, y = a \\sin^ {3} t, t \\in \\left[ 0, \\frac {\\pi}{2} \\right].\n$$",
+        "text_format": "latex",
+        "bbox": [
+            313,
+            576,
+            679,
+            678
+        ],
+        "page_idx": 47
+    },
+    {
+        "type": "page_number",
+        "text": "21 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 47
+    },
+    {
+        "type": "text",
+        "text": "例 (\\*5)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            0,
+            103,
+            43
+        ],
+        "page_idx": 48
+    },
+    {
+        "type": "text",
+        "text": "求圆柱面 $x^{2} + y^{2} = a^{2}$ 被圆柱面 $x^{2} + z^{2} = a^{2}$ 所包围部分的面积 $A$ .",
+        "bbox": [
+            17,
+            58,
+            737,
+            113
+        ],
+        "page_idx": 48
+    },
+    {
+        "type": "text",
+        "text": "解 图中直影线部分为被围柱面在第一卦限的部分, 它的面积为 $A_{0} = \\frac{A}{8}$ .",
+        "bbox": [
+            17,
+            203,
+            766,
+            262
+        ],
+        "page_idx": 48
+    },
+    {
+        "type": "text",
+        "text": "把 $Oxy$ 平面上的 $x^{2} + y^{2} = a^{2}$ 位于第一象限的四分之一圆周记为 $\\pmb{L}$ , 则被围柱面在第一卦限部分正是以曲线 $\\pmb{L}$ 为准线母线平行于 $z$ 轴的 $0 \\leq z \\leq \\sqrt{a^2 - x^2}$ 的那部分柱面.",
+        "bbox": [
+            15,
+            309,
+            977,
+            415
+        ],
+        "page_idx": 48
+    },
+    {
+        "type": "image",
+        "img_path": "images/c900be35ff697b0a30d565b8fef1d550ab0af21d4a143c15efed03f9f62021c6.jpg",
+        "image_caption": [
+            "图20-3"
+        ],
+        "image_footnote": [],
+        "content": "z\nA₀\nx² + y² = a²\ny\nx",
+        "sub_type": "text_image",
+        "bbox": [
+            368,
+            498,
+            626,
+            850
+        ],
+        "page_idx": 48
+    },
+    {
+        "type": "page_number",
+        "text": "22 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 48
+    },
+    {
+        "type": "text",
+        "text": "由第一型曲面积分的几何意义可知, 它的面积为",
+        "bbox": [
+            19,
+            11,
+            520,
+            62
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "equation",
+        "text": "$$\nA _ {0} = \\int_ {L} \\sqrt {a ^ {2} - x ^ {2}} \\mathrm{ds}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            78,
+            602,
+            172
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "text",
+        "text": "$L$ 的参数方程为: $x = a \\cos t, y = a \\sin t, 0 \\leq t \\leq \\frac{\\pi}{2}$ .",
+        "bbox": [
+            17,
+            188,
+            551,
+            243
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "equation",
+        "text": "$$\nA _ {0} = \\int_ {L} \\sqrt {a ^ {2} - x ^ {2}} \\mathrm{ds} = \\int_ {0} ^ {\\pi / 2} a \\sqrt {1 - \\cos^ {2} t} a \\mathrm{dt}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            260,
+            262,
+            732,
+            372
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= a ^ {2} \\int_ {0} ^ {\\pi / 2} \\sin t \\mathrm{d} t = a ^ {2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            295,
+            376,
+            538,
+            486
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "text",
+        "text": "因此， $A = 8A_{0} = 8a^{2}$ ",
+        "bbox": [
+            19,
+            501,
+            251,
+            549
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "image",
+        "img_path": "images/3e571c9520de6218df9a0d67334ddf60fe9a104dcf2d86bdc8f8f350fbe67de5.jpg",
+        "image_caption": [
+            "图20-3"
+        ],
+        "image_footnote": [],
+        "content": "z\nA₀\nx² + y² = a²\ny\nx",
+        "sub_type": "text_image",
+        "bbox": [
+            388,
+            615,
+            607,
+            913
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "page_number",
+        "text": "23 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 49
+    },
+    {
+        "type": "text",
+        "text": "注 由第一型曲线积分的定义, 线密度为 $\\rho(x,y)$ 的曲线状物体对于 x, y 轴的转动惯量分别为",
+        "bbox": [
+            19,
+            11,
+            977,
+            66
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI _ {x} = \\int_ {L} y ^ {2} \\rho (x, y) \\mathrm{d} s \\text {和} I _ {y} = \\int_ {L} x ^ {2} \\rho (x, y) \\mathrm{d} s\n$$",
+        "text_format": "latex",
+        "bbox": [
+            278,
+            90,
+            719,
+            188
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "text",
+        "text": "例 (6)",
+        "bbox": [
+            19,
+            250,
+            90,
+            305
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "text",
+        "text": "求线密度为 $\\rho (x,y) = \\frac{y}{\\sqrt{1 + x^2}}$ 的曲线段",
+        "bbox": [
+            17,
+            321,
+            423,
+            388
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "equation",
+        "text": "$$\nL: y = \\ln x, 1 \\leq x \\leq 2\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            427,
+            615,
+            474
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "text",
+        "text": "对于 y 轴的转动惯量.",
+        "bbox": [
+            17,
+            521,
+            251,
+            572
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "text",
+        "text": "解",
+        "bbox": [
+            19,
+            666,
+            48,
+            713
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} I _ {y} = \\int_ {L} \\frac {x ^ {2} y}{\\sqrt {1 + x ^ {2}}} \\mathrm{d} s = \\int_ {1} ^ {2} \\frac {x ^ {2} \\ln x}{\\sqrt {1 + x ^ {2}}} \\sqrt {1 + \\frac {1}{x ^ {2}}} \\mathrm{d} x \\\\ = \\int_ {1} ^ {2} x \\ln x \\mathrm{d} x = \\ln 4 - \\frac {3}{4}. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            247,
+            705,
+            748,
+            933
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "page_number",
+        "text": "24 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 50
+    },
+    {
+        "type": "text",
+        "text": "往年试题",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            147,
+            94
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "text",
+        "text": "3、（8 分）计算第一型曲线积分",
+        "text_level": 1,
+        "bbox": [
+            17,
+            101,
+            357,
+            152
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} (x ^ {2} + y ^ {2}) d s,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            149,
+            576,
+            247
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "text",
+        "text": "其中 $L$ 为曲线",
+        "bbox": [
+            17,
+            254,
+            178,
+            305
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx = a (\\cos t + t \\sin t), y = a (\\sin t - t \\cos t), 0 \\leq t \\leq 2 \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            325,
+            783,
+            384
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {d x}{d t} = a t \\cos t ^ {\\prime} \\quad \\frac {d y}{d t} = a t \\sin t ^ {\\prime} 2 ^ {\\prime}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            282,
+            458,
+            706,
+            549
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\nd s = \\sqrt {(\\frac {d x}{d t}) ^ {2} + (\\frac {d y}{d t}) ^ {2}} d t = a + d t 2 ^ {\\prime}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            584,
+            631,
+            666
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} (x ^ {2} + y ^ {2}) d s = \\int_ {0} ^ {2 \\pi} [ a ^ {2} (\\cot t + t \\sin t) ^ {2} + a ^ {2} (\\sin t - t \\cot t) ^ {2} ] a t d t.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            218,
+            717,
+            785,
+            807
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\int_ {0} ^ {2 \\pi} a ^ {3} (1 + t ^ {2}) t d t\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            839,
+            505,
+            925
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= 2 \\pi^ {2} a ^ {3} (1 + 2 \\pi^ {2}) 2 ^ {\\prime}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            925,
+            565,
+            996
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "page_number",
+        "text": "25 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 51
+    },
+    {
+        "type": "text",
+        "text": "作业",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            83,
+            90
+        ],
+        "page_idx": 52
+    },
+    {
+        "type": "text",
+        "text": "P. 206 ",
+        "bbox": [
+            19,
+            298,
+            88,
+            341
+        ],
+        "page_idx": 52
+    },
+    {
+        "type": "text",
+        "text": "1 单",
+        "bbox": [
+            19,
+            403,
+            68,
+            454
+        ],
+        "page_idx": 52
+    },
+    {
+        "type": "text",
+        "text": "2 ",
+        "bbox": [
+            19,
+            513,
+            37,
+            552
+        ],
+        "page_idx": 52
+    },
+    {
+        "type": "text",
+        "text": "3 ",
+        "bbox": [
+            19,
+            619,
+            35,
+            658
+        ],
+        "page_idx": 52
+    },
+    {
+        "type": "page_number",
+        "text": "26 / 26 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 52
+    },
+    {
+        "type": "text",
+        "text": "数学分析",
+        "text_level": 1,
+        "bbox": [
+            432,
+            176,
+            562,
+            239
+        ],
+        "page_idx": 53
+    },
+    {
+        "type": "text",
+        "text": "2025-2026 (2) ",
+        "bbox": [
+            403,
+            250,
+            589,
+            313
+        ],
+        "page_idx": 53
+    },
+    {
+        "type": "text",
+        "text": "20b ",
+        "bbox": [
+            474,
+            321,
+            520,
+            372
+        ],
+        "page_idx": 53
+    },
+    {
+        "type": "text",
+        "text": "沈超敏",
+        "text_level": 1,
+        "bbox": [
+            459,
+            474,
+            536,
+            521
+        ],
+        "page_idx": 53
+    },
+    {
+        "type": "text",
+        "text": "计算机科学与技术学院",
+        "text_level": 1,
+        "bbox": [
+            377,
+            533,
+            618,
+            580
+        ],
+        "page_idx": 53
+    },
+    {
+        "type": "page_number",
+        "text": "1 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 53
+    },
+    {
+        "type": "text",
+        "text": "第二十章 曲线积分 §2 第二型曲线积分",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            609,
+            98
+        ],
+        "page_idx": 54
+    },
+    {
+        "type": "text",
+        "text": "第二型曲线积分与第一型曲线积分不同：在有方向的曲线上定义的积分",
+        "bbox": [
+            17,
+            278,
+            766,
+            329
+        ],
+        "page_idx": 54
+    },
+    {
+        "type": "text",
+        "text": "物理背景：求变力沿曲线作的功，而这类问题显然与曲线的方向有关.",
+        "bbox": [
+            17,
+            380,
+            746,
+            435
+        ],
+        "page_idx": 54
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "- 第二型曲线积分的定义",
+            "- 第二型曲线积分的计算",
+            "- 两类曲线积分的联系"
+        ],
+        "bbox": [
+            41,
+            498,
+            315,
+            678
+        ],
+        "page_idx": 54
+    },
+    {
+        "type": "page_number",
+        "text": "2 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 54
+    },
+    {
+        "type": "text",
+        "text": "第二型曲线积分的定义",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            337,
+            94
+        ],
+        "page_idx": 55
+    },
+    {
+        "type": "text",
+        "text": "例如: 一质点受力 $F(x, y)$ 的作用, 沿平面曲线 $L$ 从点 $A$ 移动到点 $B$ , 求力 $F(x, y)$ 所作的功.",
+        "bbox": [
+            17,
+            149,
+            977,
+            254
+        ],
+        "page_idx": 55
+    },
+    {
+        "type": "image",
+        "img_path": "images/6df9166de7e4cdd5e993826b59503751aa01499f220b8ac0630da4f906bcfc6f.jpg",
+        "image_caption": [
+            "图20-2"
+        ],
+        "image_footnote": [],
+        "content": "y\nB(Mₙ)\nMₙ₋₁\nL\n(x,y)\nM₁\nM₂\nA(M₀)\nQ\nP\nF\nO\nx",
+        "sub_type": "text_image",
+        "bbox": [
+            373,
+            368,
+            613,
+            788
+        ],
+        "page_idx": 55
+    },
+    {
+        "type": "page_number",
+        "text": "3 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 55
+    },
+    {
+        "type": "text",
+        "text": "解 在曲线 AB 内插入 n-1 个分点 $M_{1}, M_{2}, \\cdots, M_{n-1}$ ，它们与 $A = M_{0}, B = M_{n}$ 一起把有向曲线 AB 分成 n 个有向小曲线段 $M_{i-1}M_{i} (i = 1, 2, \\cdots, n)$ 。若记小曲线段 $M_{i-1}M_{i}$ 的弧长为 $\\triangle s_{i}$ ，则分割 T 的细度为",
+        "bbox": [
+            17,
+            156,
+            977,
+            325
+        ],
+        "page_idx": 56
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\| T \\| = \\max _ {1 \\leq i \\leq n} \\Delta s _ {i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            329,
+            591,
+            407
+        ],
+        "page_idx": 56
+    },
+    {
+        "type": "text",
+        "text": "设力 $F(x,y)$ 在 x 轴和 y 轴方向的投影分别为 $P(x,y)$ 与 $Q(x,y)$ ，那么",
+        "bbox": [
+            17,
+            427,
+            770,
+            482
+        ],
+        "page_idx": 56
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (x, y) = (P (x, y), Q (x, y)).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            342,
+            525,
+            640,
+            580
+        ],
+        "page_idx": 56
+    },
+    {
+        "type": "text",
+        "text": "又设小曲线段 $\\widehat{M_{i-1}M_i}$ 在 x 轴和 y 轴上的投影分别为 $\\Delta x_i = x_i - x_{i-1}$ 与 $\\Delta y_i = y_i - y_{i-1}$ ，其中 $(x_i, y_i)$ 与 $(x_{i-1}, y_{i-1})$ 分别为点 $M_i$ 与 $M_{i-1}$ 的坐标.",
+        "bbox": [
+            17,
+            619,
+            977,
+            737
+        ],
+        "page_idx": 56
+    },
+    {
+        "type": "page_number",
+        "text": "4 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 56
+    },
+    {
+        "type": "text",
+        "text": "记 $L_{M_{i - 1}M_i} = (\\Delta x_i,\\Delta y_i)$ ，于是力 $F(x,y)$ 在小曲线段 $\\widehat{M_{i - 1}M_i}$ 上所作的功",
+        "bbox": [
+            19,
+            86,
+            805,
+            152
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "equation",
+        "text": "$$\nW _ {i} \\approx F (\\xi_ {i}, \\eta_ {i}) \\cdot L _ {M _ {i - 1} M _ {i}} = P (\\xi_ {i}, \\eta_ {i}) \\Delta \\pmb {x} _ {i} + Q (\\xi_ {i}, \\eta_ {i}) \\Delta y _ {i},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            194,
+            192,
+            801,
+            254
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "text",
+        "text": "其中 $(\\xi_{i},\\eta_{i})$ 为小曲线段 $\\widehat{M_{i-1}M_{i}}$ 上任一点.",
+        "bbox": [
+            17,
+            290,
+            481,
+            356
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "text",
+        "text": "因而力 $F(x,y)$ 沿曲线 AB 所作的功近似地等于",
+        "bbox": [
+            19,
+            411,
+            529,
+            466
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "equation",
+        "text": "$$\nW = \\sum_ {i = 1} ^ {n} W _ {i} \\approx \\sum_ {i = 1} ^ {n} P (\\xi_ {i}, \\eta_ {i}) \\Delta x _ {i} + \\sum_ {i = 1} ^ {n} Q (\\xi_ {i}, \\eta_ {i}) \\Delta y _ {i}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            222,
+            501,
+            761,
+            627
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "text",
+        "text": "当细度 $\\|T\\|\\to0$ 时，上式右边和式的极限就应该是所求的功.",
+        "bbox": [
+            19,
+            666,
+            660,
+            721
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "text",
+        "text": "这种类型的和式极限就是第二型曲线积分.",
+        "bbox": [
+            17,
+            772,
+            463,
+            823
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "page_number",
+        "text": "5 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 57
+    },
+    {
+        "type": "text",
+        "text": "定义（第二型曲线积分）",
+        "text_level": 1,
+        "bbox": [
+            19,
+            74,
+            222,
+            117
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "text",
+        "text": "设函数 $P(x,y)$ 与 $Q(x,y)$ 定义在平面有向可求长度曲线 $L:AB$ 上.对 $L$ 的任一分割 $T$ 它把 $L$ 分成 $n$ 个小曲线段",
+        "bbox": [
+            17,
+            129,
+            710,
+            203
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\widehat {M _ {i - 1} M _ {i}} \\quad (i = 1, 2, \\dots , n),\n$$",
+        "text_format": "latex",
+        "bbox": [
+            260,
+            200,
+            467,
+            250
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "text",
+        "text": "其中 $M_0 = A, M_n = B$ . 记个小曲线段 $\\widehat{M_{i-1}M_i}$ 的弧长为 $\\Delta s_i$ , 分割 $T$ 的细度 $\\| T \\| = \\max_{1 \\leq i \\leq n} \\Delta s_i$ . 又设 $T$ 的分点 $M_i$ 的坐标为 $(x_i, y_i)$ , 并记",
+        "bbox": [
+            17,
+            266,
+            710,
+            352
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Delta x _ {i} = x _ {i} - x _ {i - 1}, \\quad \\Delta y _ {i} = y _ {i} - y _ {i - 1}, \\quad (i = 1, 2, \\dots , n).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            154,
+            380,
+            576,
+            419
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "text",
+        "text": "在每个小曲线段 $\\widehat{M_{i - 1}M_i}$ 上任取一点 $(\\xi_i,\\eta_i)$ ，若极限",
+        "bbox": [
+            19,
+            447,
+            428,
+            494
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\lim _ {\\| | T \\| \\rightarrow 0} \\sum_ {i = 1} ^ {n} P (\\xi_ {i}, \\eta_ {i}) \\Delta x _ {i} + \\lim _ {\\| T \\| \\rightarrow 0} \\sum_ {i = 1} ^ {n} Q (\\xi_ {i}, \\eta_ {i}) \\Delta y _ {i}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            178,
+            525,
+            549,
+            615
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "text",
+        "text": "存在且与分割 $T$ 与点 $(\\xi_i, \\eta_i)$ 的取法无关，则称此极限为函数 $P(x, y), Q(x, y)$ 沿有向曲线 $L$ 上的第二型曲线积分，记为",
+        "bbox": [
+            17,
+            643,
+            710,
+            717
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P (x, y) \\mathrm{d} x + Q (x, y) \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            267,
+            713,
+            463,
+            784
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "text",
+        "text": "或",
+        "bbox": [
+            26,
+            800,
+            48,
+            835
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {A B} P (x, y) \\mathrm{d} x + Q (x, y) \\mathrm{d} y. \\tag {1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            258,
+            831,
+            710,
+            901
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "page_number",
+        "text": "6 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 58
+    },
+    {
+        "type": "text",
+        "text": "上述积分（1）也可写作或",
+        "bbox": [
+            19,
+            184,
+            286,
+            231
+        ],
+        "page_idx": 59
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P (x, y) \\mathrm{d} x + \\int_ {L} Q (x, y) \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            227,
+            653,
+            333
+        ],
+        "page_idx": 59
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {A B} P (x, y) \\mathrm{d} x + \\int_ {A B} Q (x, y) \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            333,
+            345,
+            664,
+            450
+        ],
+        "page_idx": 59
+    },
+    {
+        "type": "text",
+        "text": "为书写简洁起见, (1) 式常简写成",
+        "bbox": [
+            19,
+            466,
+            368,
+            521
+        ],
+        "page_idx": 59
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y \\text {或} \\int_ {A B} P \\mathrm{d} x + Q \\mathrm{d} y.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            298,
+            556,
+            697,
+            658
+        ],
+        "page_idx": 59
+    },
+    {
+        "type": "page_number",
+        "text": "7 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 59
+    },
+    {
+        "type": "text",
+        "text": "若 L 为封闭的有向曲线，则记为",
+        "bbox": [
+            17,
+            141,
+            359,
+            192
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\oint_ {L} P \\mathrm{d} x + Q \\mathrm{d} y. \\tag {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            184,
+            975,
+            282
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "text",
+        "text": "若记 $F(x,y)=(P(x,y),Q(x,y))$ , $\\mathrm{d}s=(\\mathrm{d}x,\\mathrm{d}y)$ ，则(1)式可写成向量形式",
+        "bbox": [
+            17,
+            305,
+            805,
+            356
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} F \\cdot \\mathrm{d} s \\text {或} \\int_ {A B} F \\cdot \\mathrm{d} s. \\tag {3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            373,
+            392,
+            975,
+            494
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "text",
+        "text": "于是, 力 $F(x,y)=(P(x,y),Q(x,y))$ 沿有向曲线 L:AB 对质点所作的功为",
+        "bbox": [
+            17,
+            529,
+            814,
+            584
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "equation",
+        "text": "$$\nW = \\int_ {L} P (x, y) \\mathrm{d} x + Q (x, y) \\mathrm{d} y.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            619,
+            664,
+            717
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "page_number",
+        "text": "8 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 60
+    },
+    {
+        "type": "text",
+        "text": "若 $L$ 为空间有向可求长曲线, $P(x,y,z), Q(x,y,z), R(x,y,z)$ 为定义在 $L$ 上的函数, 则可按上述办法, 类似地定义沿空间有向曲线 $L$ 上的第二型曲线积分, 并记为",
+        "bbox": [
+            17,
+            207,
+            977,
+            317
+        ],
+        "page_idx": 61
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P (x, y, z) \\mathrm{d} x + Q (x, y, z) \\mathrm{d} y + R (x, y, z) \\mathrm{d} z, \\tag {4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            260,
+            352,
+            975,
+            450
+        ],
+        "page_idx": 61
+    },
+    {
+        "type": "text",
+        "text": "或简写成",
+        "bbox": [
+            19,
+            486,
+            121,
+            537
+        ],
+        "page_idx": 61
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            533,
+            626,
+            631
+        ],
+        "page_idx": 61
+    },
+    {
+        "type": "page_number",
+        "text": "9 / 34 ",
+        "bbox": [
+            951,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 61
+    },
+    {
+        "type": "text",
+        "text": "当把",
+        "bbox": [
+            19,
+            156,
+            72,
+            203
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (x, y) = (P (x, y), Q (x, y), R (x, y)) \\text {与}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            203,
+            701,
+            258
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{d} s = (\\mathrm{d} x, \\mathrm{d} y, \\mathrm{d} z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            270,
+            490,
+            321
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "text",
+        "text": "看作三维向量时, (4) 式也可表示成 (3) 式的向量形式.",
+        "bbox": [
+            17,
+            349,
+            589,
+            400
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "text",
+        "text": "第二型曲线积分与曲线 $L$ 的方向有关．对同一曲线，当方向由 $A$ 到 $B$ 改为由 $B$ 到 $A$ 时，每一小曲线段的方向改变，从而所得的 $\\Delta x_{i},\\Delta y_{i}$ 也随之改变符号，故有",
+        "bbox": [
+            17,
+            454,
+            977,
+            556
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {A B} P \\mathrm{d} x + Q \\mathrm{d} y = - \\int_ {B A} P \\mathrm{d} x + Q \\mathrm{d} y. \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            280,
+            596,
+            975,
+            698
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "page_number",
+        "text": "10 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 62
+    },
+    {
+        "type": "text",
+        "text": "当把",
+        "bbox": [
+            19,
+            156,
+            72,
+            203
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "equation",
+        "text": "$$\nF (x, y) = \\left(P (x, y), Q (x, y), R (x, y)\\right) \\text {与}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            203,
+            701,
+            258
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{d} s = (\\mathrm{d} x, \\mathrm{d} y, \\mathrm{d} z)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            270,
+            490,
+            321
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "text",
+        "text": "看作三维向量时, (4) 式也可表示成 (3) 式的向量形式.",
+        "bbox": [
+            17,
+            349,
+            589,
+            400
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "text",
+        "text": "第二型曲线积分与曲线 $L$ 的方向有关．对同一曲线，当方向由 $A$ 到 $B$ 改为由 $B$ 到 $A$ 时，每一小曲线段的方向改变，从而所得的 $\\Delta x_{i},\\Delta y_{i}$ 也随之改变符号，故有",
+        "bbox": [
+            15,
+            454,
+            977,
+            560
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {A B} P \\mathrm{d} x + Q \\mathrm{d} y = - \\int_ {B A} P \\mathrm{d} x + Q \\mathrm{d} y. \\tag {5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            280,
+            596,
+            975,
+            698
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "page_number",
+        "text": "10 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 63
+    },
+    {
+        "type": "text",
+        "text": "而第一型曲线积分的被积表达式只是函数 $f(x, y)$ 与弧长的乘积，它与曲线 $L$ 的方向无关。这是两种类型曲线积分的一个重要区别。",
+        "bbox": [
+            17,
+            129,
+            977,
+            235
+        ],
+        "page_idx": 64
+    },
+    {
+        "type": "text",
+        "text": "类似与第一型曲线积分, 第二型曲线积分也有如下一些主要性质:",
+        "bbox": [
+            17,
+            290,
+            697,
+            341
+        ],
+        "page_idx": 64
+    },
+    {
+        "type": "text",
+        "text": "1. 若 $\\int_{L} P_{i} \\, dx + Q_{i} \\, dy \\, (i = 1, 2, \\cdots, k)$ 存在，则 $\\int_{L} \\left( \\sum_{i=1}^{k} c_{i} P_{i} \\right) \\, dx + \\left( \\sum_{i=1}^{k} c_{i} Q_{i} \\right) \\, dy$ 也存在，且",
+        "bbox": [
+            15,
+            384,
+            977,
+            501
+        ],
+        "page_idx": 64
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} \\left(\\sum_ {i = 1} ^ {k} c _ {i} \\pmb {P} _ {i}\\right) \\mathrm{d} x + \\left(\\sum_ {i = 1} ^ {k} c _ {i} \\pmb {Q} _ {i}\\right) \\mathrm{d} y = \\sum_ {i = 1} ^ {k} c _ {i} \\left(\\int_ {L} \\pmb {P} _ {i} \\mathrm{d} x + \\pmb {Q} _ {i} \\mathrm{d} y\\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            501,
+            827,
+            635
+        ],
+        "page_idx": 64
+    },
+    {
+        "type": "text",
+        "text": "2. 若有向曲线 L 由有向曲线 $L_{1}, L_{2}, \\cdots, L_{k}$ 首尾衔接而成， $\\int_{L_{i}} P \\, dx + Q \\, dy, (i = 1, \\cdots, k)$ 都存在，则 $\\int_{L} P \\, dx + Q \\, dy$ 也存在，且 $\\int_{L} P \\, dx + Q \\, dy = \\sum_{i=1}^{k} \\int_{L_{i}} P \\, dx + Q \\, dy.$ ",
+        "bbox": [
+            15,
+            654,
+            975,
+            780
+        ],
+        "page_idx": 64
+    },
+    {
+        "type": "page_number",
+        "text": "11 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 64
+    },
+    {
+        "type": "text",
+        "text": "第二型曲线积分的计算",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            333,
+            94
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "text",
+        "text": "设平面曲线 $L: \\left\\{ \\begin{array}{l} x = \\varphi(t), \\\\ y = \\psi(t), \\end{array} \\right.$ $t \\in [\\alpha, \\beta]$ ，其中 $\\varphi(t), \\psi(t)$ 在 $[\\alpha, \\beta]$ 上具有一阶连续导函数，且点 $A$ 与 $B$ 的坐标分别为 $(\\varphi(\\alpha), \\psi(\\alpha))$ 与 $(\\varphi(\\beta), \\psi(\\beta))$ ",
+        "bbox": [
+            17,
+            94,
+            847,
+            227
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "text",
+        "text": "又设 $P(x,y)$ 与 $Q(x,y)$ 为 $L$ 上的连续函数，则沿 $L$ 从 $A$ 到 $B$ 的第二型曲线积分",
+        "bbox": [
+            17,
+            270,
+            770,
+            317
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} \\boldsymbol {P} (x, y) \\mathrm{d} x + \\boldsymbol {Q} (x, y) \\mathrm{d} y = \\int_ {a} ^ {\\beta} [ P (\\varphi (t), \\psi (t)) \\cdot \\varphi^ {\\prime} (t) + Q (\\varphi (t), \\psi (t)) \\cdot \\psi^ {\\prime} (t) ] \\mathrm{d} t. \\tag {6}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            72,
+            352,
+            849,
+            447
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "text",
+        "text": "证：读者可仿照 § 1 中定理 20.1 的方法分别证明",
+        "bbox": [
+            17,
+            478,
+            470,
+            521
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} \\boldsymbol {P} (x, y) \\mathrm{d} x = \\int_ {\\alpha} ^ {\\beta} \\boldsymbol {P} (\\varphi (t), \\psi (t)) \\varphi^ {\\prime} (t) \\mathrm{d} t,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            249,
+            556,
+            620,
+            650
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} \\boldsymbol {Q} (x, y) \\mathrm{d} x = \\int_ {\\alpha} ^ {\\beta} Q (\\varphi (t), \\psi (t)) \\psi^ {\\prime} (t) \\mathrm{d} t,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            253,
+            654,
+            618,
+            745
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "text",
+        "text": "由此便可得公式 (6).",
+        "bbox": [
+            19,
+            780,
+            207,
+            823
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "text",
+        "text": "沿封闭曲线 $L$ 的第二型曲线积分：可在 $L$ 上任意选取一点，沿 $L$ 所指定的方向前进，最后回到这一点.",
+        "bbox": [
+            17,
+            870,
+            847,
+            960
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "page_number",
+        "text": "12 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 65
+    },
+    {
+        "type": "text",
+        "text": "例 (1)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            62,
+            90,
+            121
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "text",
+        "text": "计算",
+        "bbox": [
+            19,
+            137,
+            72,
+            184
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} x y \\mathrm{d} x + (y - x) \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            381,
+            180,
+            611,
+            278
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "text",
+        "text": "其中 L 分别沿图 20-5 中的路线:",
+        "bbox": [
+            17,
+            298,
+            362,
+            349
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "(i) 直线段 $\\overline{AB}$ ;",
+            "(ii) $\\widehat{ACB}$ (抛物线: $y = 2(x - 1)^{2} + 1$ ); ",
+            "(iii) $\\widehat{ADBA}$ (三角形周界)."
+        ],
+        "bbox": [
+            19,
+            352,
+            428,
+            533
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "chart",
+        "img_path": "images/a80001d1bf5465dac7bd6669247bd352ef801215259860e2559e87a8b224708e.jpg",
+        "content": "| Point | x | y |\n|---|---|---|\n| A(1,1) | 1 | 1 |\n| B(2,3) | 2 | 3 |\n| C | 1.5 | 1 |\n| D(2,1) | 2 | 1 |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            395,
+            623,
+            611,
+            992
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "page_number",
+        "text": "13 / 34 ",
+        "bbox": [
+            944,
+            960,
+            986,
+            988
+        ],
+        "page_idx": 66
+    },
+    {
+        "type": "text",
+        "text": "解 (i) 直线 $L$ 的参数方程为",
+        "bbox": [
+            19,
+            11,
+            315,
+            66
+        ],
+        "page_idx": 67
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left\\{ \\begin{array}{l l} x = 1 + t, \\\\ y = 1 + 2 t, \\end{array} \\right. t \\in [ 0, 1 ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            66,
+            629,
+            168
+        ],
+        "page_idx": 67
+    },
+    {
+        "type": "text",
+        "text": "故由公式 (6) 可得",
+        "bbox": [
+            17,
+            184,
+            216,
+            235
+        ],
+        "page_idx": 67
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {\\overline {{A B}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y \\\\ = \\int_ {0} ^ {1} [ (1 + t) (1 + 2 t) + 2 t ] \\mathrm{d} t \\\\ = \\int_ {0} ^ {1} (1 + 5 t + 2 t ^ {2}) \\mathrm{d} t = \\frac {2 5}{6}. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            231,
+            649,
+            556
+        ],
+        "page_idx": 67
+    },
+    {
+        "type": "chart",
+        "img_path": "images/2b983a5f51ce1e4bea272010d30ff4d38ec5dd120114776ac1b940aecb8afdc2.jpg",
+        "content": "| Point | x | y |\n|---|---|---|\n| A(1) | 1 | 1 |\n| B(2) | 2 | 3 |\n| C | 1 | 1 |\n| D(2) | 2 | 1 |",
+        "chart_caption": [
+            "图20-3"
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            408,
+            643,
+            593,
+            952
+        ],
+        "page_idx": 67
+    },
+    {
+        "type": "page_number",
+        "text": "14 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 67
+    },
+    {
+        "type": "text",
+        "text": "(ii) 曲线 $\\widehat{ACB}$ 为抛物线 $y = 2(x - 1)^2 + 1, 1 \\leq x \\leq 2$ , 所以",
+        "bbox": [
+            19,
+            192,
+            646,
+            258
+        ],
+        "page_idx": 68
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {A C B} x y \\mathrm{d} x + (y - x) \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            214,
+            301,
+            467,
+            392
+        ],
+        "page_idx": 68
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\int_ {1} ^ {2} \\left\\{x [ 2 (x - 1) ^ {2} + 1 ] + [ 2 (x - 1) ^ {2} + 1 - x ] 4 (x - 1) \\right\\} d x\n$$",
+        "text_format": "latex",
+        "bbox": [
+            192,
+            403,
+            805,
+            505
+        ],
+        "page_idx": 68
+    },
+    {
+        "type": "equation",
+        "text": "$$\n= \\int_ {1} ^ {2} (1 0 x ^ {3} - 3 2 x ^ {2} + 3 5 x - 1 2) \\mathrm{d} x = \\frac {1 0}{3}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            192,
+            517,
+            618,
+            615
+        ],
+        "page_idx": 68
+    },
+    {
+        "type": "page_number",
+        "text": "15 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 68
+    },
+    {
+        "type": "text",
+        "text": "(iii) 这里 $L$ 是一条封闭曲线, 故可从 $A$ 开始, 应用上段的性质 2, 分别求沿 $\\overline{AD}, \\overline{DB}, \\overline{BA}$ 上的线积分然后相加, 即可得到所求之曲线积分.",
+        "bbox": [
+            17,
+            15,
+            977,
+            125
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "text",
+        "text": "由于沿直线 $\\overline{AD}: x = x, y = 1 (1 \\leq x \\leq 2)$ 的线积分为",
+        "bbox": [
+            19,
+            172,
+            596,
+            231
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\overline {{A D}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = \\int_ {\\overline {{A D}}} x y \\mathrm{d} x = \\int_ {1} ^ {2} x \\mathrm{d} x = \\frac {3}{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            266,
+            777,
+            380
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "text",
+        "text": "沿直线 $\\overline{DB}: x = 2, y = y (1 \\leq y \\leq 3)$ 的线积分为",
+        "bbox": [
+            17,
+            415,
+            549,
+            470
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\overline {{D B}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = \\int_ {\\overline {{D B}}} (y - x) \\mathrm{d} y = \\int_ {1} ^ {3} (y - 2) \\mathrm{d} y = 0.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            178,
+            505,
+            816,
+            615
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "text",
+        "text": "沿直线 $\\overline{BA}$ 的线积分可由 (i) 及公式 (5) 得到:",
+        "bbox": [
+            17,
+            650,
+            509,
+            709
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\overline {{B A}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = - \\int_ {\\overline {{A B}}} x y \\mathrm{d} x + (y - x) \\mathrm{d} y = - \\frac {2 5}{6}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            183,
+            741,
+            810,
+            847
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\oint_{L} xy \\, \\mathrm{d}x + (y - x) \\, \\mathrm{d}y = \\frac{3}{2} + 0 + \\left(-\\frac{25}{6}\\right) = -\\frac{8}{3}$ .",
+        "bbox": [
+            17,
+            878,
+            554,
+            945
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "page_number",
+        "text": "16 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 69
+    },
+    {
+        "type": "text",
+        "text": "例 (2)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            15,
+            90,
+            70
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "text",
+        "text": "计算 $\\int_{L} x \\, \\mathrm{d}y + y \\, \\mathrm{d}x$ , 这里 $L$ 为:",
+        "bbox": [
+            17,
+            86,
+            359,
+            141
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "(i) 沿抛物线 $y = 2x^{2}$ ，从 O 到 B 的一段；",
+            "(ii) 沿直线 $\\overline{OB}: y = 2x;$ ",
+            "(iii) 沿封闭曲线 $\\overline{OABO}$ ."
+        ],
+        "bbox": [
+            19,
+            141,
+            454,
+            298
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "text",
+        "text": "解 (i)",
+        "bbox": [
+            8,
+            384,
+            72,
+            439
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} x \\mathrm{d} y + y \\mathrm{d} x \\\\ \\mathrm{(i)} = \\int_ {0} ^ {1} [ x (4 x) + 2 x ^ {2} ] \\mathrm{d} x \\\\ = \\int_ {0} ^ {1} 6 x ^ {2} \\mathrm{d} x = \\frac {6}{3} = 2. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            167,
+            435,
+            439,
+            756
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "text",
+        "text": "(ii) $\\int_{L} x \\, dy + y \\, dx = \\int_{0}^{1}(2x + 2x)dx = 4 \\cdot \\frac{1}{2} = 2.$ ",
+        "bbox": [
+            8,
+            780,
+            518,
+            839
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "chart",
+        "img_path": "images/84a6cf6f5d4fd820ed9ab01671444320d3d8a779438fb167d91de2e28c45ff39.jpg",
+        "content": "| Point | x     | y |\n|-------|-------|---|\n| A     | 1     | 0 |\n| B     | 1     | 2 |",
+        "chart_caption": [
+            "图20-4"
+        ],
+        "chart_footnote": [],
+        "sub_type": "line",
+        "bbox": [
+            664,
+            368,
+            916,
+            807
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "page_number",
+        "text": "17 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 70
+    },
+    {
+        "type": "text",
+        "text": "(iii) 在 $OA$ 一段上, $y = 0, 0 \\leq x \\leq 1$ ;",
+        "bbox": [
+            19,
+            50,
+            408,
+            101
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "text",
+        "text": "在 AB 一段上, $x = 1, 0 \\leq y \\leq 2;$ ",
+        "bbox": [
+            61,
+            105,
+            408,
+            156
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "text",
+        "text": "在 BO 一段上, 与 (ii) 一样是 y = 2x 从 x = 1 到 x = 0 的一段.",
+        "bbox": [
+            61,
+            156,
+            735,
+            211
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            19,
+            266,
+            72,
+            313
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\overline {{{O A}}}} x \\mathrm{d} y + y \\mathrm{d} x = \\int_ {0} ^ {1} 0 \\mathrm{d} x = 0,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            326,
+            305,
+            668,
+            415
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\overline {{{A B}}}} x \\mathrm{d} y + y \\mathrm{d} x = \\int_ {0} ^ {2} 1 \\mathrm{d} y = 2,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            419,
+            668,
+            525
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {\\overline {{{B O}}}} x \\mathrm{d} y + y \\mathrm{d} x = - \\int_ {\\overline {{{O B}}}} x \\mathrm{d} y + y \\mathrm{d} x = - 2. (\\text {见 (ii)})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            211,
+            533,
+            774,
+            631
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            19,
+            650,
+            72,
+            698
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\oint_ {L} x \\mathrm{d} y + y \\mathrm{d} x = \\left(\\int_ {\\overline {{O A}}} + \\int_ {\\overline {{A B}}} + \\int_ {\\overline {{B O}}}\\right) x \\mathrm{d} y + y \\mathrm{d} x \\\\ = 0 + 2 - 2 = 0 \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            229,
+            690,
+            763,
+            858
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "page_number",
+        "text": "18 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 71
+    },
+    {
+        "type": "text",
+        "text": "沿空间有向曲线的第二型曲线积分的计算公式也与(6)式相仿.",
+        "bbox": [
+            19,
+            70,
+            690,
+            125
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "text",
+        "text": "设空间有向光滑曲线 L 的参量方程为",
+        "bbox": [
+            19,
+            176,
+            419,
+            227
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "equation",
+        "text": "$$\nL: \\left\\{ \\begin{array}{l l} x = x (t), \\\\ y = y (t), \\alpha \\leq t \\leq \\beta , \\\\ z = z (t), \\end{array} \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            350,
+            270,
+            631,
+            435
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "text",
+        "text": "起点为 $(x(\\alpha), y(\\alpha), z(\\alpha))$ ，终点为 $(x(\\beta), y(\\beta), z(\\beta))$ ，则",
+        "bbox": [
+            17,
+            470,
+            598,
+            525
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z \\\\ = \\int_ {\\alpha} ^ {\\beta} [ P (x (t), y (t), z (t)) x ^ {\\prime} (t) + Q (x (t), y (t), z (t)) y ^ {\\prime} (t) + R (x (t), y (t), z (t)) z ^ {\\prime} (t) ] d t. \\tag {7} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            44,
+            564,
+            988,
+            772
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "text",
+        "text": "这里要注意曲线方向与积分上下限的确定应该一致.",
+        "bbox": [
+            19,
+            811,
+            558,
+            862
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "page_number",
+        "text": "19 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 72
+    },
+    {
+        "type": "text",
+        "text": "例 (3)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            82,
+            90,
+            137
+        ],
+        "page_idx": 73
+    },
+    {
+        "type": "text",
+        "text": "计算第二型曲线积分 $I=\\int_{L}xy\\,\\mathrm{d}x+(x-y)\\mathrm{d}y+x^{2}\\,\\mathrm{d}z,$ ",
+        "bbox": [
+            17,
+            156,
+            607,
+            211
+        ],
+        "page_idx": 73
+    },
+    {
+        "type": "text",
+        "text": "L 是螺旋线: $x = a \\cos t, y = a \\sin t, z = bt$ 从 t = 0 到 $t = \\pi$ 上的一段.",
+        "bbox": [
+            19,
+            211,
+            757,
+            262
+        ],
+        "page_idx": 73
+    },
+    {
+        "type": "text",
+        "text": "解 由公式 (7),",
+        "bbox": [
+            17,
+            352,
+            174,
+            407
+        ],
+        "page_idx": 73
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} I = \\int_ {0} ^ {\\pi} \\left(- a ^ {3} \\cos t \\sin^ {2} t + a ^ {2} \\cos^ {2} t - a ^ {2} \\sin t \\cos t + a ^ {2} b \\cos^ {2} t\\right) d t \\\\ = \\left[ - \\frac {1}{3} a ^ {3} \\sin^ {3} t - \\frac {1}{2} a ^ {3} \\sin^ {2} t + \\frac {1}{2} a ^ {2} (1 + b) \\left(t + \\frac {1}{2} \\sin 2 t\\right) \\right] _ {0} ^ {\\pi} \\\\ = \\frac {1}{2} a ^ {2} (1 + b) \\pi . \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            439,
+            834,
+            760
+        ],
+        "page_idx": 73
+    },
+    {
+        "type": "page_number",
+        "text": "20 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 73
+    },
+    {
+        "type": "text",
+        "text": "例 (4)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            70,
+            90,
+            125
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "text",
+        "text": "求在力 $F(y,-x,x+y+z)$ 作用下,",
+        "bbox": [
+            17,
+            141,
+            392,
+            192
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "text",
+        "text": "(i) 质点由 $A$ 沿螺旋线 $L_{1}$ 到 $B$ 所作的功 (图), 其中",
+        "bbox": [
+            19,
+            196,
+            571,
+            247
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "equation",
+        "text": "$$\nL _ {1}: x = a \\cos t, \\quad y = a \\sin t, \\quad z = b t, \\quad 0 \\leq t \\leq 2 \\pi ;\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            294,
+            774,
+            341
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "text",
+        "text": "(ii) 质点由 A 沿直线 $L_{2}$ 到 B 所作的功.",
+        "bbox": [
+            17,
+            388,
+            445,
+            439
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "text",
+        "text": "解",
+        "bbox": [
+            11,
+            552,
+            41,
+            600
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "equation",
+        "text": "$$\nW = \\int_ {L} F \\cdot d s = \\int_ {L} y \\mathrm{d} x - x d y + (x + y + z) \\mathrm{d} z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            46,
+            639,
+            551,
+            737
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "image",
+        "img_path": "images/9af3afedddf3ea09b80153335e019e74239539f83b5db12a8520db206b8eb02e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "B(a,0,2πb)\nL₂\nO\nx\ny\nz\nD(-a,0,πb)\nL₁\n图 20-5",
+        "sub_type": "text_image",
+        "bbox": [
+            664,
+            505,
+            920,
+            815
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "page_number",
+        "text": "21 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 74
+    },
+    {
+        "type": "text",
+        "text": "(i) 由于 $\\mathrm{dx} = -a\\sin tdt,$ $\\mathrm{dy} = a\\cos t\\mathrm{dt},$ $\\mathrm{dz} = b\\mathrm{dt},$ ",
+        "bbox": [
+            8,
+            27,
+            567,
+            78
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} W = \\int_ {0} ^ {2 \\pi} \\left(- a ^ {2} \\sin^ {2} t - a ^ {2} \\cos^ {2} t + a b \\cos t + a b \\sin t + b ^ {2} t\\right) d t \\\\ = 2 \\pi (\\pi b ^ {2} - a ^ {2}). \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            8,
+            117,
+            671,
+            290
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "text",
+        "text": "(ii) $L_{2}$ 的参数方程",
+        "bbox": [
+            11,
+            439,
+            211,
+            494
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "equation",
+        "text": "$$\nx = a, y = 0, z = t, \\quad 0 \\leq t \\leq 2 \\pi b.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            119,
+            541,
+            476,
+            588
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "text",
+        "text": "由于 dx = 0, dy = 0, dz = dt, 所以 ",
+        "bbox": [
+            11,
+            635,
+            392,
+            682
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "equation",
+        "text": "$$\nW = \\int_ {0} ^ {2 \\pi b} (a + t) d t = 2 \\pi b (a + \\pi b)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            116,
+            721,
+            479,
+            831
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "image",
+        "img_path": "images/e839d819b30bb610cf72bb2c084257d04847aed9e7b93ed0507c58ea3631a2dd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "B(a,0,2πb)\nL₂\nO\nx\ny\nz\nD(-a,0,πb)\nL₁\n图 20-5",
+        "sub_type": "text_image",
+        "bbox": [
+            664,
+            290,
+            920,
+            600
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "page_number",
+        "text": "22 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 75
+    },
+    {
+        "type": "text",
+        "text": "例 (5)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            105,
+            90,
+            164
+        ],
+        "page_idx": 76
+    },
+    {
+        "type": "text",
+        "text": "设 L 为球面 $x^{2} + y^{2} + z^{2} = a^{2}$ 和平面 $x + y + z = 0$ 的交线, 若面对 x 轴正向看去, L 是沿逆时针方向的, 求",
+        "bbox": [
+            17,
+            180,
+            977,
+            282
+        ],
+        "page_idx": 76
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "(i) $\\int_{L} x \\, dx + y \\, dy + z \\, dz$ ",
+            "(ii) $\\int_{L}z\\mathrm{d}x + x\\mathrm{d}y + y\\mathrm{d}z.$ "
+        ],
+        "bbox": [
+            19,
+            290,
+            295,
+            396
+        ],
+        "page_idx": 76
+    },
+    {
+        "type": "text",
+        "text": "解 L 的参数方程为",
+        "bbox": [
+            17,
+            490,
+            227,
+            541
+        ],
+        "page_idx": 76
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} x = \\frac {a}{\\sqrt {6}} \\cos t + \\frac {a}{\\sqrt {2}} \\sin t, y = - \\frac {2 a}{\\sqrt {6}} \\cos t, \\\\ z = \\frac {a}{\\sqrt {6}} \\cos t - \\frac {a}{\\sqrt {2}} \\sin t, t \\in [ 0, 2 \\pi ]. \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            275,
+            533,
+            719,
+            741
+        ],
+        "page_idx": 76
+    },
+    {
+        "type": "page_number",
+        "text": "23 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 76
+    },
+    {
+        "type": "text",
+        "text": "(i) $\\int_{L} y \\, \\mathrm{d}y = -\\frac{2}{3} a^{2} \\int_{0}^{2\\pi} \\cos t \\sin t \\, \\mathrm{d}t = 0$ . 由对称性,",
+        "bbox": [
+            19,
+            39,
+            551,
+            101
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} x \\mathrm{d} x = \\int_ {L} z \\mathrm{d} z = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            137,
+            615,
+            235
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "text",
+        "text": "因此， $\\int_{L}x\\mathrm{d}x + y\\mathrm{d}y + z\\mathrm{d}z = 0.$ ",
+        "bbox": [
+            19,
+            274,
+            368,
+            329
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "text",
+        "text": "(ii) ",
+        "bbox": [
+            19,
+            380,
+            52,
+            435
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} y \\mathrm{d} z = \\int_ {0} ^ {2 \\pi} \\left(- \\frac {2 a}{\\sqrt {6}} \\cos t\\right) \\left(- \\frac {a}{\\sqrt {6}} \\sin t - \\frac {a}{\\sqrt {2}} \\cos t\\right) d t \\\\ = \\frac {\\sqrt {3}}{3} a ^ {2} \\pi . \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            427,
+            790,
+            654
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "text",
+        "text": "由对称性，",
+        "bbox": [
+            19,
+            741,
+            128,
+            792
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} z \\mathrm{d} x + x \\mathrm{d} y + y \\mathrm{d} z = \\sqrt {3} a ^ {2} \\pi\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            784,
+            666,
+            882
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "page_number",
+        "text": "24 / 34 ",
+        "bbox": [
+            944,
+            964,
+            988,
+            988
+        ],
+        "page_idx": 77
+    },
+    {
+        "type": "text",
+        "text": "例 (\\*6)",
+        "text_level": 1,
+        "bbox": [
+            19,
+            62,
+            103,
+            121
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "text",
+        "text": "设 G 是 $R^{2}$ 中的有界闭域, $\\varphi(x)$ 是 $[a,b]$ 上的连续可微函数, $P(x,y)$ , $Q(x,y)$ 是在 G 上的连续函数.",
+        "bbox": [
+            17,
+            137,
+            977,
+            239
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "equation",
+        "text": "$$\nL = \\{(x, \\varphi (x)) \\mid x \\in [ a, b ] \\} \\subset \\operatorname{int} G,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            311,
+            243,
+            679,
+            298
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "text",
+        "text": "则对任意 $\\varepsilon > 0$ ，存在 $\\delta > 0$ ，对于任意分割",
+        "bbox": [
+            19,
+            321,
+            470,
+            372
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "equation",
+        "text": "$$\nT: a = x _ {0} <   x _ {1} <   \\dots <   x _ {n} = b,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            419,
+            664,
+            470
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "text",
+        "text": "只要 $\\|T\\|=\\max\\left\\{|x_{i}-x_{i-1}|\\:i=1,\\cdots,n\\right\\}<\\delta,$ 必有",
+        "bbox": [
+            19,
+            513,
+            587,
+            564
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y - \\int_ {l} P \\mathrm{d} x + Q \\mathrm{d} y \\right| <   \\varepsilon ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            284,
+            603,
+            710,
+            717
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "text",
+        "text": "其中 l 是以 $\\left\\{A_{i}=A_{i}\\left(x_{i},\\varphi\\left(x_{i}\\right)\\right),i=1,2,\\cdots,n\\right\\}$ 为端点的折线.",
+        "bbox": [
+            17,
+            752,
+            693,
+            807
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "page_number",
+        "text": "25 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 78
+    },
+    {
+        "type": "text",
+        "text": "证 由 $P, Q, \\varphi'$ 的有界性, 存在 $M > 0$ , 使得",
+        "bbox": [
+            17,
+            172,
+            476,
+            219
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sup \\{| P (x, y) | | (x, y) \\in G \\} <   M,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            262,
+            666,
+            317
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sup \\left\\{\\mid Q (x, y) \\| (x, y) \\in G \\right\\} <   M,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            321,
+            662,
+            368
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sup \\left\\{\\mid \\varphi^ {\\prime} (x) \\| x \\in [ a, b ] \\right\\} <   M.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            372,
+            662,
+            423
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\forall \\varepsilon > 0, \\mathrm{令} \\varepsilon^ {\\prime} = \\frac {\\varepsilon}{(1 + 2 M) (b - a)}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            370,
+            423,
+            662,
+            490
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "text",
+        "text": "由 P, Q 在 G 的一致连续性, 存在 $\\delta' > 0$ . 使得 $\\forall A(x, y')$ , $B(x, y'') \\in G$ , $|y' - y''| < \\delta'$ , 就有",
+        "bbox": [
+            15,
+            525,
+            975,
+            627
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| P \\left(x, y ^ {\\prime}\\right) - P \\left(x, y ^ {\\prime \\prime}\\right) \\right| <   \\varepsilon^ {\\prime}, \\left| Q \\left(x, y ^ {\\prime}\\right) - Q \\left(x, y ^ {\\prime \\prime}\\right) \\right| <   \\varepsilon^ {\\prime}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            209,
+            627,
+            785,
+            690
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "page_number",
+        "text": "26 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 79
+    },
+    {
+        "type": "text",
+        "text": "由 $\\varphi, \\varphi'$ 在 $[a, b]$ 上的一致连续性, 存在 $\\delta > 0$ , 使得 $\\forall x', x'' \\in [a, b], |x' - x''| < \\delta$ , 就有",
+        "bbox": [
+            19,
+            137,
+            918,
+            192
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\left| \\varphi \\left(x ^ {\\prime}\\right) - \\varphi \\left(x ^ {\\prime \\prime}\\right) \\right| <   \\delta^ {\\prime}, \\left| \\varphi^ {\\prime} \\left(x ^ {\\prime}\\right) - \\varphi^ {\\prime} \\left(x ^ {\\prime \\prime}\\right) \\right| <   \\varepsilon^ {\\prime}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            258,
+            227,
+            739,
+            294
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "text",
+        "text": "任意分割 $T: a = x_{0} < x_{1} < \\cdots < x_{n} = b,$ 满足 ",
+        "bbox": [
+            17,
+            329,
+            516,
+            380
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\| T \\| = \\max \\left\\{\\left| x _ {i} - x _ {i - 1} \\right|: i = 1, \\dots , n \\right\\} <   \\delta .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            269,
+            427,
+            726,
+            478
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "text",
+        "text": "令 $A_{i}=A_{i}(x_{i},\\varphi(x_{i}))$ ，设 $l_{i}$ 为连接 $A_{i-1}$ 与 $A_{i}$ 的线段，其斜率为",
+        "bbox": [
+            17,
+            521,
+            710,
+            576
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\varphi (x _ {i}) - \\varphi (x _ {i - 1})}{x _ {i} - x _ {i - 1}} = \\varphi^ {\\prime} (\\xi_ {i}), \\xi_ {i} \\in [ x _ {i - 1}, x _ {i} ], i = 1, 2, \\dots , n.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            198,
+            611,
+            796,
+            721
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "page_number",
+        "text": "27 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 80
+    },
+    {
+        "type": "text",
+        "text": "$l = \\bigcup_{i=1}^{n} l_i$ ，设 $l$ 的方程为 $l(x), x \\in [a, b]$ . 则",
+        "bbox": [
+            17,
+            11,
+            487,
+            66
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\forall x \\in [ a, b ], | l (x) - \\varphi (x) | <   \\delta^ {\\prime}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            339,
+            105,
+            651,
+            160
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "text",
+        "text": "于是 ",
+        "bbox": [
+            19,
+            200,
+            72,
+            250
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "equation",
+        "text": "$$\n| \\boldsymbol {P} (x, \\varphi (x)) - \\boldsymbol {P} (x, l (x)) | <   \\varepsilon^ {\\prime},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            250,
+            660,
+            305
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "text",
+        "text": "且 ",
+        "bbox": [
+            19,
+            329,
+            50,
+            376
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\left| \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (x) - \\boldsymbol {Q} (x, l (x)) \\varphi^ {\\prime} (\\xi_ {i}) \\right| \\\\ \\leq \\left| \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (x) - \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (\\xi_ {i}) \\right| + \\left| \\boldsymbol {Q} (x, \\varphi (x)) \\varphi^ {\\prime} (\\xi_ {i}) - \\boldsymbol {Q} (x, l (x)) \\varphi^ {\\prime} (\\xi_ {i}) \\right| \\\\ \\leq 2 M \\varepsilon , \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            79,
+            415,
+            931,
+            603
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "text",
+        "text": "设 L 在 $A_{i-1}$ 到 $A_{i}$ 的那段曲线为 $L_{i}, i = 1, 2, \\cdots, n$ . 则",
+        "bbox": [
+            17,
+            698,
+            615,
+            752
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "equation",
+        "text": "$$\nL = \\bigcup_ {i = 1} ^ {n} L _ {i}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            441,
+            784,
+            554,
+            909
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "page_number",
+        "text": "28 / 34 ",
+        "bbox": [
+            944,
+            964,
+            988,
+            988
+        ],
+        "page_idx": 81
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            19,
+            58,
+            72,
+            105
+        ],
+        "page_idx": 82
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\left| \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y - \\int_ {I} P \\mathrm{d} x + Q \\mathrm{d} y \\right| \\\\ \\leq \\sum_ {i = 1} ^ {n} \\left| \\int_ {L _ {i}} P \\mathrm{d} x + Q \\mathrm{d} y - \\int_ {l _ {i}} P \\mathrm{d} x + Q \\mathrm{d} y \\right| \\\\ + \\sum_ {i = 1} ^ {n} \\int_ {x _ {i - 1}} ^ {x _ {i}} | Q (x, \\varphi (x)) \\varphi^ {\\prime} (x) - Q (x, l (x)) \\varphi^ {\\prime} (\\xi_ {i}) | d x \\\\ = \\sum_ {i = 1} ^ {n} \\int_ {x _ {i - 1}} ^ {x _ {i - 1}} | P (x, \\varphi (x)) - P (x, l (x)) | \\mathrm{d} x \\\\ \\leq \\sum_ {i = 1} ^ {n} \\varepsilon^ {\\prime} \\left| x _ {i} - x _ {i - 1} \\right| + \\sum_ {i = 1} ^ {n} 2 \\varepsilon^ {\\prime} M \\left| x _ {i} - x _ {i - 1} \\right| \\\\ = (1 + 2 M) (b - a) \\varepsilon^ {\\prime} <   \\varepsilon . \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            222,
+            101,
+            774,
+            811
+        ],
+        "page_idx": 82
+    },
+    {
+        "type": "text",
+        "text": "注 例 6 说明曲线上的积分可用折线上的积分来逼近.",
+        "bbox": [
+            17,
+            835,
+            571,
+            886
+        ],
+        "page_idx": 82
+    },
+    {
+        "type": "page_number",
+        "text": "29 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 82
+    },
+    {
+        "type": "text",
+        "text": "\\* 两类曲线积分的联系",
+        "text_level": 1,
+        "bbox": [
+            13,
+            31,
+            328,
+            94
+        ],
+        "page_idx": 83
+    },
+    {
+        "type": "text",
+        "text": "虽然第一型曲线积分与第二型曲线积分来自不同的物理原型，且有着不同的特性，但在一定条件下，如在规定了曲线方向之后，可以建立它们之间的联系.",
+        "bbox": [
+            17,
+            262,
+            977,
+            364
+        ],
+        "page_idx": 83
+    },
+    {
+        "type": "text",
+        "text": "设 L 为从 A 到 B 的有向光滑曲线, 它以弧长 s 为参数, 于是",
+        "bbox": [
+            17,
+            419,
+            664,
+            470
+        ],
+        "page_idx": 83
+    },
+    {
+        "type": "equation",
+        "text": "$$\nL: \\left\\{ \\begin{array}{l} x = x (s), \\\\ y = y (s), \\end{array} \\right. 0 \\leq s \\leq l,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            353,
+            513,
+            635,
+            619
+        ],
+        "page_idx": 83
+    },
+    {
+        "type": "text",
+        "text": "其中 l 为曲线 L 的全长, 且点 A 与 B 的坐标分别为 $(x(0), y(0))$ 与 $(x(l), y(l))$ .",
+        "bbox": [
+            17,
+            662,
+            854,
+            713
+        ],
+        "page_idx": 83
+    },
+    {
+        "type": "page_number",
+        "text": "30 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 83
+    },
+    {
+        "type": "text",
+        "text": "曲线 $L$ 上每一点的切线方向指向弧长增加的一方。现以 $(t, x)$ ， $(t, y)$ 分别表示切线方向 $t$ 与 $x$ 轴与 $y$ 轴正向的夹角，则在曲线上的每一点的切线方向余弦是",
+        "bbox": [
+            19,
+            121,
+            977,
+            227
+        ],
+        "page_idx": 84
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\mathrm{d} x}{\\mathrm{d} s} = \\cos (\\boldsymbol {t}, \\boldsymbol {x}), \\frac {\\mathrm{d} y}{\\mathrm{d} s} = \\cos (\\boldsymbol {t}, \\boldsymbol {y}). \\tag {8}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            262,
+            975,
+            360
+        ],
+        "page_idx": 84
+    },
+    {
+        "type": "text",
+        "text": "若 $P(x,y)$ , $Q(x,y)$ 为曲线 L 上的连续函数, 则由 (6) 式得",
+        "bbox": [
+            17,
+            400,
+            635,
+            450
+        ],
+        "page_idx": 84
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y = \\int_ {0} ^ {l} [ P (x (s), y (s)) \\cos (\\boldsymbol {t}, \\boldsymbol {x}) + Q (x (s), y (s)) \\cos (\\boldsymbol {t}, \\boldsymbol {y}) ] \\mathrm{d} s \\\\ = \\int_ {L} [ P (x, y) \\cos (\\boldsymbol {t}, \\boldsymbol {x}) + Q (x, y) \\cos (\\boldsymbol {t}, \\boldsymbol {y}) ] \\mathrm{d} s, \\tag {9} \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            123,
+            490,
+            975,
+            701
+        ],
+        "page_idx": 84
+    },
+    {
+        "type": "text",
+        "text": "最后一个等式是根据第一型曲线积分化为定积分的公式.",
+        "bbox": [
+            17,
+            741,
+            607,
+            788
+        ],
+        "page_idx": 84
+    },
+    {
+        "type": "page_number",
+        "text": "31 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 84
+    },
+    {
+        "type": "text",
+        "text": "注 当 (9) 式左边第二型曲线积分中 $L$ 改变方向时, 积分值改变符号, 相应在 (9) 式右边第一型曲线积分中, 曲线上各点的切线方向指向相反的方向 (即指向弧长减少的方向). 这时夹角 $(t, x)$ 和 $(t, y)$ 分别与原来的夹角相差一个弧度 $\\pi$ , 从而 $\\cos(t, x)$ 和 $\\cos(t, y)$ 都要变号. 因此, 一旦方向确定了, 公式 (9) 总是成立的.",
+        "bbox": [
+            17,
+            301,
+            977,
+            517
+        ],
+        "page_idx": 85
+    },
+    {
+        "type": "page_number",
+        "text": "32 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 85
+    },
+    {
+        "type": "text",
+        "text": "往年试题",
+        "text_level": 1,
+        "bbox": [
+            13,
+            35,
+            143,
+            90
+        ],
+        "page_idx": 86
+    },
+    {
+        "type": "text",
+        "text": "5、（7 分）计算第二型曲线积分",
+        "text_level": 1,
+        "bbox": [
+            17,
+            309,
+            357,
+            356
+        ],
+        "page_idx": 86
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} (x + e ^ {\\sin y}) d y + (\\frac {1}{2} - y) d x\n$$",
+        "text_format": "latex",
+        "bbox": [
+            346,
+            396,
+            649,
+            498
+        ],
+        "page_idx": 86
+    },
+    {
+        "type": "text",
+        "text": "其中曲线 L 是由第一象限中的直线段 $x + y = 1$ 与第二象限中的圆弧 $x^{2} + y^{2} = 1$ 构成，其方向由 $A(1,0)$ 到 $B(0,1)$ 再到 $C(-1,0)$ 。",
+        "bbox": [
+            15,
+            537,
+            977,
+            643
+        ],
+        "page_idx": 86
+    },
+    {
+        "type": "page_number",
+        "text": "33 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 86
+    },
+    {
+        "type": "text",
+        "text": "作业",
+        "text_level": 1,
+        "bbox": [
+            15,
+            31,
+            83,
+            90
+        ],
+        "page_idx": 87
+    },
+    {
+        "type": "text",
+        "text": "P. 214 ",
+        "bbox": [
+            19,
+            298,
+            88,
+            341
+        ],
+        "page_idx": 87
+    },
+    {
+        "type": "text",
+        "text": "1 单",
+        "bbox": [
+            19,
+            403,
+            68,
+            454
+        ],
+        "page_idx": 87
+    },
+    {
+        "type": "text",
+        "text": "2 ",
+        "bbox": [
+            19,
+            513,
+            37,
+            552
+        ],
+        "page_idx": 87
+    },
+    {
+        "type": "text",
+        "text": "3 ",
+        "bbox": [
+            19,
+            623,
+            35,
+            658
+        ],
+        "page_idx": 87
+    },
+    {
+        "type": "page_number",
+        "text": "34 / 34 ",
+        "bbox": [
+            944,
+            964,
+            986,
+            988
+        ],
+        "page_idx": 87
+    }
+]

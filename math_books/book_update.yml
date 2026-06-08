@@ -1,0 +1,26 @@
+source: uploaded_result
+mineru_root: resources/mineru_update
+docs_out: docs_update
+volume_uid: shufen2-ch18b-20b
+toc_max_page: 0
+allow_missing_boundaries: false
+
+plugins:
+  - qr_filter
+  - cjk_spacing
+
+chapters:
+  - slug: ch18_extra
+    title: 隐函数定理及其应用（续）
+    start_patterns:
+      - '^第十八章\s*隐函数定理及其应用\s*§2\s*隐函数组$'
+
+  - slug: ch19
+    title: 含参量积分
+    start_patterns:
+      - '^第十九章\s*含参量积分$'
+
+  - slug: ch20
+    title: 曲线积分
+    start_patterns:
+      - '^第二十章\s*曲线积分$'
