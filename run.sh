@@ -1,3 +1,5 @@
+conda activate minerupress
+
 cd math_books
 minerupress export book.yml
 mkdocs build --strict

@@ -58,6 +58,7 @@ extra_javascript:
 
 nav:
   - 首页: index.md
+  - 问题收集: feedback.md
   - 各章内容:
       - 第12章 数项级数: chapters/ch12.md
       - 第13章 函数列与函数项级数: chapters/ch13.md
