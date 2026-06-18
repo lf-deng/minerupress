@@ -1,7 +1,5 @@
 # 问题收集
 
-如果阅读过程中发现内容、公式、排版或章节切分问题，可以在这里直接反馈。
-
 <iframe
   src="https://v.wjx.cn/vm/mzz8tKf.aspx#"
   title="数学分析 II 问题收集"

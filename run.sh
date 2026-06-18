@@ -7,7 +7,7 @@ mkdocs serve
 
 
 # 修改md后
-cd "D:\ECNU\postgraduate\Projects\minerupress\math_books"
+cd ".\math_books"
 mkdocs build --strict
 # 本地确认
 mkdocs serve

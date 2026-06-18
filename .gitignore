@@ -46,3 +46,4 @@ reports/
 *.pdf
 math_books/site/**/*
 *.jpg
+!math_books/docs/images/*.jpg
