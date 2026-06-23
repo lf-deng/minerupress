@@ -1,0 +1,1898 @@
+[
+    {
+        "type": "text",
+        "text": "数学分析",
+        "bbox": [
+            430,
+            309,
+            565,
+            380
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "22c",
+        "bbox": [
+            472,
+            454,
+            525,
+            509
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "沈超敏计算机科学与技术学院",
+        "bbox": [
+            373,
+            603,
+            624,
+            721
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "https://27a0b041.math-books.pages.dev",
+        "bbox": [
+            258,
+            729,
+            737,
+            780
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "1 / 28",
+        "bbox": [
+            949,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第二十二章 曲面积分",
+        "text_level": 2,
+        "bbox": [
+            15,
+            31,
+            335,
+            94
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "高斯公式与斯托克斯公式都是格林公式的推广",
+        "bbox": [
+            19,
+            145,
+            512,
+            196
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "格林公式建立了平面区域上的二重积分与其边界曲线上的第二型曲线积分之间的关系;",
+        "bbox": [
+            17,
+            254,
+            922,
+            305
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "高斯公式建立了空间区域上的三重积分与其边界曲面上的第二型曲面积分之间的关系;",
+        "bbox": [
+            19,
+            360,
+            922,
+            411
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "斯托克斯公式建立了空间曲面上的第二型曲面积分与其边界曲线上的第二型曲线积分之间的关系.",
+        "bbox": [
+            17,
+            466,
+            975,
+            568
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "§3 高斯公式与斯托克斯公式",
+        "bbox": [
+            41,
+            623,
+            346,
+            674
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "一、高斯公式",
+        "text_level": 2,
+        "bbox": [
+            17,
+            729,
+            169,
+            780
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "二、斯托克斯公式",
+        "text_level": 2,
+        "bbox": [
+            19,
+            835,
+            218,
+            886
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "2 / 28",
+        "bbox": [
+            951,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "高斯公式",
+        "text_level": 2,
+        "bbox": [
+            13,
+            31,
+            147,
+            94
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "定理 (22.3)",
+        "text_level": 2,
+        "bbox": [
+            17,
+            207,
+            150,
+            262
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "设空间区域 V 由分片光滑的双侧封闭曲面 S 围成。若函数 P,Q,R 在 V 上连续, 且有一阶连续偏导数, 则",
+        "bbox": [
+            15,
+            282,
+            977,
+            384
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\iiint_ {V} \\left(\\frac {\\partial P}{\\partial x} + \\frac {\\partial Q}{\\partial y} + \\frac {\\partial R}{\\partial z}\\right) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z} \\\\ & {\\qquad = \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R d x \\mathrm{d} y,} \\end{array}\\tag{1}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            415,
+            754,
+            635
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "其中 S 取外侧.",
+        "bbox": [
+            17,
+            670,
+            183,
+            721
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "3 / 28",
+        "bbox": [
+            949,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "证 下面只证 $\\textstyle \\int \\int _ { V } { \\frac { \\partial R } { \\partial z } }$ dx dy $\\mathrm { d } z = \\textstyle \\int \\int _ { S } R \\mathrm { d } x \\ \\mathrm { d } y$ . 读者可类似证明其余两式:",
+        "bbox": [
+            15,
+            90,
+            785,
+            152
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r} \\iiint_ {V} \\frac {\\partial P}{\\partial x} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z, \\\\ \\iiint_ {V} \\frac {\\partial Q}{\\partial y} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {S} Q \\mathrm{d} z \\mathrm{d} x. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            306,
+            188,
+            688,
+            407
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "这些结果相加便得到高斯公式 (1).",
+        "bbox": [
+            15,
+            443,
+            381,
+            494
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "先设 V 是一个 xy 型区域, 即其边界曲面 S 由曲面",
+        "bbox": [
+            15,
+            549,
+            560,
+            603
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nS _ {1}: z = z _ {1} (x, y), (x, y) \\in D _ {(x y)},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            643,
+            664,
+            705
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "text": "$$\nS _ {2}: z = z _ {2} (x, y), (x, y) \\in D _ {(x y)},\n$$",
+        "text_format": "latex",
+        "bbox": [
+            328,
+            741,
+            664,
+            800
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "4 / 28",
+        "bbox": [
+            949,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "及垂直于 $D _ { ( x y ) }$ 的柱面 $S _ { 3 }$ 组成 (图 22-7), 其中",
+        "bbox": [
+            17,
+            31,
+            520,
+            86
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\nz _ {1} (x, y) \\leq z _ {2} (x, y).\n$$",
+        "text_format": "latex",
+        "bbox": [
+            397,
+            125,
+            596,
+            180
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "于是按三重积分的计算方法, 有",
+        "bbox": [
+            17,
+            223,
+            353,
+            274
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iiint_ {V} \\frac {\\partial \\boldsymbol {R}}{\\partial z} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {D _ {(x y)}} \\mathrm{d} x \\mathrm{d} y \\int_ {z _ {1} (x, y)} ^ {z _ {2} (x, y)} \\frac {\\partial \\boldsymbol {R}}{\\partial z} \\mathrm{d} z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            19,
+            325,
+            525,
+            400
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/8e1d3935ff3ebb53fc473c52e8cbca34fc23d050a734356dc4eaa30bbcf09288.jpg",
+        "image_caption": [
+            "图22-7"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            403,
+            490,
+            584,
+            823
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "5 / 28",
+        "bbox": [
+            949,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} = \\iint_ {D _ {(x y)}} (R (x, y, (z _ {2} (x, y)) - R (x, y, z _ {1} (x, y))) \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {D _ {(x y)}} R (x, y, (z _ {2} (x, y)) \\mathrm{d} x \\mathrm{d} y \\\\ \\qquad - \\iint_ {D _ {(x y)}} R (x, y, (z _ {1} (x, y)) \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S _ {2}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y - \\iint_ {S _ {1}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S _ {2}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y + \\iint_ {S _ {1} ^ {-}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y, \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            207,
+            149,
+            785,
+            717
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "其中 $S _ { 1 } , S _ { 2 }$ 都取上侧. 又由于 $S _ { 3 }$ 在 $x y$ 平面上投影面积为零, 所以 $\\begin{array} { r } { \\iint _ { S _ { 3 } } R ( x , y , z ) \\mathrm { d } x \\ \\mathrm { d } y = 0 } \\end{array}$",
+        "bbox": [
+            15,
+            741,
+            973,
+            796
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "6 / 28",
+        "bbox": [
+            949,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "从而得到",
+        "text_level": 2,
+        "bbox": [
+            17,
+            231,
+            123,
+            282
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} \\iiint_ {V} \\frac {\\partial R}{\\partial z} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {S _ {2}} R \\mathrm{d} x \\mathrm{d} y + \\iint_ {S _ {1} ^ {-}} R \\mathrm{d} x \\mathrm{d} y + \\iint_ {S _ {3}} R \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S} R \\mathrm{d} x \\mathrm{d} y. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            136,
+            313,
+            860,
+            537
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "对于不是 xy 型区域的情形, 一般可用有限个光滑曲面将它分割成若干个 xy 型区域来讨论.",
+        "bbox": [
+            15,
+            572,
+            973,
+            627
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "7 / 28",
+        "bbox": [
+            949,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "例 (1)",
+        "bbox": [
+            19,
+            11,
+            92,
+            70
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "利用 Gauss 公式，计算",
+        "bbox": [
+            17,
+            86,
+            269,
+            137
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\nI = \\iint_ {S} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + (y ^ {2} + z x) \\mathrm{d} x \\mathrm{d} y,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            211,
+            172,
+            783,
+            274
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "其中 S 是边长为 a 的正立方体表面并取外侧.",
+        "bbox": [
+            17,
+            309,
+            503,
+            364
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "解 应用高斯公式,",
+        "bbox": [
+            17,
+            454,
+            214,
+            505
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} I = \\iiint_ {V} \\left[ \\frac {\\partial}{\\partial x} (y (x - z)) + \\frac {\\partial}{\\partial y} \\left(x ^ {2}\\right) + \\frac {\\partial}{\\partial z} \\left(y ^ {2} + x z\\right) \\right] \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z \\\\ = \\iiint_ {V} (y + x) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\int_ {0} ^ {a} \\mathrm{d} z \\int_ {0} ^ {a} \\mathrm{d} y \\int_ {0} ^ {a} (y + x) \\mathrm{d} x \\\\ = a \\int_ {0} ^ {a} \\left(a y + \\frac {1}{2} a ^ {2}\\right) \\mathrm{d} y = a ^ {4}. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            165,
+            537,
+            825,
+            862
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "8 / 28",
+        "bbox": [
+            951,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "注 若在高斯公式中 $P = x , Q = y , R = z ,$ 则有",
+        "bbox": [
+            15,
+            200,
+            518,
+            250
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} x \\mathrm{d} y \\mathrm{d} z + y \\mathrm{d} z \\mathrm{d} x + z \\mathrm{d} x \\mathrm{d} y = \\iiint_ {V} (1 + 1 + 1) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            167,
+            286,
+            825,
+            388
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "于是得到应用第二型曲面积分计算空间区域 V 的体积的公式:",
+        "bbox": [
+            15,
+            423,
+            668,
+            474
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\Delta V = \\frac {1}{3} \\iint_ {S _ {1}} x \\mathrm{d} y \\mathrm{d} z + y \\mathrm{d} z \\mathrm{d} x + z \\mathrm{d} x \\mathrm{d} y.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            264,
+            509,
+            728,
+            615
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "9 / 28",
+        "bbox": [
+            949,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "例 (2)",
+        "bbox": [
+            19,
+            101,
+            92,
+            160
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "计算",
+        "bbox": [
+            17,
+            176,
+            75,
+            227
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + (y ^ {2} + x z) \\mathrm{d} x \\mathrm{d} y,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            233,
+            219,
+            759,
+            321
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "其中 S 为曲面 $z = 5 - x ^ { 2 } - y ^ { 2 } \\pm z \\ge 1$ 的部分, 并取上侧.",
+        "bbox": [
+            17,
+            337,
+            642,
+            392
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "解 由于曲面不是封闭的, 不能直接应用高斯公式. 为了能使用高斯公式以方便计算, 可补一块平面 $S _ { 1 } : x ^ { 2 } + y ^ { 2 } \\leq 4 , z = 1$ , 并取下侧, 则 $S \\cup S _ { 1 }$ 构成一封闭曲面. 于是",
+        "bbox": [
+            15,
+            486,
+            977,
+            588
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S \\cup S _ {1}} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + \\left(y ^ {2} + x z\\right) \\mathrm{d} x \\mathrm{d} y\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            627,
+            774,
+            729
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "10 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "而",
+        "bbox": [
+            17,
+            376,
+            50,
+            427
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} {= \\iiint_ {V} (x + y) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z} \\\\ {= \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\theta \\int_ {0} ^ {2} \\mathrm{d} r \\int_ {1} ^ {5 - r ^ {2}} (r \\cos \\theta + r \\sin \\theta) r \\mathrm{d} z = 0.} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            141,
+            759,
+            364
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            19,
+            647,
+            75,
+            698
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} \\iint_ {S _ {1}} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} x \\mathrm{d} z + \\left(y ^ {2} + x z\\right) \\mathrm{d} x \\mathrm{d} y \\\\ = - \\iint_ {D} \\left(y ^ {2} + x\\right) \\mathrm{d} x \\mathrm{d} y = - 4 \\pi . \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            231,
+            415,
+            761,
+            627
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + \\left(y ^ {2} + x z\\right) \\mathrm{d} x \\mathrm{d} y = 4 \\pi .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            203,
+            686,
+            788,
+            792
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "11 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "例 (3)",
+        "bbox": [
+            17,
+            129,
+            92,
+            188
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "证明电学中的高斯定理:",
+        "bbox": [
+            17,
+            203,
+            273,
+            254
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\pmb q$ $\\scriptstyle { \\vec { E } }$ 向外穿过任何包含 $q$ 在其内部的光滑封闭曲$S$ 的电通量都等于 $4 \\pi q .$",
+        "bbox": [
+            15,
+            250,
+            977,
+            364
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "证 以 $q$ 为球心作一半径充分小的球面 $S _ { 1 }$ , 使 $S _ { 1 }$ 全部落在 $\\pmb { S }$ 所包含的区域内部, 并将坐标原点取在 $\\pmb q$ 处. 由电学知识, 在点 $M ( x , y , z )$ 处的电场强度为",
+        "bbox": [
+            15,
+            454,
+            977,
+            564
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\vec {E} = \\frac {q}{r ^ {3}} (x \\mathbf {i} + y \\mathbf {j} + z \\mathbf {k})\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            596,
+            615,
+            686
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "12 / 28",
+        "bbox": [
+            942,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "设 $\\begin{array} { r } { P ( x , y , z ) = \\frac { q x } { r ^ { 3 } } , Q ( x , y , z ) = \\frac { q y } { r ^ { 3 } } , R ( x , y , z ) = \\frac { q z } { r ^ { 3 } } } \\end{array}$ , 其中 $r = \\sqrt { x ^ { 2 } + y ^ { 2 } + z ^ { 2 } }$ . 易验证 (参见图 22-8)",
+        "bbox": [
+            15,
+            7,
+            977,
+            117
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial P}{\\partial x} + \\frac {\\partial Q}{\\partial y} + \\frac {\\partial R}{\\partial z} = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            386,
+            109,
+            613,
+            219
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "所以穿过 $S _ { 1 }$ 的电通量为",
+        "bbox": [
+            15,
+            227,
+            284,
+            278
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} \\frac {q}{a ^ {3}} \\iint_ {S _ {1}} x \\mathrm{d} y \\mathrm{d} z + y \\mathrm{d} z \\mathrm{d} x + z \\mathrm{d} x \\mathrm{d} y \\\\ = 3 \\cdot \\frac {q}{a ^ {3}} \\iiint_ {V} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = 4 \\pi q, \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            290,
+            695,
+            498
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "其中 $S _ { 1 }$ 取外侧, $V$ 是 $S _ { 1 }$ 包围的半径为 $a$ 的球体.",
+        "bbox": [
+            15,
+            509,
+            545,
+            564
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/d961c5ed53674372728d67f6aa67d430f0d5e24fd9dbf7f4c92e5adc66393996.jpg",
+        "image_caption": [
+            "图22-8"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            403,
+            639,
+            584,
+            905
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "13 / 28",
+        "bbox": [
+            942,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在 S 与 $S _ { 1 }$ 所围的空间区域 Ω 上应用高斯公式，其边界的外测是 S 的外侧和 S 的内侧. 因为",
+        "bbox": [
+            15,
+            121,
+            977,
+            223
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y - \\iint_ {S _ {1}} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y \\\\ = \\iiint_ {\\Omega} \\left(\\frac {\\partial P}{\\partial x} + \\frac {\\partial Q}{\\partial y} + \\frac {\\partial R}{\\partial z}\\right) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = 0, \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            108,
+            215,
+            885,
+            431
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "所以穿过 S 的电通量为",
+        "bbox": [
+            15,
+            450,
+            275,
+            505
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S _ {1}} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y = 4 \\pi q. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            242,
+            537,
+            754,
+            745
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "14 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "斯托克斯公式",
+        "text_level": 2,
+        "bbox": [
+            13,
+            31,
+            211,
+            94
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "先对双侧曲面 S 的侧与其边界曲线 L 的方向作如下规定:",
+        "bbox": [
+            17,
+            113,
+            631,
+            164
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "设有人站在 S 上指定的一侧, 若沿 L 行走, 指定的侧总在人的左方，则人前进的方向为边界线 L 的正向;",
+        "bbox": [
+            15,
+            219,
+            977,
+            325
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "若沿 L 行走, 指定的侧总在人的右方, 则人前进的方向为边界线 L 的负向.",
+        "bbox": [
+            15,
+            376,
+            803,
+            431
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "这个规定也称为右手法则.",
+        "bbox": [
+            17,
+            486,
+            295,
+            537
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/8013430d03a17b8110b0f61fa07394f419634d7be3e4eab948645b9a0bcd83f4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            203,
+            631,
+            381,
+            898
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/859d20230401275a44e3b3cab5b887bcc3d44776b1af53078bb64b86eb47c390.jpg",
+        "image_caption": [
+            "图22-9"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            463,
+            635,
+            646,
+            882
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "15 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "定理 (22.4)",
+        "text_level": 2,
+        "bbox": [
+            17,
+            152,
+            150,
+            207
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "设光滑曲面 S 的边界 L 是按段光滑的连续曲线. 若函数 $P , Q , R$ 在 S ( 连同 L ) 上连续,且有一阶连续偏导数, 则有斯托克斯公式如下:",
+        "bbox": [
+            17,
+            227,
+            977,
+            333
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\iint_ {S} \\left(\\frac {\\partial \\pmb {R}}{\\partial y} - \\frac {\\partial Q}{\\partial z}\\right) d y d z + \\left(\\frac {\\partial \\mathcal {P}}{\\partial z} - \\frac {\\partial \\pmb {R}}{\\partial x}\\right) d z d x + \\left(\\frac {\\partial Q}{\\partial x} - \\frac {\\partial \\pmb {P}}{\\partial y}\\right) d x d y} \\\\ & {\\qquad = \\int_ {L} P d x + Q d y + R d z} \\end{array}\\tag{2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            147,
+            360,
+            847,
+            580
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "其中 S 的侧与 L 的方向按右手法则确定.",
+        "bbox": [
+            17,
+            615,
+            459,
+            670
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "16 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "证 先证",
+        "bbox": [
+            15,
+            188,
+            116,
+            239
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} \\frac {\\partial P}{\\partial z} \\mathrm{d} z \\mathrm{d} x - \\frac {\\partial P}{\\partial y} \\mathrm{d} x \\mathrm{d} y = \\int_ {L} P \\mathrm{d} x\\tag{3}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            289,
+            227,
+            706,
+            337
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "其中曲面 S 由方程 $z = z ( x , y )$ 确定，它的正侧法线方向数为 $( - z _ { x } , - z _ { y } , 1 )$ , 方向余弦为$( \\cos \\alpha , \\cos \\beta , \\cos \\gamma )$ , 所以",
+        "bbox": [
+            15,
+            356,
+            977,
+            462
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial z}{\\partial x} = - \\frac {\\cos \\alpha}{\\cos \\gamma}, \\quad \\frac {\\partial z}{\\partial y} = - \\frac {\\cos \\beta}{\\cos \\gamma}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            331,
+            454,
+            662,
+            564
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "若 S 在 xy 平面上的投影为区域 $D _ { ( x y ) } , L$ 在 xy 平面上的投影为曲线 Γ. 现由第二型曲线积分定义及格林公式有",
+        "bbox": [
+            15,
+            584,
+            977,
+            690
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "17 / 28",
+        "bbox": [
+            942,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "因为",
+        "bbox": [
+            19,
+            368,
+            72,
+            419
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            17,
+            537,
+            72,
+            588
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{c} \\int_ {L} P (x, y, z) \\mathrm{d} x = \\int_ {\\Gamma} P (x, y, z (x, y)) \\mathrm{d} x \\\\ = - \\iint_ {D _ {(x)}} \\frac {\\partial}{\\partial y} P (x, y, z (x, y)) \\mathrm{d} x \\mathrm{d} y. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            227,
+            129,
+            766,
+            345
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\frac {\\partial}{\\partial y} P (x, y, z (x, y)) = \\frac {\\partial P}{\\partial y} + \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\partial z}{\\partial y} \\\\ - \\iint_ {D _ {(x)})} \\frac {\\partial}{\\partial y} P (x, y, z (x, y)) \\mathrm{d} x \\mathrm{d} y \\\\ = - \\iiint_ {S} \\left(\\frac {\\partial P}{\\partial y} + \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\partial z}{\\partial y}\\right) \\mathrm{d} x \\mathrm{d} y. \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            403,
+            699,
+            811
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "18 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "由于 $\\begin{array} { r } { \\frac { \\partial z } { \\partial y } = - \\frac { \\cos \\beta } { \\cos \\gamma } , } \\end{array}$ , 从而",
+        "bbox": [
+            17,
+            145,
+            267,
+            219
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {- \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} + \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\partial z}{\\partial y}\\right) \\mathrm{d} x \\mathrm{d} y = - \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} - \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\cos \\beta}{\\cos \\gamma}\\right) \\mathrm{d} x \\mathrm{d} y} \\\\ & {\\qquad = - \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} \\cos \\gamma - \\frac {\\partial P}{\\partial z} \\cos \\beta\\right) \\frac {\\mathbf {d} x \\mathrm{d} y}{\\cos \\gamma}} \\\\ & {\\qquad = - \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} \\cos \\gamma - \\frac {\\partial P}{\\partial z} \\cos \\beta\\right) \\mathrm{d} S} \\\\ & {\\qquad = \\iint_ {S} \\frac {\\partial P}{\\partial z} d z d x - \\frac {\\partial P}{\\partial y} d x d y} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            158,
+            247,
+            843,
+            698
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "19 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "综合上述结果, 便得到所要证明的 (3) 式. 当曲面 S 表示为 $x = x ( y , z ) , y = y ( z , x )$ 时, 同样可证",
+        "bbox": [
+            15,
+            164,
+            977,
+            270
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} \\frac {\\partial Q}{\\partial x} \\mathrm{d} x \\mathrm{d} y - \\frac {\\partial Q}{\\partial z} \\mathrm{d} y \\mathrm{d} z = \\int_ {L} Q \\mathrm{d} y\\tag{4}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            291,
+            258,
+            704,
+            368
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} \\frac {\\partial \\boldsymbol {R}}{\\partial y} \\mathrm{d} y \\mathrm{d} z - \\frac {\\partial \\boldsymbol {R}}{\\partial x} \\mathrm{d} z \\mathrm{d} x = \\int_ {L} R \\mathrm{d} z\\tag{5}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            289,
+            380,
+            706,
+            490
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "将 (3), (4), (5) 三式相加, 即得公式 (2).",
+        "bbox": [
+            15,
+            509,
+            439,
+            564
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "如果 S 不能以 $z = z ( x , y )$ 的形式给出, 则可用一些光滑曲线把 S 分割为若干小块, 使每一小块能用这种形式来表示. 因而这时 (2) 式也能成立.",
+        "bbox": [
+            15,
+            615,
+            977,
+            725
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "20 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "为了便于记忆, 斯托克斯公式也常写成如下形式:",
+        "bbox": [
+            17,
+            192,
+            529,
+            247
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\iint_ {S} \\left| \\begin{array}{c c c} \\mathrm{d} y \\mathrm{d} z & \\mathrm{d} z \\mathrm{d} x & \\mathrm{d} x \\mathrm{d} y \\\\ \\frac {\\partial}{\\partial x} & \\frac {\\partial}{\\partial y} & \\frac {\\partial}{\\partial z} \\\\ P & Q & R \\end{array} \\right| = \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            205,
+            329,
+            781,
+            639
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "21 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "例 (4)",
+        "bbox": [
+            19,
+            0,
+            92,
+            35
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "计算 $\\begin{array} { r } { \\int _ { L } ( 2 y + z ) \\mathrm { d } x + ( x - z ) \\mathrm { d } y + ( y - z ) \\mathrm { d } z } \\end{array}$ , 其中 L 为平面 $x + y + z = 1$ 与各坐标面的交线, 取图 22-10 所示的方向.",
+        "bbox": [
+            15,
+            50,
+            977,
+            160
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/0cc59ca1f2d016eea0bf80d98a0df448a31fdc2e8df26360f3f929c987a75a92.jpg",
+        "image_caption": [
+            "图22-10"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            421,
+            200,
+            562,
+            392
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "解 应用斯托克斯公式推得:",
+        "text_level": 2,
+        "bbox": [
+            15,
+            525,
+            304,
+            576
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} \\int_ {L} (2 y + z) d x + (x - z) d y + (y - x) d z \\\\ = \\iint_ {S} (1 + 1) d y d z + (1 + 1) d z d x + (1 - 2) d x d y \\\\ = \\iint_ {S} 2 d y d z + 2 d z d x - d x d y = 1 + 1 - \\frac {1}{2} = \\frac {3}{2} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            245,
+            607,
+            750,
+            917
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "22 / 28",
+        "bbox": [
+            942,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "区域 V 称为单连通的, 如果 V 内任一封闭曲线皆可不经过 V 以外的点而连续收缩于属于V 的一点. 例如: 两同心球面所界定的区域仍是单连通的; 而形如车胎状的环形区域则是非单连通的.",
+        "bbox": [
+            15,
+            219,
+            977,
+            376
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "注 上述之单连通, 又称为“按曲面单连通”其意义是: 对于 V 内任一封闭曲线 L, 均能以L 为边界, 围起一个位于 V 中的曲面.",
+        "bbox": [
+            15,
+            431,
+            977,
+            537
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "与平面曲线积分相仿, 空间曲线积分与路线的无关性也有下面相应的定理.",
+        "bbox": [
+            17,
+            588,
+            792,
+            643
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "23 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "定理 (22.5)",
+        "text_level": 2,
+        "bbox": [
+            17,
+            82,
+            150,
+            137
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "$\\Omega \\subset \\mathrm { R ^ { 3 } }$ 为空间单连通区域. 若函数 P, Q, R 在 Ω 上连续, 且有一阶连续偏导数, 则以下",
+        "bbox": [
+            17,
+            160,
+            977,
+            262
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "(i) 对于 Ω 内任一按段光滑的封闭曲线 L 有",
+        "bbox": [
+            17,
+            266,
+            487,
+            321
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z = 0;\n$$",
+        "text_format": "latex",
+        "bbox": [
+            342,
+            356,
+            651,
+            458
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "(ii) 对于 Ω 内任一按段光滑的封闭曲线 L, 曲线积分",
+        "bbox": [
+            19,
+            490,
+            571,
+            545
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            368,
+            584,
+            626,
+            686
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "与路线无关;",
+        "text_level": 2,
+        "bbox": [
+            19,
+            717,
+            154,
+            772
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "page_number",
+        "text": "24 / 28",
+        "bbox": [
+            942,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "定理 (22.5)",
+        "text_level": 2,
+        "bbox": [
+            17,
+            39,
+            150,
+            98
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "(iii) $P { \\mathrm { ~ d } } x + Q { \\mathrm { ~ d } } y + R { \\mathrm { ~ d } } z$ 是 Ω 内某一函数 u 的全微分, 即",
+        "bbox": [
+            19,
+            109,
+            637,
+            168
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\mathrm{d} u = P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            353,
+            207,
+            642,
+            262
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "(iv) $\\begin{array} { r } { \\frac { \\partial P } { \\partial y } = \\frac { \\partial Q } { \\partial x } , \\frac { \\partial Q } { \\partial z } = \\frac { \\partial R } { \\partial y } , \\frac { \\partial R } { \\partial x } = \\frac { \\partial P } { \\partial z } } \\end{array}$ 在 Ω 内处处成立.",
+        "bbox": [
+            19,
+            294,
+            562,
+            372
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "这个定理的证明与定理 21.12 相仿, 这里不重复了.",
+        "bbox": [
+            15,
+            462,
+            549,
+            517
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "例 (5)",
+        "bbox": [
+            19,
+            541,
+            92,
+            603
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "验证曲线积分",
+        "bbox": [
+            17,
+            615,
+            169,
+            670
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\int_ {L} (y + z) d x + (z + x) d y + (x + y) d z\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            662,
+            693,
+            764
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "与路线无关, 并求被积表达式的原函数 $u ( x , y , z )$ .",
+        "bbox": [
+            19,
+            780,
+            529,
+            835
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "(6)",
+        "bbox": [
+            942,
+            207,
+            975,
+            266
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "page_number",
+        "text": "25 / 28",
+        "bbox": [
+            942,
+            960,
+            988,
+            992
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "解 对于",
+        "bbox": [
+            17,
+            15,
+            108,
+            62
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "text": "$$\nP = y + z, Q = z + x,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            377,
+            62,
+            615,
+            113
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "text": "$$\nR = x + y,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            129,
+            501,
+            176
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "显然有",
+        "bbox": [
+            17,
+            192,
+            97,
+            243
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\frac {\\partial \\boldsymbol {P}}{\\partial \\boldsymbol {y}} = \\frac {\\partial \\boldsymbol {Q}}{\\partial \\boldsymbol {x}} = \\frac {\\partial \\boldsymbol {Q}}{\\partial z} = \\frac {\\partial \\boldsymbol {R}}{\\partial \\boldsymbol {y}} = \\frac {\\partial \\boldsymbol {R}}{\\partial \\boldsymbol {x}} = \\frac {\\partial \\boldsymbol {P}}{\\partial z} = 1,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            267,
+            235,
+            728,
+            341
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "所以曲线积分与路线无关. 现在求原函数:",
+        "bbox": [
+            15,
+            352,
+            459,
+            403
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "text": "$$\nu (x, y, z) = \\int_ {M _ {0} M} (y + z) \\mathrm{d} x + (z + x) \\mathrm{d} y + (x + y) \\mathrm{d} z.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            216,
+            415,
+            774,
+            517
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "取 $M _ { 0 } M$ 如图 22-11, 从 $M _ { 0 }$ 沿平行于 x 轴的直线到",
+        "bbox": [
+            24,
+            529,
+            582,
+            584
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "image",
+        "img_path": "images/5d367e6b6a246374e0bcae6dbc250ba2c98b6248e153cc42d50dafc6f55c5669.jpg",
+        "image_caption": [
+            "图22-11"
+        ],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            397,
+            662,
+            589,
+            901
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "26 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "$M _ { 1 } \\left( x , y _ { 0 } , z _ { 0 } \\right)$ ,再沿平行于y 轴的直线到 $M _ { 2 } \\left( x , y , z _ { 0 } \\right)$ ,最后沿平行于z 轴的直线到 $M ( x , y , z )$ 于是",
+        "bbox": [
+            15,
+            141,
+            982,
+            247
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & u (x, y, z) = \\int_ {x _ {0}} ^ {x} (y _ {0} + z _ {0}) \\mathrm{d} s + \\int_ {y _ {0}} ^ {y} (z _ {0} + x) \\mathrm{d} t + \\int_ {z _ {0}} ^ {z} (x + y) \\mathrm{d} r \\\\ & \\qquad = (y _ {0} + z _ {0}) (x - x _ {0}) + (z _ {0} + x) (y - y _ {0}) + (x + y) (z - z _ {0}) = x y + x z + y z + c, \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            37,
+            278,
+            955,
+            450
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "其中 $c = - \\left( x _ { 0 } y _ { 0 } + x _ { 0 } z _ { 0 } + y _ { 0 } z _ { 0 } \\right)$ 是一个常数.",
+        "bbox": [
+            15,
+            494,
+            494,
+            545
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "若取 $M _ { 0 }$ 为原点, 则得 $c = 0$",
+        "bbox": [
+            15,
+            603,
+            328,
+            650
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "若取 $M _ { 0 }$ 为任意点, 则 c 为一任意常数.",
+        "bbox": [
+            15,
+            705,
+            434,
+            756
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "27 / 28",
+        "bbox": [
+            942,
+            964,
+            988,
+            992
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "作业P. 2821 单3 单428 / 28",
+        "bbox": [
+            4,
+            0,
+            1000,
+            1000
+        ],
+        "page_idx": 27
+    }
+]

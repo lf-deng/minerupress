@@ -1,0 +1,2203 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "数学分析"
+                    }
+                ]
+            },
+            "bbox": [
+                430,
+                309,
+                565,
+                380
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "22a"
+                    }
+                ]
+            },
+            "bbox": [
+                472,
+                454,
+                525,
+                509
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "沈超敏计算机科学与技术学院"
+                    }
+                ]
+            },
+            "bbox": [
+                373,
+                603,
+                624,
+                721
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "https://27a0b041.math-books.pages.dev"
+                    }
+                ]
+            },
+            "bbox": [
+                258,
+                729,
+                737,
+                780
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "1 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第二十二章 曲面积分"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                15,
+                31,
+                335,
+                94
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "§1. 第一型曲面积分"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                239,
+                236,
+                290
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第一型曲面积分的典型物理背景是求物质曲面的质量."
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                345,
+                584,
+                392
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由于定积分、重积分、第一型曲线积分与第一型曲面积分它们同属“黎曼积分”，因此具有相同实质的性质。"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                450,
+                975,
+                552
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1 第一型曲面积分的概念"
+                    }
+                ]
+            },
+            "bbox": [
+                35,
+                623,
+                313,
+                670
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2 第一型曲面积分的计算"
+                    }
+                ]
+            },
+            "bbox": [
+                35,
+                686,
+                313,
+                737
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "2 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第一型曲面积分的概念"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                335,
+                94
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "类似第一型曲线积分，当质量分布在某一曲面块 S, 且密度函数 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\rho ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在 S 上连续时，曲面块 S 的质量为极限"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                239,
+                980,
+                345
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\lim _ {\\| T \\| \\to 0} \\sum_ {i = 1} ^ {n} \\rho (\\xi_ {i}, \\eta_ {i}, \\zeta_ {i}) \\Delta S _ {i}\\tag{1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f64ceb1eada9905ffd8b9c113fdf2fbfc9bbf51e37088adc13699d91ef521e06.jpg"
+                }
+            },
+            "bbox": [
+                368,
+                439,
+                626,
+                564
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "T = \\{ S _ { 1 } , S _ { 2 } , \\ldots , S _ { n } \\}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为曲面块的分割， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\Delta S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "表示小曲面块 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的面积， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\xi _ { i } , \\eta _ { i } , \\zeta _ { i } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中任意一点， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\lVert \\boldsymbol { T } \\rVert"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为分割 T 的细度，即为诸 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中的最大直径。"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                639,
+                977,
+                745
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第一型曲面积分"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                240,
+                94
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定义 (1)"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                117,
+                128,
+                172
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "设 S 是空间中可求面积的曲面， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为定义在 S 上的函数。对曲面 S 作分割 T, 它把S 分成 n 个小曲面块 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { i } \\left( i = 1 , 2 , \\cdots , n \\right)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，以 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\Delta S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "记小曲面块 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的面积，分割 T 的细度"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\| \\pmb { T } \\| = \\operatorname* { m a x } _ { 1 < i < n } \\{ S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的直径 }."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                188,
+                977,
+                368
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { i }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "上任取一点 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\xi _ { i } , \\eta _ { i } , \\zeta _ { i } ) ( i = 1 , 2 , \\cdots , n )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，若存在极限"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                372,
+                620,
+                423
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\lim _ {\\| T \\| \\rightarrow 0} \\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}, \\zeta_ {i}) \\Delta S _ {i} = I",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/992de010bacdd181d6010a43296361e48a4f27f53209f1ac3ff2e402ffff3a6e.jpg"
+                }
+            },
+            "bbox": [
+                344,
+                462,
+                651,
+                588
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "且与分割 T 及 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\xi _ { i } , \\eta _ { i } , \\zeta _ { i } )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的取法无关，则称此极限为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在 S 上的第一型曲面积分记作"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                627,
+                975,
+                733
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "I = \\iint_ {S} f (x, y, z) \\mathrm{d} S\\tag{1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/6bdb8f3b228c53d86404093c61a2b6ede4ae56f8d6496518ed59c72243d5ef5f.jpg"
+                }
+            },
+            "bbox": [
+                388,
+                721,
+                607,
+                854
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第一型曲面积分"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                240,
+                94
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "于是，前述曲面块的质量由第一型曲面积分表示为："
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                278,
+                565,
+                329
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "m = \\iint_ {S} \\rho (x, y, z) \\mathrm{d} S.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8aef00f5b57eb5af4fc5320732ecd5e332b8de3c878c8c7afb6a46010fbbdd31.jpg"
+                }
+            },
+            "bbox": [
+                379,
+                364,
+                613,
+                490
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "特别地，当 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f ( x , y , z ) \\equiv 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": "时，曲面积分 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\textstyle \\int \\int \\mathrm { d } S"
+                    },
+                    {
+                        "type": "text",
+                        "content": "就是曲面块 S 的面积.第一型曲面积分的性质完全类似于第一类曲线积分, 请读者自行写出"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                529,
+                739,
+                694
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第一型曲面积分的计算"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                335,
+                94
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第一型曲面积分需要化为二重积分来计算"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                215,
+                459,
+                266
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "定理 (22.1)"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                298,
+                158,
+                352
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "设有光滑曲面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S : z = z ( x , y ) , ( x , y ) \\in D \\ , \\ f ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为 S 上的连续函数，则"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                372,
+                816,
+                423
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} f (x, y, z) \\mathrm{d} S = \\iint_ {D} f (x, y, z (x, y)) \\sqrt {1 + z _ {x} ^ {2} + z _ {y} ^ {2}} \\mathrm{d} x \\mathrm{d} y\\tag{2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a912f04c2a184c1a0e45f031fda9b69793a6e7c52ed0d5d7aa438d6c630e68d8.jpg"
+                }
+            },
+            "bbox": [
+                207,
+                458,
+                788,
+                588
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(定理证明与曲线积分的定理 20.1 相仿, 不再详述)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                729,
+                551,
+                780
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/8530be6c9ffa12e7253f4fde886851bf75ff3d5d756ee79e8e8bdd65be6742d2.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td>例(1)</td></tr><tr><td>计算</td></tr><tr><td> $\\iint_{S} \\frac{1}{z} dS$ </td></tr><tr><td>其中S是球面 $x^{2} + y^{2} + z^{2} = a^{2}$ 被平面 $z = h (0 < h < a)$ 所截得的顶部(图22-1).</td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                15,
+                50,
+                980,
+                388
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/760346fbbe1d0ddfb05dedaa924bbfe326f1aaefaeb3d8725f40e7ea3f7d755d.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-1"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                401,
+                505,
+                593,
+                745
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：曲面 S 的方程为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = { \\sqrt { a ^ { 2 } - x ^ { 2 } - y ^ { 2 } } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，定义域 D 为圆域 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ^ { 2 } + y ^ { 2 } \\leq a ^ { 2 } - h ^ { 2 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "由于"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                7,
+                907,
+                62
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sqrt {1 + z _ {x} ^ {2} + z _ {y} ^ {2}} = \\frac {a}{\\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/85f398e9091af0541c36b2354f03f44ce916ea7f7a2562224da8e7c730a59d4c.jpg"
+                }
+            },
+            "bbox": [
+                320,
+                78,
+                673,
+                180
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此由公式 (2) 求得"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                247,
+                242,
+                301
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\iint_ {S} \\frac {\\mathrm{d} S}{z} = \\iint_ {D} \\frac {a}{a ^ {2} - x ^ {2} - y ^ {2}} d x d y \\\\ \\qquad = \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\theta \\int_ {0} ^ {\\sqrt {a ^ {2} - h ^ {2}}} \\frac {a}{a ^ {2} - r ^ {2}} r \\mathrm{d} r \\\\ \\qquad = 2 \\pi a \\int_ {0} ^ {\\sqrt {a ^ {2} - h ^ {2}}} \\frac {r}{a ^ {2} - r ^ {2}} \\mathrm{d} r \\\\ \\qquad = - \\pi a \\ln (a ^ {2} - r ^ {2}) \\Big | _ {0} ^ {\\sqrt {a ^ {2} - h ^ {2}}} \\\\ \\qquad = 2 a \\pi \\ln \\frac {a}{h}. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/1c70e98f50c1e754afcea39fa48708c74fb75cbbefb5bfd7ae1ab8450f98135f.jpg"
+                }
+            },
+            "bbox": [
+                286,
+                388,
+                704,
+                964
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "8 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (2)计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { l } { \\displaystyle { \\int } \\int ( x y + z x + y z ) \\mathsf { d } S } \\end{array}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "其中 S 为圆锥面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = { \\sqrt { x ^ { 2 } + y ^ { 2 } } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "被圆柱面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ^ { 2 } + y ^ { 2 } = 2 a x"
+                    },
+                    {
+                        "type": "text",
+                        "content": "所割下的部分 (图 22-2)."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                15,
+                982,
+                235
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/08a1639423da5bb5b4ff4ab338dd667b383abea82dd5c046c68c19ffb3d99c18.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-2"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                403,
+                356,
+                584,
+                666
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：对于圆锥面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = { \\sqrt { x ^ { 2 } + y ^ { 2 } } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，有 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { z _ { x } = \\frac { x } { \\sqrt { x ^ { 2 } + y ^ { 2 } } } , z _ { y } = \\frac { y } { \\sqrt { x ^ { 2 } + y ^ { 2 } } } , \\quad \\sqrt { 1 + z _ { x } ^ { 2 } + z _ { y } ^ { 2 } } = \\sqrt { 2 } } \\end{array}"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                811,
+                916,
+                898
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "9 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "而 S 在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x y"
+                    },
+                    {
+                        "type": "text",
+                        "content": "平面上的投影为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { ( x y ) } : ( x - a ) ^ { 2 } + y ^ { 2 } \\leq a ^ { 2 }"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                35,
+                593,
+                94
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                145,
+                75,
+                192
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\mathsf {I} = \\iint_ {S} (x y + z x + y z) \\mathrm{d} S \\\\ = \\sqrt {2} \\iint_ {D (x y)} \\left(x y + (x + y) \\sqrt {x ^ {2} + y ^ {2}}\\right) \\mathrm{d} x \\mathrm{d} y. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a606e51d742bc547a77be66248fdd0965ec5347868956377922e131f51b3b2ed.jpg"
+                }
+            },
+            "bbox": [
+                251,
+                188,
+                741,
+                400
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "用二重积分的极坐标变换,"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                423,
+                295,
+                470
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\mathsf {I} = \\sqrt {2} \\int_ {- \\frac {\\pi}{2}} ^ {\\frac {\\pi}{2}} (\\sin t \\cos t + \\sin t + \\cos t) \\mathrm{d} t \\int_ {0} ^ {2 a \\cos t} r ^ {3} \\mathrm{d} r \\\\ = 4 \\sqrt {2} a ^ {4} \\int_ {- \\frac {\\pi}{2}} ^ {\\frac {\\pi}{2}} (\\sin t \\cos t + \\sin t + \\cos t) \\cos^ {4} t \\mathrm{d} t \\\\ = 8 \\sqrt {2} a ^ {4} \\int_ {0} ^ {\\frac {\\pi}{2}} \\cos^ {5} t d t = \\frac {6 4}{1 5} \\sqrt {2} a ^ {4}. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/56cf17bf86263147236a76b5556536b9c093573ed726a71ec3a1bf6a5448ba9d.jpg"
+                }
+            },
+            "bbox": [
+                227,
+                509,
+                763,
+                870
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "10 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对于由参量形式表示的光滑曲面"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                15,
+                364,
+                62
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "S: \\left\\{ \\begin{array}{l} x = x (u, v), \\\\ y = y (u, v), \\quad (u, v) \\in D, \\\\ z = z (u, v), \\end{array} \\right.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/adc819390995ceacbaf23d39b5314625127274950f681554de05c4a4f98f738e.jpg"
+                }
+            },
+            "bbox": [
+                331,
+                94,
+                660,
+                290
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在 S 上第一型曲面积分的计算公式则为"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                321,
+                443,
+                372
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\iint_ {S} f (x, y, z) \\mathrm{d} S \\\\ = \\iint_ {D} f (x (u, v), y (u, v), z (u, v)) \\sqrt {E G - F ^ {2}} \\mathrm{d} u \\mathrm{d} v \\end{array}\\tag{3}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/651b202f7ed6f81a2f48127f660283949f6dd15d6b7704ced6127072093ded90.jpg"
+                }
+            },
+            "bbox": [
+                242,
+                400,
+                754,
+                658
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中"
+                    }
+                ]
+            },
+            "bbox": [
+                26,
+                690,
+                83,
+                741
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & E = x _ {u} ^ {2} + y _ {u} ^ {2} + z _ {u} ^ {2}, \\\\ & F = x _ {u} x _ {v} + y _ {u} y _ {v} + z _ {u} z _ {v}, \\\\ & G = x _ {\\nu} ^ {2} + y _ {\\nu} ^ {2} + z _ {\\nu} ^ {2}. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7908b222af012dd39545080bfa17baa6a3c768e49350076fd229b03fc0d8115c.jpg"
+                }
+            },
+            "bbox": [
+                359,
+                729,
+                635,
+                929
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "11 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (3)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                0,
+                92,
+                54
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "I = \\int _ { S } z \\mathrm { d } S"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，其中 S 为螺旋面 (图 22-3) 的一部分:"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                66,
+                600,
+                156
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "S: \\left\\{ \\begin{array}{l} x = u \\cos v, \\\\ y = u \\sin v, (u, v) \\in D, \\\\ z = v, \\end{array} \\right.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9d1f7e70b554ca0de3a5599dd4b55c9d719957d7a6760e228db99c9735bad13d.jpg"
+                }
+            },
+            "bbox": [
+                335,
+                192,
+                633,
+                392
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "D: 0 \\leq u \\leq a, 0 \\leq \\nu \\leq 2 \\pi .",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4aab8ca84c5ee3a12264ea9f090f5de16db43d13c26bc1aa35ef1d106953309d.jpg"
+                }
+            },
+            "bbox": [
+                335,
+                407,
+                615,
+                458
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/4b28d467630a4ce07e9cd5d5d1a6b7e3b18dfaf4c12e5035ad9fa3840a72dc30.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-3"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                419,
+                588,
+                576,
+                850
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "12 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：先求出"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                43,
+                147,
+                94
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} E = x _ {u} ^ {2} + y _ {u} ^ {2} + z _ {u} ^ {2} = \\cos^ {2} \\nu + \\sin^ {2} \\nu = 1, \\\\ F = x _ {u} x _ {v} + y _ {u} y _ {v} + z _ {u} z _ {v} = - u \\sin v \\cos v + u \\sin v \\cos v = 0, \\\\ G = x _ {\\nu} ^ {2} + y _ {\\nu} ^ {2} + z _ {\\nu} ^ {2} = u ^ {2} \\sin^ {2} v + u ^ {2} \\cos^ {2} v + 1 = 1 + u ^ {2}; \\\\ \\sqrt {E G + F ^ {2}} = \\sqrt {1 + u ^ {2}} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e164a9f3e6974ee475d2acd07b940e5df0663cd86738de44c98263bbec2b98eb.jpg"
+                }
+            },
+            "bbox": [
+                183,
+                125,
+                807,
+                392
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "然后由公式 (3) 求得:"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                439,
+                247,
+                490
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & {\\pmb {I} = \\iint_ {D} \\nu \\sqrt {1 + u ^ {2}} \\mathrm{d} u \\mathrm{d} \\nu = \\int_ {0} ^ {2 \\pi} \\nu \\mathrm{d} \\nu \\int_ {0} ^ {a} \\sqrt {1 + u ^ {2}} \\mathrm{d} u} \\\\ & {\\qquad = 2 \\pi^ {2} \\left[ \\frac {u}{2} \\sqrt {1 + u ^ {2}} + \\frac {1}{2} \\ln (u + \\sqrt {1 + u ^ {2}}) \\right] _ {0} ^ {a}} \\\\ & {\\qquad = \\pi^ {2} [ a \\sqrt {1 + a ^ {2}} + \\ln (a + \\sqrt {1 + a ^ {2}}) ].} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/47f2a307dead507632fe2ffe9cde7c4682eb62c431233ea0e46ffea401bea958.jpg"
+                }
+            },
+            "bbox": [
+                220,
+                529,
+                772,
+                866
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "13 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (4)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                3,
+                92,
+                62
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "计算曲面积分 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "J = \\underset { S } { \\iint } ( y ^ { 2 } + z ^ { 2 } ) \\mathrm { d } S"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，其中 S 是球面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ^ { 2 } + y ^ { 2 } + z ^ { 2 } = a ^ { 2 }"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                74,
+                743,
+                164
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解（解法一）记"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                258,
+                196,
+                313
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} {S _ {1}: z = \\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}, x ^ {2} + y ^ {2} \\leq a ^ {2};} \\\\ {S _ {2}: z = - \\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}, x ^ {2} + y ^ {2} \\leq a ^ {2}.} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d4be6ac5e5c81723cd1497630c3e998e4411b2047bc5d0ffd86830d91acbe0a7.jpg"
+                }
+            },
+            "bbox": [
+                289,
+                309,
+                708,
+                474
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "根据计算公式 (2), 并使用极坐标变换, 可得"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                494,
+                479,
+                549
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} J = \\iint_ {S _ {1}} (y ^ {2} + z ^ {2}) \\mathrm{d} S + \\iint_ {S _ {2}} (y ^ {2} + z ^ {2}) \\mathrm{d} S \\\\ = 2 \\iint_ {x ^ {2} + y ^ {2} \\leq a ^ {2}} \\frac {a (a ^ {2} - x ^ {2})}{\\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}} \\mathrm{d} x \\mathrm{d} y \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/280d209063d501408cf679c66d01cf6d184d3845b17f8f07bac67daab67a0b68.jpg"
+                }
+            },
+            "bbox": [
+                295,
+                584,
+                699,
+                866
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "14 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & {= 2 a \\int_ {0} ^ {a} \\mathrm{d} r \\int_ {0} ^ {2 \\pi} \\frac {a ^ {2} - r ^ {2} \\cos^ {2} \\theta}{\\sqrt {a ^ {2} - r ^ {2}}} r \\mathrm{d} \\theta} \\\\ & {= 2 \\pi a \\int_ {0} ^ {a} \\frac {2 a ^ {2} - r ^ {2}}{\\sqrt {a ^ {2} - r ^ {2}}} r \\mathrm{d} r} \\\\ & {= \\pi a \\int_ {0} ^ {a ^ {2}} \\left(\\frac {a ^ {2}}{\\sqrt {a ^ {2} - t}} + \\sqrt {a ^ {2} - t}\\right) \\mathrm{d} t} \\\\ & {= \\frac {8}{3} \\pi a ^ {4}.} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d94ab6ce3774d0067e18a8376538b853934e5063c82d32ed8909d2a20d04a7c2.jpg"
+                }
+            },
+            "bbox": [
+                313,
+                215,
+                686,
+                682
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "15 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (4, 续)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                15,
+                134,
+                70
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "计算曲面积分 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "J = \\underset { S } { \\iint } ( y ^ { 2 } + z ^ { 2 } ) \\mathrm { d } S"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，其中 S 是球面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ^ { 2 } + y ^ { 2 } + z ^ { 2 } = a ^ { 2 }"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                82,
+                743,
+                172
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（解法二）"
+                    }
+                ]
+            },
+            "bbox": [
+                30,
+                266,
+                132,
+                321
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "S 的参数方程为"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                376,
+                194,
+                427
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x = a \\sin \\varphi \\cos \\theta , y = a \\sin \\varphi \\sin \\theta , z = \\cos \\varphi , (\\varphi , \\theta) \\in [ 0, \\pi ] \\times [ 0, 2 \\pi ]",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/417346b2d3c7f678ea8260dd44802e7df763218f5cac8412f8586597201d9c7b.jpg"
+                }
+            },
+            "bbox": [
+                150,
+                470,
+                843,
+                525
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "按 (3) 式计算如下:"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                568,
+                222,
+                619
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E = a ^ {2} \\cos^ {2} \\varphi \\cos^ {2} \\theta + a ^ {2} \\cos^ {2} \\varphi \\sin^ {2} \\theta + a ^ {2} \\sin^ {2} \\varphi = a ^ {2},",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d4ac63360911892b887ab73c402fa19e33bfe5f24afd4350c74655feb11b5be7.jpg"
+                }
+            },
+            "bbox": [
+                183,
+                654,
+                752,
+                717
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "F = - a ^ {2} \\sin \\varphi \\cos \\varphi \\sin \\theta \\cos \\theta + a ^ {2} \\sin \\varphi \\cos \\varphi \\sin \\theta \\cos \\theta = 0,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/55cc9789bcde5f646988fd130907ef487e6a5ae06b793448ef7da73347060e72.jpg"
+                }
+            },
+            "bbox": [
+                181,
+                725,
+                807,
+                784
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "G = a ^ {2} \\sin^ {2} \\varphi \\sin^ {2} \\theta + a ^ {2} \\sin^ {2} \\varphi \\cos^ {2} \\theta = a ^ {2} \\sin^ {2} \\varphi ,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f3a50e68d3ce2e4b91ad03a02b86cdd5511a7eebcf651be7e2aeadb6842802c2.jpg"
+                }
+            },
+            "bbox": [
+                181,
+                792,
+                695,
+                854
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "16 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\sqrt {E G - F ^ {2}} = \\sqrt {a ^ {4} \\sin^ {2} \\varphi} = a ^ {2} \\sin \\varphi \\\\ J = \\iint_ {D} (a ^ {2} \\sin^ {2} \\varphi \\sin^ {2} \\theta + a ^ {2} \\cos^ {2} \\varphi) \\cdot a ^ {2} \\sin \\varphi \\mathrm{d} \\varphi \\mathrm{d} \\theta \\\\ = a ^ {4} \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\theta \\int_ {0} ^ {\\pi} (\\sin^ {2} \\theta + \\cos^ {2} \\theta \\cos^ {2} \\varphi) \\sin \\varphi \\mathrm{d} \\varphi \\\\ = 2 a ^ {4} \\int_ {0} ^ {2 \\pi} (\\sin^ {2} \\theta + \\frac {1}{3} \\cos^ {2} \\theta) \\mathrm{d} \\theta = \\frac {8}{3} \\pi a ^ {4}. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/0fe02951d70d1d1cd84660f273286bc362f9e44f091b4c8dbddb63b5ae4c092a.jpg"
+                }
+            },
+            "bbox": [
+                236,
+                219,
+                759,
+                674
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "17 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(解法三)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                11,
+                116,
+                66
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                17,
+                117,
+                50,
+                168
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f (x, y, z) = x ^ {2}, g (x, y, z) = y ^ {2}, (x, y, z) \\in S",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/0ce09faa5ae87e6fa48f040d9eafe657b4dded81a6e5967676d6ac12886c4d7f.jpg"
+                }
+            },
+            "bbox": [
+                271,
+                164,
+                724,
+                227
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由于S 关于平面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x = y"
+                    },
+                    {
+                        "type": "text",
+                        "content": "对称，且在对称点 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( y , x , z ) \\in S"
+                    },
+                    {
+                        "type": "text",
+                        "content": "处有 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f ( x , y , z ) = g ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "因此"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                243,
+                977,
+                352
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} f (x, y, z) \\mathrm{d} S = \\iint_ {S} g (x, y, z) \\mathrm{d} S",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8ce52d64eba5b88906c7c6a9ad37935a353da5e52c44d18a48ef489d4850b6b9.jpg"
+                }
+            },
+            "bbox": [
+                315,
+                341,
+                682,
+                470
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "即 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\textstyle \\int _ { S } { \\boldsymbol { x } } ^ { 2 } \\mathrm { d } S = \\int _ { S } { \\boldsymbol { y } } ^ { 2 } \\mathrm { d } S"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". 类似的，有 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\textstyle \\int _ { S } { \\boldsymbol { x } } ^ { 2 } \\mathrm { d } S = \\int _ { S } { \\boldsymbol { z } } ^ { 2 } \\mathrm { d } S"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                482,
+                598,
+                572
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由此得到"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                619,
+                123,
+                674
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\iint_ {S} (y ^ {2} + z ^ {2}) \\mathrm{d} S = \\frac {2}{3} \\iint_ {S} (x ^ {2} + y ^ {2} + z ^ {2}) \\mathrm{d} S \\\\ = \\frac {2}{3} a ^ {2} \\iint_ {S} \\mathrm{d} S ^ {2} = \\frac {2}{3} a ^ {2} \\Delta S ^ {2} = \\frac {8}{3} \\pi a ^ {4} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/382f7ebb7143398c4633646438d860b483d4df573dcc690f7907af2e7870dca5.jpg"
+                }
+            },
+            "bbox": [
+                282,
+                662,
+                715,
+                933
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "18 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "复习思考题"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                178,
+                94
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 设可求面积的曲面 S 的方程为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = z ( x , y ) , ( x , y ) \\in D"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，质量分布的密度函数为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\rho ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "C试导出曲面快 S 的重心和转动惯量公式"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                274,
+                977,
+                380
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 试讨论第一型曲面积分的轮换对称性"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                435,
+                439,
+                482
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "3. 给出第一型曲面积分的中值定理, 并加以证明"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                537,
+                527,
+                588
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "4. 模仿定理 20.1 的证明, 写出定理 22.1 的证明."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                643,
+                529,
+                694
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "19 / 19"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ]
+]

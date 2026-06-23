@@ -1,0 +1,3170 @@
+[
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.432,
+                0.313,
+                0.567,
+                0.381
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.473,
+                0.457,
+                0.526,
+                0.513
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.374,
+                0.606,
+                0.625,
+                0.724
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.26,
+                0.732,
+                0.739,
+                0.784
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.432,
+                0.309,
+                0.567,
+                0.385
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.473,
+                0.456,
+                0.527,
+                0.523
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.46,
+                0.606,
+                0.538,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.381,
+                0.676,
+                0.617,
+                0.715
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.264,
+                0.739,
+                0.734,
+                0.78
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.988,
+                0.999
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.016,
+                0.035,
+                0.336,
+                0.096
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.019,
+                0.241,
+                0.237,
+                0.292
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.347,
+                0.585,
+                0.396
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.453,
+                0.977,
+                0.556
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.036,
+                0.625,
+                0.315,
+                0.674
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.036,
+                0.69,
+                0.315,
+                0.739
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0.031,
+                0.334,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.237,
+                0.234,
+                0.296
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.348,
+                0.581,
+                0.395
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.025,
+                0.457,
+                0.975,
+                0.501
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.512,
+                0.2,
+                0.551
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.037,
+                0.621,
+                0.314,
+                0.678
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.037,
+                0.688,
+                0.314,
+                0.743
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.988,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.014,
+                0.034,
+                0.337,
+                0.097
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.243,
+                0.981,
+                0.347
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.37,
+                0.441,
+                0.629,
+                0.566
+            ],
+            "angle": 0,
+            "content": "\\lim _ {\\| T \\| \\to 0} \\sum_ {i = 1} ^ {n} \\rho (\\xi_ {i}, \\eta_ {i}, \\zeta_ {i}) \\Delta S _ {i}\\tag{1}"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.64,
+                0.979,
+                0.746
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.707,
+                0.245,
+                0.8,
+                0.295
+            ],
+            "latex": "\\rho ( x , y , z )",
+            "score": 0.7795
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.075,
+                0.642,
+                0.292,
+                0.69
+            ],
+            "latex": "T = \\{ S _ { 1 } , S _ { 2 } , \\ldots , S _ { n } \\}",
+            "score": 0.9582
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.167,
+                0.694,
+                0.21,
+                0.745
+            ],
+            "latex": "\\lVert \\boldsymbol { T } \\rVert",
+            "score": 0.8806
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.49,
+                0.645,
+                0.536,
+                0.687
+            ],
+            "latex": "\\Delta S _ { i }",
+            "score": 0.9121
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.497,
+                0.695,
+                0.524,
+                0.74
+            ],
+            "latex": "S _ { i }",
+            "score": 0.8862
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.692,
+                0.645,
+                0.718,
+                0.688
+            ],
+            "latex": "S _ { i }",
+            "score": 0.9007
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.818,
+                0.643,
+                0.913,
+                0.693
+            ],
+            "latex": "( \\xi _ { i } , \\eta _ { i } , \\zeta _ { i } )",
+            "score": 0.947
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.951,
+                0.643,
+                0.976,
+                0.688
+            ],
+            "latex": "S _ { i }",
+            "score": 0.8558
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.019,
+                0.038,
+                0.334,
+                0.096
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.247,
+                0.701,
+                0.291
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.808,
+                0.247,
+                0.979,
+                0.293
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.026,
+                0.302,
+                0.269,
+                0.343
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.018,
+                0.636,
+                0.075,
+                0.698
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.293,
+                0.642,
+                0.485,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.54,
+                0.642,
+                0.69,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.719,
+                0.64,
+                0.808,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.917,
+                0.636,
+                0.95,
+                0.698
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.019,
+                0.688,
+                0.158,
+                0.748
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.216,
+                0.694,
+                0.494,
+                0.746
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.525,
+                0.694,
+                0.685,
+                0.746
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.015,
+                0.034,
+                0.242,
+                0.097
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.018,
+                0.118,
+                0.129,
+                0.176
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.192,
+                0.979,
+                0.37
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.374,
+                0.622,
+                0.427
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.346,
+                0.465,
+                0.653,
+                0.591
+            ],
+            "angle": 0,
+            "content": "\\[\n\\lim _ {\\| T \\| \\rightarrow 0} \\sum_ {i = 1} ^ {n} f (\\xi_ {i}, \\eta_ {i}, \\zeta_ {i}) \\Delta S _ {i} = I\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.629,
+                0.977,
+                0.735
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.39,
+                0.725,
+                0.608,
+                0.855
+            ],
+            "angle": 0,
+            "content": "I = \\iint_ {S} f (x, y, z) \\mathrm{d} S\\tag{1}"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.364,
+                0.196,
+                0.457,
+                0.244
+            ],
+            "latex": "f ( x , y , z )",
+            "score": 0.7362
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.256,
+                0.25,
+                0.449,
+                0.296
+            ],
+            "latex": "S _ { i } \\left( i = 1 , 2 , \\cdots , n \\right)",
+            "score": 0.9407
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.506,
+                0.25,
+                0.55,
+                0.295
+            ],
+            "latex": "\\Delta S _ { i }",
+            "score": 0.9203
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.686,
+                0.25,
+                0.714,
+                0.296
+            ],
+            "latex": "S _ { i }",
+            "score": 0.8766
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.022,
+                0.3,
+                0.191,
+                0.37
+            ],
+            "latex": "\\| \\pmb { T } \\| = \\operatorname* { m a x } _ { 1 < i < n } \\{ S _ { i }",
+            "score": 0.9547
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.053,
+                0.378,
+                0.08,
+                0.423
+            ],
+            "latex": "S _ { i }",
+            "score": 0.9025
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.213,
+                0.375,
+                0.474,
+                0.426
+            ],
+            "latex": "( \\xi _ { i } , \\eta _ { i } , \\zeta _ { i } ) ( i = 1 , 2 , \\cdots , n )",
+            "score": 0.9491
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.188,
+                0.633,
+                0.284,
+                0.683
+            ],
+            "latex": "( \\xi _ { i } , \\eta _ { i } , \\zeta _ { i } )",
+            "score": 0.9436
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.594,
+                0.633,
+                0.688,
+                0.683
+            ],
+            "latex": "f ( x , y , z )",
+            "score": 0.7567
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0.031,
+                0.24,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.015,
+                0.111,
+                0.129,
+                0.179
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.195,
+                0.358,
+                0.243
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.464,
+                0.195,
+                0.976,
+                0.241
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.248,
+                0.252,
+                0.296
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.46,
+                0.245,
+                0.505,
+                0.299
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.555,
+                0.248,
+                0.685,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.715,
+                0.248,
+                0.976,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.194,
+                0.299,
+                0.3,
+                0.357
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.013,
+                0.368,
+                0.052,
+                0.432
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.081,
+                0.371,
+                0.213,
+                0.429
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.475,
+                0.37,
+                0.621,
+                0.427
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.018,
+                0.628,
+                0.185,
+                0.681
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.293,
+                0.63,
+                0.589,
+                0.677
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.694,
+                0.626,
+                0.975,
+                0.68
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.013,
+                0.677,
+                0.079,
+                0.743
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.989,
+                0.999
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.015,
+                0.035,
+                0.242,
+                0.096
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.281,
+                0.567,
+                0.331
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.38,
+                0.367,
+                0.614,
+                0.494
+            ],
+            "angle": 0,
+            "content": "\\[\nm = \\iint_ {S} \\rho (x, y, z) \\mathrm{d} S.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.533,
+                0.741,
+                0.695
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.151,
+                0.536,
+                0.289,
+                0.584
+            ],
+            "latex": "f ( x , y , z ) \\equiv 1",
+            "score": 0.9179
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.448,
+                0.535,
+                0.506,
+                0.585
+            ],
+            "latex": "\\textstyle \\int \\int \\mathrm { d } S",
+            "score": 0.7744
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0.031,
+                0.24,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.285,
+                0.561,
+                0.329
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.539,
+                0.144,
+                0.59
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.297,
+                0.539,
+                0.44,
+                0.588
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.51,
+                0.539,
+                0.738,
+                0.588
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.643,
+                0.733,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.015,
+                0.034,
+                0.337,
+                0.096
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.019,
+                0.217,
+                0.46,
+                0.268
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.3,
+                0.161,
+                0.355
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.374,
+                0.817,
+                0.427
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.208,
+                0.461,
+                0.79,
+                0.592
+            ],
+            "angle": 0,
+            "content": "\\iint_ {S} f (x, y, z) \\mathrm{d} S = \\iint_ {D} f (x, y, z (x, y)) \\sqrt {1 + z _ {x} ^ {2} + z _ {y} ^ {2}} \\mathrm{d} x \\mathrm{d} y\\tag{2}"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.732,
+                0.552,
+                0.784
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.174,
+                0.375,
+                0.556,
+                0.425
+            ],
+            "latex": "S : z = z ( x , y ) , ( x , y ) \\in D \\ , \\ f ( x , y , z )",
+            "score": 0.5544
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.019,
+                0.038,
+                0.334,
+                0.096
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.221,
+                0.456,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.016,
+                0.295,
+                0.163,
+                0.357
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.016,
+                0.37,
+                0.173,
+                0.427
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.56,
+                0.372,
+                0.816,
+                0.425
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.025,
+                0.735,
+                0.547,
+                0.783
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.988,
+                0.999
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "table",
+            "bbox": [
+                0.017,
+                0.052,
+                0.982,
+                0.389
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>例(1)</td></tr><tr><td>计算</td></tr><tr><td><eq>\\iint_{S} \\frac{1}{z} dS</eq></td></tr><tr><td>其中S是球面<eq>x^{2} + y^{2} + z^{2} = a^{2}</eq>被平面<eq>z = h (0 &lt; h &lt; a)</eq>所截得的顶部(图22-1).</td></tr></table>"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.402,
+                0.508,
+                0.596,
+                0.749
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.473,
+                0.766,
+                0.53,
+                0.8
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.475,
+                0.767,
+                0.53,
+                0.803
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.988,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.01,
+                0.909,
+                0.066
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.322,
+                0.08,
+                0.675,
+                0.183
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sqrt {1 + z _ {x} ^ {2} + z _ {y} ^ {2}} = \\frac {a}{\\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.25,
+                0.243,
+                0.303
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.289,
+                0.389,
+                0.705,
+                0.966
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\iint_ {S} \\frac {\\mathrm{d} S}{z} = \\iint_ {D} \\frac {a}{a ^ {2} - x ^ {2} - y ^ {2}} d x d y \\\\ \\qquad = \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\theta \\int_ {0} ^ {\\sqrt {a ^ {2} - h ^ {2}}} \\frac {a}{a ^ {2} - r ^ {2}} r \\mathrm{d} r \\\\ \\qquad = 2 \\pi a \\int_ {0} ^ {\\sqrt {a ^ {2} - h ^ {2}}} \\frac {r}{a ^ {2} - r ^ {2}} \\mathrm{d} r \\\\ \\qquad = - \\pi a \\ln (a ^ {2} - r ^ {2}) \\Big | _ {0} ^ {\\sqrt {a ^ {2} - h ^ {2}}} \\\\ \\qquad = 2 a \\pi \\ln \\frac {a}{h}. \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.952,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.253,
+                0.013,
+                0.453,
+                0.062
+            ],
+            "latex": "z = { \\sqrt { a ^ { 2 } - x ^ { 2 } - y ^ { 2 } } }",
+            "score": 0.9536
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.661,
+                0.011,
+                0.852,
+                0.062
+            ],
+            "latex": "x ^ { 2 } + y ^ { 2 } \\leq a ^ { 2 } - h ^ { 2 }",
+            "score": 0.957
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.013,
+                0.248,
+                0.068
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.454,
+                0.017,
+                0.657,
+                0.066
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.854,
+                0.011,
+                0.911,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.247,
+                0.24,
+                0.307
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.988,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.018,
+                0.983,
+                0.237
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.406,
+                0.357,
+                0.586,
+                0.667
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.46,
+                0.68,
+                0.528,
+                0.717
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.812,
+                0.917,
+                0.9
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.951,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.078,
+                0.096,
+                0.29,
+                0.176
+            ],
+            "latex": "\\begin{array} { l } { \\displaystyle { \\int } \\int ( x y + z x + y z ) \\mathsf { d } S } \\end{array}",
+            "score": 0.9072
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.487,
+                0.096,
+                0.635,
+                0.15
+            ],
+            "latex": "z = { \\sqrt { x ^ { 2 } + y ^ { 2 } } }",
+            "score": 0.9537
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.743,
+                0.096,
+                0.896,
+                0.148
+            ],
+            "latex": "x ^ { 2 } + y ^ { 2 } = 2 a x",
+            "score": 0.9574
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.197,
+                0.819,
+                0.344,
+                0.873
+            ],
+            "latex": "z = { \\sqrt { x ^ { 2 } + y ^ { 2 } } }",
+            "score": 0.9535
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.395,
+                0.814,
+                0.916,
+                0.897
+            ],
+            "latex": "\\begin{array} { r } { z _ { x } = \\frac { x } { \\sqrt { x ^ { 2 } + y ^ { 2 } } } , z _ { y } = \\frac { y } { \\sqrt { x ^ { 2 } + y ^ { 2 } } } , \\quad \\sqrt { 1 + z _ { x } ^ { 2 } + z _ { y } ^ { 2 } } = \\sqrt { 2 } } \\end{array}",
+            "score": 0.7966
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.015,
+                0.013,
+                0.094,
+                0.083
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.015,
+                0.087,
+                0.077,
+                0.162
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.296,
+                0.099,
+                0.486,
+                0.15
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.636,
+                0.097,
+                0.742,
+                0.151
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.897,
+                0.093,
+                0.982,
+                0.154
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.018,
+                0.176,
+                0.206,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.461,
+                0.681,
+                0.527,
+                0.721
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.825,
+                0.192,
+                0.873
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.345,
+                0.818,
+                0.394,
+                0.883
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.952,
+                0.963,
+                0.988,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.037,
+                0.595,
+                0.096
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.147,
+                0.076,
+                0.196
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.253,
+                0.189,
+                0.743,
+                0.401
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\mathsf {I} = \\iint_ {S} (x y + z x + y z) \\mathrm{d} S \\\\ = \\sqrt {2} \\iint_ {D (x y)} \\left(x y + (x + y) \\sqrt {x ^ {2} + y ^ {2}}\\right) \\mathrm{d} x \\mathrm{d} y. \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.425,
+                0.297,
+                0.474
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.229,
+                0.511,
+                0.766,
+                0.873
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\mathsf {I} = \\sqrt {2} \\int_ {- \\frac {\\pi}{2}} ^ {\\frac {\\pi}{2}} (\\sin t \\cos t + \\sin t + \\cos t) \\mathrm{d} t \\int_ {0} ^ {2 a \\cos t} r ^ {3} \\mathrm{d} r \\\\ = 4 \\sqrt {2} a ^ {4} \\int_ {- \\frac {\\pi}{2}} ^ {\\frac {\\pi}{2}} (\\sin t \\cos t + \\sin t + \\cos t) \\cos^ {4} t \\mathrm{d} t \\\\ = 8 \\sqrt {2} a ^ {4} \\int_ {0} ^ {\\frac {\\pi}{2}} \\cos^ {5} t d t = \\frac {6 4}{1 5} \\sqrt {2} a ^ {4}. \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.109,
+                0.049,
+                0.141,
+                0.09
+            ],
+            "latex": "x y",
+            "score": 0.4973
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.321,
+                0.037,
+                0.593,
+                0.094
+            ],
+            "latex": "D _ { ( x y ) } : ( x - a ) ^ { 2 } + y ^ { 2 } \\leq a ^ { 2 }",
+            "score": 0.9585
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.039,
+                0.108,
+                0.093
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.142,
+                0.039,
+                0.315,
+                0.093
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.145,
+                0.075,
+                0.209
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.427,
+                0.294,
+                0.472
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.016,
+                0.365,
+                0.066
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.333,
+                0.096,
+                0.661,
+                0.291
+            ],
+            "angle": 0,
+            "content": "\\[\nS: \\left\\{ \\begin{array}{l} x = x (u, v), \\\\ y = y (u, v), \\quad (u, v) \\in D, \\\\ z = z (u, v), \\end{array} \\right.\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.323,
+                0.444,
+                0.375
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.244,
+                0.401,
+                0.755,
+                0.661
+            ],
+            "angle": 0,
+            "content": "\\begin{array}{l} \\iint_ {S} f (x, y, z) \\mathrm{d} S \\\\ = \\iint_ {D} f (x (u, v), y (u, v), z (u, v)) \\sqrt {E G - F ^ {2}} \\mathrm{d} u \\mathrm{d} v \\end{array}\\tag{3}"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.028,
+                0.693,
+                0.084,
+                0.745
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.36,
+                0.733,
+                0.636,
+                0.931
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{r l} & E = x _ {u} ^ {2} + y _ {u} ^ {2} + z _ {u} ^ {2}, \\\\ & F = x _ {u} x _ {v} + y _ {u} y _ {v} + z _ {u} z _ {v}, \\\\ & G = x _ {\\nu} ^ {2} + y _ {\\nu} ^ {2} + z _ {\\nu} ^ {2}. \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.018,
+                0.36,
+                0.065
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.326,
+                0.44,
+                0.374
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.026,
+                0.687,
+                0.085,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.021,
+                0.0,
+                0.093,
+                0.056
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.069,
+                0.602,
+                0.157
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.336,
+                0.196,
+                0.634,
+                0.395
+            ],
+            "angle": 0,
+            "content": "\\[\nS: \\left\\{ \\begin{array}{l} x = u \\cos v, \\\\ y = u \\sin v, (u, v) \\in D, \\\\ z = v, \\end{array} \\right.\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.337,
+                0.408,
+                0.618,
+                0.461
+            ],
+            "angle": 0,
+            "content": "\\[\nD: 0 \\leq u \\leq a, 0 \\leq \\nu \\leq 2 \\pi .\n\\]"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.42,
+                0.59,
+                0.577,
+                0.853
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.464,
+                0.86,
+                0.515,
+                0.889
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.077,
+                0.073,
+                0.187,
+                0.157
+            ],
+            "latex": "I = \\int _ { S } z \\mathrm { d } S",
+            "score": 0.945
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0,
+                0.095,
+                0.059
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.015,
+                0.063,
+                0.076,
+                0.144
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.188,
+                0.066,
+                0.601,
+                0.134
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.464,
+                0.862,
+                0.514,
+                0.89
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.045,
+                0.148,
+                0.096
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.184,
+                0.128,
+                0.808,
+                0.396
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} E = x _ {u} ^ {2} + y _ {u} ^ {2} + z _ {u} ^ {2} = \\cos^ {2} \\nu + \\sin^ {2} \\nu = 1, \\\\ F = x _ {u} x _ {v} + y _ {u} y _ {v} + z _ {u} z _ {v} = - u \\sin v \\cos v + u \\sin v \\cos v = 0, \\\\ G = x _ {\\nu} ^ {2} + y _ {\\nu} ^ {2} + z _ {\\nu} ^ {2} = u ^ {2} \\sin^ {2} v + u ^ {2} \\cos^ {2} v + 1 = 1 + u ^ {2}; \\\\ \\sqrt {E G + F ^ {2}} = \\sqrt {1 + u ^ {2}} \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.443,
+                0.249,
+                0.494
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.222,
+                0.533,
+                0.774,
+                0.867
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{r l} & {\\pmb {I} = \\iint_ {D} \\nu \\sqrt {1 + u ^ {2}} \\mathrm{d} u \\mathrm{d} \\nu = \\int_ {0} ^ {2 \\pi} \\nu \\mathrm{d} \\nu \\int_ {0} ^ {a} \\sqrt {1 + u ^ {2}} \\mathrm{d} u} \\\\ & {\\qquad = 2 \\pi^ {2} \\left[ \\frac {u}{2} \\sqrt {1 + u ^ {2}} + \\frac {1}{2} \\ln (u + \\sqrt {1 + u ^ {2}}) \\right] _ {0} ^ {a}} \\\\ & {\\qquad = \\pi^ {2} [ a \\sqrt {1 + a ^ {2}} + \\ln (a + \\sqrt {1 + a ^ {2}}) ].} \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.965,
+                0.99,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.042,
+                0.144,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.44,
+                0.246,
+                0.499
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.007,
+                0.093,
+                0.065
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.078,
+                0.744,
+                0.168
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.261,
+                0.197,
+                0.315
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.29,
+                0.312,
+                0.709,
+                0.475
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{c} {S _ {1}: z = \\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}, x ^ {2} + y ^ {2} \\leq a ^ {2};} \\\\ {S _ {2}: z = - \\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}, x ^ {2} + y ^ {2} \\leq a ^ {2}.} \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.496,
+                0.481,
+                0.55
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.296,
+                0.585,
+                0.7,
+                0.87
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} J = \\iint_ {S _ {1}} (y ^ {2} + z ^ {2}) \\mathrm{d} S + \\iint_ {S _ {2}} (y ^ {2} + z ^ {2}) \\mathrm{d} S \\\\ = 2 \\iint_ {x ^ {2} + y ^ {2} \\leq a ^ {2}} \\frac {a (a ^ {2} - x ^ {2})}{\\sqrt {a ^ {2} - x ^ {2} - y ^ {2}}} \\mathrm{d} x \\mathrm{d} y \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.174,
+                0.08,
+                0.374,
+                0.165
+            ],
+            "latex": "J = \\underset { S } { \\iint } ( y ^ { 2 } + z ^ { 2 } ) \\mathrm { d } S",
+            "score": 0.9585
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.553,
+                0.08,
+                0.741,
+                0.134
+            ],
+            "latex": "x ^ { 2 } + y ^ { 2 } + z ^ { 2 } = a ^ { 2 }",
+            "score": 0.9501
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0,
+                0.095,
+                0.069
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.018,
+                0.079,
+                0.171,
+                0.14
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.376,
+                0.079,
+                0.552,
+                0.138
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.264,
+                0.193,
+                0.316
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.025,
+                0.504,
+                0.475,
+                0.544
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "equation",
+            "bbox": [
+                0.314,
+                0.216,
+                0.687,
+                0.685
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{r l} & {= 2 a \\int_ {0} ^ {a} \\mathrm{d} r \\int_ {0} ^ {2 \\pi} \\frac {a ^ {2} - r ^ {2} \\cos^ {2} \\theta}{\\sqrt {a ^ {2} - r ^ {2}}} r \\mathrm{d} \\theta} \\\\ & {= 2 \\pi a \\int_ {0} ^ {a} \\frac {2 a ^ {2} - r ^ {2}}{\\sqrt {a ^ {2} - r ^ {2}}} r \\mathrm{d} r} \\\\ & {= \\pi a \\int_ {0} ^ {a ^ {2}} \\left(\\frac {a ^ {2}}{\\sqrt {a ^ {2} - t}} + \\sqrt {a ^ {2} - t}\\right) \\mathrm{d} t} \\\\ & {= \\frac {8}{3} \\pi a ^ {4}.} \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.965,
+                0.99,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.016,
+                0.136,
+                0.073
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.086,
+                0.744,
+                0.176
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.033,
+                0.269,
+                0.133,
+                0.323
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.377,
+                0.195,
+                0.429
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.151,
+                0.474,
+                0.844,
+                0.529
+            ],
+            "angle": 0,
+            "content": "\\[\nx = a \\sin \\varphi \\cos \\theta , y = a \\sin \\varphi \\sin \\theta , z = \\cos \\varphi , (\\varphi , \\theta) \\in [ 0, \\pi ] \\times [ 0, 2 \\pi ]\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.57,
+                0.225,
+                0.623
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.184,
+                0.656,
+                0.753,
+                0.718
+            ],
+            "angle": 0,
+            "content": "\\[\nE = a ^ {2} \\cos^ {2} \\varphi \\cos^ {2} \\theta + a ^ {2} \\cos^ {2} \\varphi \\sin^ {2} \\theta + a ^ {2} \\sin^ {2} \\varphi = a ^ {2},\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.183,
+                0.728,
+                0.81,
+                0.787
+            ],
+            "angle": 0,
+            "content": "\\[\nF = - a ^ {2} \\sin \\varphi \\cos \\varphi \\sin \\theta \\cos \\theta + a ^ {2} \\sin \\varphi \\cos \\varphi \\sin \\theta \\cos \\theta = 0,\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.183,
+                0.795,
+                0.696,
+                0.858
+            ],
+            "angle": 0,
+            "content": "\\[\nG = a ^ {2} \\sin^ {2} \\varphi \\sin^ {2} \\theta + a ^ {2} \\sin^ {2} \\varphi \\cos^ {2} \\theta = a ^ {2} \\sin^ {2} \\varphi ,\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.174,
+                0.089,
+                0.374,
+                0.173
+            ],
+            "latex": "J = \\underset { S } { \\iint } ( y ^ { 2 } + z ^ { 2 } ) \\mathrm { d } S",
+            "score": 0.9576
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.553,
+                0.089,
+                0.741,
+                0.142
+            ],
+            "latex": "x ^ { 2 } + y ^ { 2 } + z ^ { 2 } = a ^ { 2 }",
+            "score": 0.9468
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.017,
+                0.01,
+                0.137,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.018,
+                0.087,
+                0.171,
+                0.147
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.386,
+                0.09,
+                0.552,
+                0.145
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.033,
+                0.258,
+                0.133,
+                0.334
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.372,
+                0.194,
+                0.433
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.019,
+                0.568,
+                0.222,
+                0.626
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "equation",
+            "bbox": [
+                0.237,
+                0.223,
+                0.76,
+                0.676
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{c} \\sqrt {E G - F ^ {2}} = \\sqrt {a ^ {4} \\sin^ {2} \\varphi} = a ^ {2} \\sin \\varphi \\\\ J = \\iint_ {D} (a ^ {2} \\sin^ {2} \\varphi \\sin^ {2} \\theta + a ^ {2} \\cos^ {2} \\varphi) \\cdot a ^ {2} \\sin \\varphi \\mathrm{d} \\varphi \\mathrm{d} \\theta \\\\ = a ^ {4} \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\theta \\int_ {0} ^ {\\pi} (\\sin^ {2} \\theta + \\cos^ {2} \\theta \\cos^ {2} \\varphi) \\sin \\varphi \\mathrm{d} \\varphi \\\\ = 2 a ^ {4} \\int_ {0} ^ {2 \\pi} (\\sin^ {2} \\theta + \\frac {1}{3} \\cos^ {2} \\theta) \\mathrm{d} \\theta = \\frac {8}{3} \\pi a ^ {4}. \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.965,
+                0.99,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.02,
+                0.014,
+                0.117,
+                0.068
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.121,
+                0.052,
+                0.171
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.273,
+                0.168,
+                0.725,
+                0.228
+            ],
+            "angle": 0,
+            "content": "\\[\nf (x, y, z) = x ^ {2}, g (x, y, z) = y ^ {2}, (x, y, z) \\in S\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.245,
+                0.979,
+                0.353
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.316,
+                0.344,
+                0.683,
+                0.471
+            ],
+            "angle": 0,
+            "content": "\\[\n\\iint_ {S} f (x, y, z) \\mathrm{d} S = \\iint_ {S} g (x, y, z) \\mathrm{d} S\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.485,
+                0.599,
+                0.575
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.019,
+                0.622,
+                0.124,
+                0.676
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.283,
+                0.663,
+                0.717,
+                0.934
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\iint_ {S} (y ^ {2} + z ^ {2}) \\mathrm{d} S = \\frac {2}{3} \\iint_ {S} (x ^ {2} + y ^ {2} + z ^ {2}) \\mathrm{d} S \\\\ = \\frac {2}{3} a ^ {2} \\iint_ {S} \\mathrm{d} S ^ {2} = \\frac {2}{3} a ^ {2} \\Delta S ^ {2} = \\frac {8}{3} \\pi a ^ {4} \\end{array}\n\\]"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.198,
+                0.254,
+                0.262,
+                0.296
+            ],
+            "latex": "x = y",
+            "score": 0.4523
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.452,
+                0.248,
+                0.532,
+                0.299
+            ],
+            "latex": "( x , y , z )",
+            "score": 0.4576
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.567,
+                0.248,
+                0.694,
+                0.299
+            ],
+            "latex": "( y , x , z ) \\in S",
+            "score": 0.6777
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.751,
+                0.248,
+                0.968,
+                0.299
+            ],
+            "latex": "f ( x , y , z ) = g ( x , y , z )",
+            "score": 0.9131
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.053,
+                0.487,
+                0.255,
+                0.573
+            ],
+            "latex": "\\textstyle \\int _ { S } { \\boldsymbol { x } } ^ { 2 } \\mathrm { d } S = \\int _ { S } { \\boldsymbol { y } } ^ { 2 } \\mathrm { d } S",
+            "score": 0.96
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.395,
+                0.487,
+                0.595,
+                0.573
+            ],
+            "latex": "\\textstyle \\int _ { S } { \\boldsymbol { x } } ^ { 2 } \\mathrm { d } S = \\int _ { S } { \\boldsymbol { z } } ^ { 2 } \\mathrm { d } S",
+            "score": 0.9595
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.01,
+                0.116,
+                0.075
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.245,
+                0.197,
+                0.298
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.266,
+                0.25,
+                0.448,
+                0.296
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.534,
+                0.245,
+                0.565,
+                0.305
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.694,
+                0.244,
+                0.75,
+                0.305
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.296,
+                0.075,
+                0.357
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.019,
+                0.487,
+                0.052,
+                0.549
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.256,
+                0.487,
+                0.394,
+                0.547
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.021,
+                0.622,
+                0.121,
+                0.681
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.015,
+                0.035,
+                0.179,
+                0.096
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.276,
+                0.98,
+                0.381
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.436,
+                0.441,
+                0.485
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.018,
+                0.54,
+                0.528,
+                0.591
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.017,
+                0.647,
+                0.53,
+                0.698
+            ],
+            "angle": 0,
+            "content": null,
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.944,
+                0.965,
+                0.989,
+                0.993
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.376,
+                0.278,
+                0.609,
+                0.324
+            ],
+            "latex": "z = z ( x , y ) , ( x , y ) \\in D",
+            "score": 0.945
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.873,
+                0.278,
+                0.967,
+                0.326
+            ],
+            "latex": "\\rho ( x , y , z )",
+            "score": 0.7654
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.015,
+                0.028,
+                0.179,
+                0.106
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.278,
+                0.371,
+                0.324
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.612,
+                0.279,
+                0.866,
+                0.32
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.968,
+                0.303,
+                0.977,
+                0.32
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.022,
+                0.33,
+                0.44,
+                0.378
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.439,
+                0.437,
+                0.482
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.024,
+                0.546,
+                0.523,
+                0.591
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.023,
+                0.652,
+                0.527,
+                0.697
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.944,
+                0.963,
+                0.989,
+                0.997
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

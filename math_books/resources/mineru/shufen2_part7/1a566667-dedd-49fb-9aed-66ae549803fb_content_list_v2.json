@@ -1,0 +1,3263 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "数学分析"
+                    }
+                ]
+            },
+            "bbox": [
+                430,
+                309,
+                565,
+                380
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "22c"
+                    }
+                ]
+            },
+            "bbox": [
+                472,
+                454,
+                525,
+                509
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "沈超敏计算机科学与技术学院"
+                    }
+                ]
+            },
+            "bbox": [
+                373,
+                603,
+                624,
+                721
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "https://27a0b041.math-books.pages.dev"
+                    }
+                ]
+            },
+            "bbox": [
+                258,
+                729,
+                737,
+                780
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "1 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第二十二章 曲面积分"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                15,
+                31,
+                335,
+                94
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "高斯公式与斯托克斯公式都是格林公式的推广"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                145,
+                512,
+                196
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "格林公式建立了平面区域上的二重积分与其边界曲线上的第二型曲线积分之间的关系;"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                254,
+                922,
+                305
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "高斯公式建立了空间区域上的三重积分与其边界曲面上的第二型曲面积分之间的关系;"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                360,
+                922,
+                411
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "斯托克斯公式建立了空间曲面上的第二型曲面积分与其边界曲线上的第二型曲线积分之间的关系."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                466,
+                975,
+                568
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "§3 高斯公式与斯托克斯公式"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                623,
+                346,
+                674
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "一、高斯公式"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                729,
+                169,
+                780
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "二、斯托克斯公式"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                19,
+                835,
+                218,
+                886
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "2 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "高斯公式"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                147,
+                94
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定理 (22.3)"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                207,
+                150,
+                262
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "设空间区域 V 由分片光滑的双侧封闭曲面 S 围成。若函数 P,Q,R 在 V 上连续, 且有一阶连续偏导数, 则"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                282,
+                977,
+                384
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & {\\iiint_ {V} \\left(\\frac {\\partial P}{\\partial x} + \\frac {\\partial Q}{\\partial y} + \\frac {\\partial R}{\\partial z}\\right) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z} \\\\ & {\\qquad = \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R d x \\mathrm{d} y,} \\end{array}\\tag{1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a6b9cbd1c5ea95736f9cd93f41a7b402b712e5b2a6717f1b3721e1904a57d059.jpg"
+                }
+            },
+            "bbox": [
+                238,
+                415,
+                754,
+                635
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 S 取外侧."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                670,
+                183,
+                721
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "证 下面只证 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\textstyle \\int \\int _ { V } { \\frac { \\partial R } { \\partial z } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "dx dy "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { d } z = \\textstyle \\int \\int _ { S } R \\mathrm { d } x \\ \\mathrm { d } y"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". 读者可类似证明其余两式:"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                90,
+                785,
+                152
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r} \\iiint_ {V} \\frac {\\partial P}{\\partial x} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z, \\\\ \\iiint_ {V} \\frac {\\partial Q}{\\partial y} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {S} Q \\mathrm{d} z \\mathrm{d} x. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f6268b7fc40737044d0b3c2015906eec5888d21279562a1f837ca5027ba77e92.jpg"
+                }
+            },
+            "bbox": [
+                306,
+                188,
+                688,
+                407
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "这些结果相加便得到高斯公式 (1)."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                443,
+                381,
+                494
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "先设 V 是一个 xy 型区域, 即其边界曲面 S 由曲面"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                549,
+                560,
+                603
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "S _ {1}: z = z _ {1} (x, y), (x, y) \\in D _ {(x y)},",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/cc73fe6e8cc7c43c783a8ee082e2ba2d97786baba147ae3e855a80553772e657.jpg"
+                }
+            },
+            "bbox": [
+                328,
+                643,
+                664,
+                705
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "S _ {2}: z = z _ {2} (x, y), (x, y) \\in D _ {(x y)},",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d2cdf9bb1e1ccf6a4bec0b028c6ac6b3fb906d31181ffadf5154c35898e47595.jpg"
+                }
+            },
+            "bbox": [
+                328,
+                741,
+                664,
+                800
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "及垂直于 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { ( x y ) }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的柱面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 3 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "组成 (图 22-7), 其中"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                31,
+                520,
+                86
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "z _ {1} (x, y) \\leq z _ {2} (x, y).",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b46d2d0899c9bdd4b40bf430ee85548572d64cf297792d3c3d8e1bb2f50824bf.jpg"
+                }
+            },
+            "bbox": [
+                397,
+                125,
+                596,
+                180
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "于是按三重积分的计算方法, 有"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                223,
+                353,
+                274
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iiint_ {V} \\frac {\\partial \\boldsymbol {R}}{\\partial z} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {D _ {(x y)}} \\mathrm{d} x \\mathrm{d} y \\int_ {z _ {1} (x, y)} ^ {z _ {2} (x, y)} \\frac {\\partial \\boldsymbol {R}}{\\partial z} \\mathrm{d} z",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9ab9c720170d7f47bc73888875d71c9cfea2545a33d00d87295a20ba743335cb.jpg"
+                }
+            },
+            "bbox": [
+                19,
+                325,
+                525,
+                400
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/8e1d3935ff3ebb53fc473c52e8cbca34fc23d050a734356dc4eaa30bbcf09288.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-7"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                403,
+                490,
+                584,
+                823
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} = \\iint_ {D _ {(x y)}} (R (x, y, (z _ {2} (x, y)) - R (x, y, z _ {1} (x, y))) \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {D _ {(x y)}} R (x, y, (z _ {2} (x, y)) \\mathrm{d} x \\mathrm{d} y \\\\ \\qquad - \\iint_ {D _ {(x y)}} R (x, y, (z _ {1} (x, y)) \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S _ {2}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y - \\iint_ {S _ {1}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S _ {2}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y + \\iint_ {S _ {1} ^ {-}} R (x, y, z) \\mathrm{d} x \\mathrm{d} y, \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/1af267485a1941c4b44da079ff45f2a658511f49ffd8f9137077db7c06524b57.jpg"
+                }
+            },
+            "bbox": [
+                207,
+                149,
+                785,
+                717
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 } , S _ { 2 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "都取上侧. 又由于 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 3 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x y"
+                    },
+                    {
+                        "type": "text",
+                        "content": "平面上投影面积为零, 所以 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { \\iint _ { S _ { 3 } } R ( x , y , z ) \\mathrm { d } x \\ \\mathrm { d } y = 0 } \\end{array}"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                741,
+                973,
+                796
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "从而得到"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                231,
+                123,
+                282
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\iiint_ {V} \\frac {\\partial R}{\\partial z} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\iint_ {S _ {2}} R \\mathrm{d} x \\mathrm{d} y + \\iint_ {S _ {1} ^ {-}} R \\mathrm{d} x \\mathrm{d} y + \\iint_ {S _ {3}} R \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S} R \\mathrm{d} x \\mathrm{d} y. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e4b8731fb04ee566b5a29af8bf82eec974d32f60fcbc9584de2c306748a0eea4.jpg"
+                }
+            },
+            "bbox": [
+                136,
+                313,
+                860,
+                537
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对于不是 xy 型区域的情形, 一般可用有限个光滑曲面将它分割成若干个 xy 型区域来讨论."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                572,
+                973,
+                627
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (1)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                11,
+                92,
+                70
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "利用 Gauss 公式，计算"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                86,
+                269,
+                137
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "I = \\iint_ {S} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + (y ^ {2} + z x) \\mathrm{d} x \\mathrm{d} y,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/494adaf7eedaf2cb3ff8bf954f0f8bb877c245a6233f588975446100fec06d7d.jpg"
+                }
+            },
+            "bbox": [
+                211,
+                172,
+                783,
+                274
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 S 是边长为 a 的正立方体表面并取外侧."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                309,
+                503,
+                364
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解 应用高斯公式,"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                454,
+                214,
+                505
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} I = \\iiint_ {V} \\left[ \\frac {\\partial}{\\partial x} (y (x - z)) + \\frac {\\partial}{\\partial y} \\left(x ^ {2}\\right) + \\frac {\\partial}{\\partial z} \\left(y ^ {2} + x z\\right) \\right] \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z \\\\ = \\iiint_ {V} (y + x) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = \\int_ {0} ^ {a} \\mathrm{d} z \\int_ {0} ^ {a} \\mathrm{d} y \\int_ {0} ^ {a} (y + x) \\mathrm{d} x \\\\ = a \\int_ {0} ^ {a} \\left(a y + \\frac {1}{2} a ^ {2}\\right) \\mathrm{d} y = a ^ {4}. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/18bd9da043ae5c9710172ea4ed7c8b929f994e619cfc500b878b646aaa7dc1d3.jpg"
+                }
+            },
+            "bbox": [
+                165,
+                537,
+                825,
+                862
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "8 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                951,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "注 若在高斯公式中 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P = x , Q = y , R = z ,"
+                    },
+                    {
+                        "type": "text",
+                        "content": "则有"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                200,
+                518,
+                250
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} x \\mathrm{d} y \\mathrm{d} z + y \\mathrm{d} z \\mathrm{d} x + z \\mathrm{d} x \\mathrm{d} y = \\iiint_ {V} (1 + 1 + 1) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4ca7cc4277ccc2d6f193689e2d5f594b80e96e42caa5bc1b8808e8be80f80f2a.jpg"
+                }
+            },
+            "bbox": [
+                167,
+                286,
+                825,
+                388
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "于是得到应用第二型曲面积分计算空间区域 V 的体积的公式:"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                423,
+                668,
+                474
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\Delta V = \\frac {1}{3} \\iint_ {S _ {1}} x \\mathrm{d} y \\mathrm{d} z + y \\mathrm{d} z \\mathrm{d} x + z \\mathrm{d} x \\mathrm{d} y.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b387f643f85e5509c171c2f1345eb22070ecb06a7c792e664b83d33341a0ed34.jpg"
+                }
+            },
+            "bbox": [
+                264,
+                509,
+                728,
+                615
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "9 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                949,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (2)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                101,
+                92,
+                160
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "计算"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                176,
+                75,
+                227
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + (y ^ {2} + x z) \\mathrm{d} x \\mathrm{d} y,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e2cda1ff3f289a94f5461d48092c888af062ac63fc1d355dec82feb7af907689.jpg"
+                }
+            },
+            "bbox": [
+                233,
+                219,
+                759,
+                321
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 S 为曲面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = 5 - x ^ { 2 } - y ^ { 2 } \\pm z \\ge 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的部分, 并取上侧."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                337,
+                642,
+                392
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解 由于曲面不是封闭的, 不能直接应用高斯公式. 为了能使用高斯公式以方便计算, 可补一块平面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 } : x ^ { 2 } + y ^ { 2 } \\leq 4 , z = 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 并取下侧, 则 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S \\cup S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "构成一封闭曲面. 于是"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                486,
+                977,
+                588
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S \\cup S _ {1}} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + \\left(y ^ {2} + x z\\right) \\mathrm{d} x \\mathrm{d} y",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/08de79bc0e5603800a492dcd9680249094973209034b52878cdfb280acd0e0b0.jpg"
+                }
+            },
+            "bbox": [
+                220,
+                627,
+                774,
+                729
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "10 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "而"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                376,
+                50,
+                427
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} {= \\iiint_ {V} (x + y) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z} \\\\ {= \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\theta \\int_ {0} ^ {2} \\mathrm{d} r \\int_ {1} ^ {5 - r ^ {2}} (r \\cos \\theta + r \\sin \\theta) r \\mathrm{d} z = 0.} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7728d3e34edab97d2ff798415d7b7ccd0f34065c03e7747601bfde85c3586811.jpg"
+                }
+            },
+            "bbox": [
+                238,
+                141,
+                759,
+                364
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                647,
+                75,
+                698
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\iint_ {S _ {1}} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} x \\mathrm{d} z + \\left(y ^ {2} + x z\\right) \\mathrm{d} x \\mathrm{d} y \\\\ = - \\iint_ {D} \\left(y ^ {2} + x\\right) \\mathrm{d} x \\mathrm{d} y = - 4 \\pi . \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/bfeaf6b30885e365f25f47afef2d3b5f8c61e9fe44d0f356b4749bbebb6c80cc.jpg"
+                }
+            },
+            "bbox": [
+                231,
+                415,
+                761,
+                627
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} y (x - z) \\mathrm{d} y \\mathrm{d} z + x ^ {2} \\mathrm{d} z \\mathrm{d} x + \\left(y ^ {2} + x z\\right) \\mathrm{d} x \\mathrm{d} y = 4 \\pi .",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/21e0ba0022db84aa758831844e55a9de62cf623bf9d62bdb1310bf9a64806113.jpg"
+                }
+            },
+            "bbox": [
+                203,
+                686,
+                788,
+                792
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "11 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (3)"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                129,
+                92,
+                188
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "证明电学中的高斯定理:"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                203,
+                273,
+                254
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\pmb q"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\scriptstyle { \\vec { E } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "向外穿过任何包含 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在其内部的光滑封闭曲"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的电通量都等于 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "4 \\pi q ."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                250,
+                977,
+                364
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "证 以 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "q"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为球心作一半径充分小的球面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 使 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "全部落在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\pmb { S }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "所包含的区域内部, 并将坐标原点取在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\pmb q"
+                    },
+                    {
+                        "type": "text",
+                        "content": "处. 由电学知识, 在点 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "处的电场强度为"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                454,
+                977,
+                564
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\vec {E} = \\frac {q}{r ^ {3}} (x \\mathbf {i} + y \\mathbf {j} + z \\mathbf {k})",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/c5f37b46194aa103e802c1b1563ac3cfa73578fe2d7954bc25de129898a9dc88.jpg"
+                }
+            },
+            "bbox": [
+                379,
+                596,
+                615,
+                686
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "12 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "设 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { P ( x , y , z ) = \\frac { q x } { r ^ { 3 } } , Q ( x , y , z ) = \\frac { q y } { r ^ { 3 } } , R ( x , y , z ) = \\frac { q z } { r ^ { 3 } } } \\end{array}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 其中 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "r = \\sqrt { x ^ { 2 } + y ^ { 2 } + z ^ { 2 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". 易验证 (参见图 22-8)"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                7,
+                977,
+                117
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {\\partial P}{\\partial x} + \\frac {\\partial Q}{\\partial y} + \\frac {\\partial R}{\\partial z} = 0",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/fa1b0cf16fd008dbe8205f594e691cfc4d2843eac5e32e02f1025d5507ff7492.jpg"
+                }
+            },
+            "bbox": [
+                386,
+                109,
+                613,
+                219
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "所以穿过 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的电通量为"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                227,
+                284,
+                278
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\frac {q}{a ^ {3}} \\iint_ {S _ {1}} x \\mathrm{d} y \\mathrm{d} z + y \\mathrm{d} z \\mathrm{d} x + z \\mathrm{d} x \\mathrm{d} y \\\\ = 3 \\cdot \\frac {q}{a ^ {3}} \\iiint_ {V} \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = 4 \\pi q, \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9c4be155292d66e56ffcfe799f6eabba742c14ca5856c26147926276920101ed.jpg"
+                }
+            },
+            "bbox": [
+                300,
+                290,
+                695,
+                498
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "取外侧, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "V"
+                    },
+                    {
+                        "type": "text",
+                        "content": "是 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "包围的半径为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的球体."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                509,
+                545,
+                564
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/d961c5ed53674372728d67f6aa67d430f0d5e24fd9dbf7f4c92e5adc66393996.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-8"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                403,
+                639,
+                584,
+                905
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "13 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在 S 与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S _ { 1 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "所围的空间区域 Ω 上应用高斯公式，其边界的外测是 S 的外侧和 S 的内侧. 因为"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                121,
+                977,
+                223
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y - \\iint_ {S _ {1}} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y \\\\ = \\iiint_ {\\Omega} \\left(\\frac {\\partial P}{\\partial x} + \\frac {\\partial Q}{\\partial y} + \\frac {\\partial R}{\\partial z}\\right) \\mathrm{d} x \\mathrm{d} y \\mathrm{d} z = 0, \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/756955095316ed67fcdb94348a999db0c1f9f72fa9ce2d1f8fbdb71f4d88f484.jpg"
+                }
+            },
+            "bbox": [
+                108,
+                215,
+                885,
+                431
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "所以穿过 S 的电通量为"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                450,
+                275,
+                505
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\iint_ {S} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y \\\\ = \\iint_ {S _ {1}} P \\mathrm{d} y \\mathrm{d} z + Q \\mathrm{d} z \\mathrm{d} x + R \\mathrm{d} x \\mathrm{d} y = 4 \\pi q. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/3fc84fd0ced7d76d98e161dd13d8116bc4bc27e988808c714d5934a41d8dd691.jpg"
+                }
+            },
+            "bbox": [
+                242,
+                537,
+                754,
+                745
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "14 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "斯托克斯公式"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                13,
+                31,
+                211,
+                94
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "先对双侧曲面 S 的侧与其边界曲线 L 的方向作如下规定:"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                113,
+                631,
+                164
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "设有人站在 S 上指定的一侧, 若沿 L 行走, 指定的侧总在人的左方，则人前进的方向为边界线 L 的正向;"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                219,
+                977,
+                325
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若沿 L 行走, 指定的侧总在人的右方, 则人前进的方向为边界线 L 的负向."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                376,
+                803,
+                431
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "这个规定也称为右手法则."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                486,
+                295,
+                537
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/8013430d03a17b8110b0f61fa07394f419634d7be3e4eab948645b9a0bcd83f4.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                203,
+                631,
+                381,
+                898
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/859d20230401275a44e3b3cab5b887bcc3d44776b1af53078bb64b86eb47c390.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-9"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                463,
+                635,
+                646,
+                882
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "15 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定理 (22.4)"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                152,
+                150,
+                207
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "设光滑曲面 S 的边界 L 是按段光滑的连续曲线. 若函数 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P , Q , R"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在 S ( 连同 L ) 上连续,且有一阶连续偏导数, 则有斯托克斯公式如下:"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                227,
+                977,
+                333
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & {\\iint_ {S} \\left(\\frac {\\partial \\pmb {R}}{\\partial y} - \\frac {\\partial Q}{\\partial z}\\right) d y d z + \\left(\\frac {\\partial \\mathcal {P}}{\\partial z} - \\frac {\\partial \\pmb {R}}{\\partial x}\\right) d z d x + \\left(\\frac {\\partial Q}{\\partial x} - \\frac {\\partial \\pmb {P}}{\\partial y}\\right) d x d y} \\\\ & {\\qquad = \\int_ {L} P d x + Q d y + R d z} \\end{array}\\tag{2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/1b16f1b8041c162897d77d019f49546d3c33d61014a95f6b972a339bbcffe7f1.jpg"
+                }
+            },
+            "bbox": [
+                147,
+                360,
+                847,
+                580
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 S 的侧与 L 的方向按右手法则确定."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                615,
+                459,
+                670
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "16 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "证 先证"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                188,
+                116,
+                239
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} \\frac {\\partial P}{\\partial z} \\mathrm{d} z \\mathrm{d} x - \\frac {\\partial P}{\\partial y} \\mathrm{d} x \\mathrm{d} y = \\int_ {L} P \\mathrm{d} x\\tag{3}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/82892cbff6b2cb3338c4f6e5936a59b51547804887134bb80502e71ce088d6a4.jpg"
+                }
+            },
+            "bbox": [
+                289,
+                227,
+                706,
+                337
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中曲面 S 由方程 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = z ( x , y )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "确定，它的正侧法线方向数为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( - z _ { x } , - z _ { y } , 1 )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 方向余弦为"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( \\cos \\alpha , \\cos \\beta , \\cos \\gamma )"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 所以"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                356,
+                977,
+                462
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {\\partial z}{\\partial x} = - \\frac {\\cos \\alpha}{\\cos \\gamma}, \\quad \\frac {\\partial z}{\\partial y} = - \\frac {\\cos \\beta}{\\cos \\gamma}.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/268b8f8be0ad8de1e9bceae62893215b0a264074afdd29170d82369e44f689ab.jpg"
+                }
+            },
+            "bbox": [
+                331,
+                454,
+                662,
+                564
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 S 在 xy 平面上的投影为区域 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "D _ { ( x y ) } , L"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在 xy 平面上的投影为曲线 Γ. 现由第二型曲线积分定义及格林公式有"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                584,
+                977,
+                690
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "17 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因为"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                368,
+                72,
+                419
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "所以"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                537,
+                72,
+                588
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\int_ {L} P (x, y, z) \\mathrm{d} x = \\int_ {\\Gamma} P (x, y, z (x, y)) \\mathrm{d} x \\\\ = - \\iint_ {D _ {(x)}} \\frac {\\partial}{\\partial y} P (x, y, z (x, y)) \\mathrm{d} x \\mathrm{d} y. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/6bd5d3ad55e075245046191c7610e85e9c7d93ba793f75dd4c94867c90c3c857.jpg"
+                }
+            },
+            "bbox": [
+                227,
+                129,
+                766,
+                345
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\frac {\\partial}{\\partial y} P (x, y, z (x, y)) = \\frac {\\partial P}{\\partial y} + \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\partial z}{\\partial y} \\\\ - \\iint_ {D _ {(x)})} \\frac {\\partial}{\\partial y} P (x, y, z (x, y)) \\mathrm{d} x \\mathrm{d} y \\\\ = - \\iiint_ {S} \\left(\\frac {\\partial P}{\\partial y} + \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\partial z}{\\partial y}\\right) \\mathrm{d} x \\mathrm{d} y. \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/0d3bad02b5b85d47fc5f972b56e9095d5445537b3f54261f13bb02c76c63ee96.jpg"
+                }
+            },
+            "bbox": [
+                302,
+                403,
+                699,
+                811
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "18 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由于 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { \\frac { \\partial z } { \\partial y } = - \\frac { \\cos \\beta } { \\cos \\gamma } , } \\end{array}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 从而"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                145,
+                267,
+                219
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & {- \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} + \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\partial z}{\\partial y}\\right) \\mathrm{d} x \\mathrm{d} y = - \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} - \\frac {\\partial P}{\\partial z} \\cdot \\frac {\\cos \\beta}{\\cos \\gamma}\\right) \\mathrm{d} x \\mathrm{d} y} \\\\ & {\\qquad = - \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} \\cos \\gamma - \\frac {\\partial P}{\\partial z} \\cos \\beta\\right) \\frac {\\mathbf {d} x \\mathrm{d} y}{\\cos \\gamma}} \\\\ & {\\qquad = - \\iint_ {S} \\left(\\frac {\\partial P}{\\partial y} \\cos \\gamma - \\frac {\\partial P}{\\partial z} \\cos \\beta\\right) \\mathrm{d} S} \\\\ & {\\qquad = \\iint_ {S} \\frac {\\partial P}{\\partial z} d z d x - \\frac {\\partial P}{\\partial y} d x d y} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/c70b312f9f257a08a2206ec16f61c5dc9f5c3c419fbbd8fb9bbd7b98429eedce.jpg"
+                }
+            },
+            "bbox": [
+                158,
+                247,
+                843,
+                698
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "19 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "综合上述结果, 便得到所要证明的 (3) 式. 当曲面 S 表示为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x = x ( y , z ) , y = y ( z , x )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "时, 同样可证"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                164,
+                977,
+                270
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} \\frac {\\partial Q}{\\partial x} \\mathrm{d} x \\mathrm{d} y - \\frac {\\partial Q}{\\partial z} \\mathrm{d} y \\mathrm{d} z = \\int_ {L} Q \\mathrm{d} y\\tag{4}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8e1fa6fc498f6c7c7cc326acc6c721a25dd6d9e659dd662d8bcee6e948b1725c.jpg"
+                }
+            },
+            "bbox": [
+                291,
+                258,
+                704,
+                368
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} \\frac {\\partial \\boldsymbol {R}}{\\partial y} \\mathrm{d} y \\mathrm{d} z - \\frac {\\partial \\boldsymbol {R}}{\\partial x} \\mathrm{d} z \\mathrm{d} x = \\int_ {L} R \\mathrm{d} z\\tag{5}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/92d0e8a4a80d208a3cf899d412c180683236c219d772665f30759363da8f27c8.jpg"
+                }
+            },
+            "bbox": [
+                289,
+                380,
+                706,
+                490
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "将 (3), (4), (5) 三式相加, 即得公式 (2)."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                509,
+                439,
+                564
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "如果 S 不能以 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "z = z ( x , y )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "的形式给出, 则可用一些光滑曲线把 S 分割为若干小块, 使每一小块能用这种形式来表示. 因而这时 (2) 式也能成立."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                615,
+                977,
+                725
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "20 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "为了便于记忆, 斯托克斯公式也常写成如下形式:"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                192,
+                529,
+                247
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\iint_ {S} \\left| \\begin{array}{c c c} \\mathrm{d} y \\mathrm{d} z & \\mathrm{d} z \\mathrm{d} x & \\mathrm{d} x \\mathrm{d} y \\\\ \\frac {\\partial}{\\partial x} & \\frac {\\partial}{\\partial y} & \\frac {\\partial}{\\partial z} \\\\ P & Q & R \\end{array} \\right| = \\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/619e467539ca92bac0b0a9136debafd5a8872e13209d53a3a8d4e8c3314ac43a.jpg"
+                }
+            },
+            "bbox": [
+                205,
+                329,
+                781,
+                639
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "21 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (4)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                0,
+                92,
+                35
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { \\int _ { L } ( 2 y + z ) \\mathrm { d } x + ( x - z ) \\mathrm { d } y + ( y - z ) \\mathrm { d } z } \\end{array}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ", 其中 L 为平面 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x + y + z = 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与各坐标面的交线, 取图 22-10 所示的方向."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                50,
+                977,
+                160
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/0cc59ca1f2d016eea0bf80d98a0df448a31fdc2e8df26360f3f929c987a75a92.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-10"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                421,
+                200,
+                562,
+                392
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "解 应用斯托克斯公式推得:"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                15,
+                525,
+                304,
+                576
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\int_ {L} (2 y + z) d x + (x - z) d y + (y - x) d z \\\\ = \\iint_ {S} (1 + 1) d y d z + (1 + 1) d z d x + (1 - 2) d x d y \\\\ = \\iint_ {S} 2 d y d z + 2 d z d x - d x d y = 1 + 1 - \\frac {1}{2} = \\frac {3}{2} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9ae808f5bec218e0413edbb88a1beb69f1950fb9db5f6035d25413cac402ec4c.jpg"
+                }
+            },
+            "bbox": [
+                245,
+                607,
+                750,
+                917
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "22 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "区域 V 称为单连通的, 如果 V 内任一封闭曲线皆可不经过 V 以外的点而连续收缩于属于V 的一点. 例如: 两同心球面所界定的区域仍是单连通的; 而形如车胎状的环形区域则是非单连通的."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                219,
+                977,
+                376
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "注 上述之单连通, 又称为“按曲面单连通”其意义是: 对于 V 内任一封闭曲线 L, 均能以L 为边界, 围起一个位于 V 中的曲面."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                431,
+                977,
+                537
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "与平面曲线积分相仿, 空间曲线积分与路线的无关性也有下面相应的定理."
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                588,
+                792,
+                643
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "23 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定理 (22.5)"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                82,
+                150,
+                137
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\Omega \\subset \\mathrm { R ^ { 3 } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为空间单连通区域. 若函数 P, Q, R 在 Ω 上连续, 且有一阶连续偏导数, 则以下"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                160,
+                977,
+                262
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(i) 对于 Ω 内任一按段光滑的封闭曲线 L 有"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                266,
+                487,
+                321
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z = 0;",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/fc1477d52178626591b6379a47049ee6fe5d66bcde0a4d6b506bb5a15f2f6126.jpg"
+                }
+            },
+            "bbox": [
+                342,
+                356,
+                651,
+                458
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(ii) 对于 Ω 内任一按段光滑的封闭曲线 L, 曲线积分"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                490,
+                571,
+                545
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\int_ {L} P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7b3b7d85fd397c6a88f82e8a9b7c3e61fb23264e613455e50dbedffb272f0967.jpg"
+                }
+            },
+            "bbox": [
+                368,
+                584,
+                626,
+                686
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "与路线无关;"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                19,
+                717,
+                154,
+                772
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "24 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "定理 (22.5)"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                17,
+                39,
+                150,
+                98
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(iii) "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P { \\mathrm { ~ d } } x + Q { \\mathrm { ~ d } } y + R { \\mathrm { ~ d } } z"
+                    },
+                    {
+                        "type": "text",
+                        "content": "是 Ω 内某一函数 u 的全微分, 即"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                109,
+                637,
+                168
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathrm{d} u = P \\mathrm{d} x + Q \\mathrm{d} y + R \\mathrm{d} z",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4c7e2ddd6ed028abf708be89c1d52a527db1a183e212d3d0e9221b28ce98bacf.jpg"
+                }
+            },
+            "bbox": [
+                353,
+                207,
+                642,
+                262
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(iv) "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { \\frac { \\partial P } { \\partial y } = \\frac { \\partial Q } { \\partial x } , \\frac { \\partial Q } { \\partial z } = \\frac { \\partial R } { \\partial y } , \\frac { \\partial R } { \\partial x } = \\frac { \\partial P } { \\partial z } } \\end{array}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在 Ω 内处处成立."
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                294,
+                562,
+                372
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "这个定理的证明与定理 21.12 相仿, 这里不重复了."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                462,
+                549,
+                517
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例 (5)"
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                541,
+                92,
+                603
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "验证曲线积分"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                615,
+                169,
+                670
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\int_ {L} (y + z) d x + (z + x) d y + (x + y) d z",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/25a29a279347fbcacf1a040d84a368c8ef9a563133ed303b2c90f0a305416e47.jpg"
+                }
+            },
+            "bbox": [
+                302,
+                662,
+                693,
+                764
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "与路线无关, 并求被积表达式的原函数 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "u ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "."
+                    }
+                ]
+            },
+            "bbox": [
+                19,
+                780,
+                529,
+                835
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(6)"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                207,
+                975,
+                266
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "25 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                960,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解 对于"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                15,
+                108,
+                62
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P = y + z, Q = z + x,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9a4a9de3c02f7336e4f0fb91f9bc9758073f7528ed10321969a402dacda4d7f6.jpg"
+                }
+            },
+            "bbox": [
+                377,
+                62,
+                615,
+                113
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "R = x + y,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/510f2ee1657c6f31eab1d4f39d10588c10a7c25cad5476601eb959d4a65790e8.jpg"
+                }
+            },
+            "bbox": [
+                379,
+                129,
+                501,
+                176
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "显然有"
+                    }
+                ]
+            },
+            "bbox": [
+                17,
+                192,
+                97,
+                243
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {\\partial \\boldsymbol {P}}{\\partial \\boldsymbol {y}} = \\frac {\\partial \\boldsymbol {Q}}{\\partial \\boldsymbol {x}} = \\frac {\\partial \\boldsymbol {Q}}{\\partial z} = \\frac {\\partial \\boldsymbol {R}}{\\partial \\boldsymbol {y}} = \\frac {\\partial \\boldsymbol {R}}{\\partial \\boldsymbol {x}} = \\frac {\\partial \\boldsymbol {P}}{\\partial z} = 1,",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/ba9497e119db6fe2c760905e24b3e9ce5f0d8d1680b746763426953467434478.jpg"
+                }
+            },
+            "bbox": [
+                267,
+                235,
+                728,
+                341
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "所以曲线积分与路线无关. 现在求原函数:"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                352,
+                459,
+                403
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "u (x, y, z) = \\int_ {M _ {0} M} (y + z) \\mathrm{d} x + (z + x) \\mathrm{d} y + (x + y) \\mathrm{d} z.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a9e4ce5d0d5a2c49ddfc368afb2afd5f4a287ab954832edf06abf0bddf9b74e3.jpg"
+                }
+            },
+            "bbox": [
+                216,
+                415,
+                774,
+                517
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "取 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M _ { 0 } M"
+                    },
+                    {
+                        "type": "text",
+                        "content": "如图 22-11, 从 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M _ { 0 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "沿平行于 x 轴的直线到"
+                    }
+                ]
+            },
+            "bbox": [
+                24,
+                529,
+                582,
+                584
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/5d367e6b6a246374e0bcae6dbc250ba2c98b6248e153cc42d50dafc6f55c5669.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图22-11"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                397,
+                662,
+                589,
+                901
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "26 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "M _ { 1 } \\left( x , y _ { 0 } , z _ { 0 } \\right)"
+                    },
+                    {
+                        "type": "text",
+                        "content": ",再沿平行于y 轴的直线到 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M _ { 2 } \\left( x , y , z _ { 0 } \\right)"
+                    },
+                    {
+                        "type": "text",
+                        "content": ",最后沿平行于z 轴的直线到 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M ( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "于是"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                141,
+                982,
+                247
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{r l} & u (x, y, z) = \\int_ {x _ {0}} ^ {x} (y _ {0} + z _ {0}) \\mathrm{d} s + \\int_ {y _ {0}} ^ {y} (z _ {0} + x) \\mathrm{d} t + \\int_ {z _ {0}} ^ {z} (x + y) \\mathrm{d} r \\\\ & \\qquad = (y _ {0} + z _ {0}) (x - x _ {0}) + (z _ {0} + x) (y - y _ {0}) + (x + y) (z - z _ {0}) = x y + x z + y z + c, \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a85821d5683b277ca42047fb9cbf8912631d0f9f2580c907f7b79e691b7985db.jpg"
+                }
+            },
+            "bbox": [
+                37,
+                278,
+                955,
+                450
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "c = - \\left( x _ { 0 } y _ { 0 } + x _ { 0 } z _ { 0 } + y _ { 0 } z _ { 0 } \\right)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "是一个常数."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                494,
+                494,
+                545
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若取 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M _ { 0 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为原点, 则得 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "c = 0"
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                603,
+                328,
+                650
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若取 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M _ { 0 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为任意点, 则 c 为一任意常数."
+                    }
+                ]
+            },
+            "bbox": [
+                15,
+                705,
+                434,
+                756
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "27 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                942,
+                964,
+                988,
+                992
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "作业P. 2821 单3 单428 / 28"
+                    }
+                ]
+            },
+            "bbox": [
+                4,
+                0,
+                1000,
+                1000
+            ]
+        }
+    ]
+]

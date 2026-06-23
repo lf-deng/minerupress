@@ -53,3 +53,27 @@ chapters:
     start_patterns:
       - '^第十八章\s*隐函数定理及其应用\s*§1\s*隐函数$'
       - '^第十八章\s*隐函数定理及其应用$'
+
+  - slug: ch19
+    title: 含参量积分
+    start_patterns:
+      - '^第十九章\s*含参量积分$'
+      - '^Ch\.\s*19\s*含参量积分$'
+
+  - slug: ch20
+    title: 曲线积分
+    start_patterns:
+      - '^第二十章\s*曲线积分$'
+      - '^Ch\.\s*20\s*曲线积分$'
+
+  - slug: ch21
+    title: 重积分
+    start_patterns:
+      - '^第二十一章\s*重积分$'
+      - '^Ch\.\s*21\s*重积分$'
+
+  - slug: ch22
+    title: 曲面积分
+    start_patterns:
+      - '^第二十二章\s*曲面积分$'
+      - '^Ch\.\s*22\s*曲面积分$'
